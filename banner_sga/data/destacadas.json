@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T01:51:09.695168+00:00",
-  "editorial_day": "2026-11-28",
+  "updated_at": "2026-11-29T08:00:23.477303+00:00",
+  "editorial_day": "2026-11-29",
   "items": [
     {
       "title": "Un proyecto gigante de almacenamiento de baterías se mueve al lado. ¿Qué haces?",
@@ -112,7 +112,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Sir Viv pide límites más largos para restaurar el equilibrio entre bate y bola",
@@ -163,7 +163,7 @@
       "period": "semana"
     },
     {
-      "title": "Caricom podría enfrentar US$3.6 billones de factura de envío bajo reglas climáticas de la OMI",
+      "title": "Caricom podría enfrentar US$3.6 mil millones de factura de envío bajo reglas climáticas de la OMI",
       "title_original": "Caricom could face US$3.6 billion shipping bill under IMO climate rules",
       "url": "https://nowgrenada.com/2026/11/caricom-could-face-us3-6-billion-shipping-bill-under-imo-climate-rules/?utm_source=rss&utm_medium=rss&utm_campaign=caricom-could-face-us3-6-billion-shipping-bill-under-imo-climate-rules",
       "date": "2026-11-27T20:10:09+00:00",
@@ -195,10 +195,10 @@
       "period": "mes"
     },
     {
-      "title": "Renovado monumento de Santiago con museo y mirador",
-      "title_original": "Renovado monumento de Santiago con museo y mirador",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/11/28/renovado-monumento-de-santiago-con-museo-y-mirador/3734216",
-      "date": "2026-11-28T11:50:00+00:00",
+      "title": "Cotorras, pericos e iguanas: víctimas del tráfico ilegal en RD",
+      "title_original": "Cotorras, pericos e iguanas: víctimas del tráfico ilegal en RD",
+      "url": "https://www.diariolibre.com/planeta/medioambiente/2026/11/28/cotorras-pericos-e-iguanas-victimas-del-trafico-ilegal-en-rd/3733578",
+      "date": "2026-11-28T22:30:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -208,7 +208,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Saint Kitts para iniciar la restauración del histórico reloj conmemorativo de Berkeley en 2027",
@@ -227,17 +227,17 @@
       "period": "quincena"
     },
     {
-      "title": "Chastanet para recibir CMEx Lifetime Achievement Award",
-      "title_original": "Chastanet to receive CMEx Lifetime Achievement Award",
-      "url": "https://stluciatimes.com/186045/2026/11/chastanet-to-receive-cmex-lifetime-achievement-award/",
-      "date": "2026-11-22T17:43:02+00:00",
+      "title": "Vehículos abandonados en la unidad de prevención del delito de Dennery",
+      "title_original": "Derelict vehicles removed in Dennery crime prevention drive",
+      "url": "https://stluciatimes.com/186232/2026/11/derelict-vehicles-removed-in-dennery-crime-prevention-drive/",
+      "date": "2026-11-27T20:36:00+00:00",
       "medium": "St. Lucia Times",
       "country": "Santa Lucía",
       "code": "LC",
       "type": "national",
       "color": "#CE3038",
       "image": "flags_news/LC.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "semana"
@@ -352,7 +352,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Gremiales del sector cárnico cuestionan que el INAC tenga que financiar al Inale",
@@ -368,7 +368,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Venezuela ante la COP31: El dilema de Venezuela entre la adicción petrolera y la transición energética",
@@ -448,7 +448,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Revisión del restaurante: Esta excelente-valor bar de vino italiano golpea todas las notas más sabrosas",
@@ -531,20 +531,20 @@
       "period": "semana"
     },
     {
-      "title": "Antalya no era el final",
-      "title_original": "Antalya war nicht das Ende",
-      "url": "https://klimareporter.de/international/antalya-war-nicht-das-ende",
-      "date": "2026-11-27T15:00:00+00:00",
+      "title": "Electricidad como un estado futuro, la biomasa como una mercancía escasa y los riesgos fósiles en peligro",
+      "title_original": "Elektro‑ als Zukunftsstaat, Biomasse als knappes Gut und die fossilen Risiken in der Not",
+      "url": "https://klimareporter.de/strom/elektro-als-zukunftsstaat-biomasse-als-knappes-gut-und-die-fossilen-risiken-in-der-not",
+      "date": "2026-11-29T07:07:22+00:00",
       "medium": "Klimareporter",
       "country": "Alemania",
       "code": "DE",
-      "type": "un",
-      "color": "#009EDB",
-      "image": "un_news/UN.webp",
-      "score": 3,
+      "type": "national",
+      "color": "#003153",
+      "image": "flags_news/DE.webp",
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio está aquí: Mantener la agricultura adecuada para el futuro",
@@ -576,7 +576,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Con la adaptación, la luminaria existente forma parte de la solución – Infogreen",
@@ -627,10 +627,10 @@
       "period": "semana"
     },
     {
-      "title": "Las verduras frescas son una prioridad, la conservación es un suplemento. Ministry of Agriculture on the formation of the food market of Belarus",
-      "title_original": "Свежие овощи - в приоритете, консервация - дополнение. Минсельхозпрод о формировании продовольственного рынка Беларуси",
-      "url": "https://belta.by/society/view/svezhie-ovoschi-v-prioritete-konservatsija-dopolnenie-minselhozprod-o-formirovanii-prodovolstvennogo-813052-2026/",
-      "date": "2026-11-28T08:49:52+00:00",
+      "title": "Traces from weapons coincided with the genotype of a 40-year-old resident of Mogilev – Investigative Committee on the investigation of the robbery of a bank branch",
+      "title_original": "Следы с оружия совпали с генотипом 40-летнего жителя Могилева - СК о расследовании ограбления отделения банка",
+      "url": "https://belta.by/society/view/sledy-s-oruzhija-sovpali-s-genotipom-40-letnego-zhitelja-mogileva-sk-o-rassledovanii-ograblenija-banka-813130-2026/",
+      "date": "2026-11-29T06:55:28+00:00",
       "medium": "BelTA",
       "country": "Bielorrusia",
       "code": "BY",
@@ -723,20 +723,20 @@
       "period": "semana"
     },
     {
-      "title": "En la clínica veterinaria de Kiev lanzó dos cachorros de león en estado grave",
-      "title_original": "В киевскую ветклинику подбросили двух львят в тяжелом состоянии",
-      "url": "https://ecopolitic.com.ua/news/do-kiivskoi-vetkliniki-pidkinuli-dvoh-levenyat-u-vazhkomu-stani-2/",
-      "date": "2026-11-28T07:00:39+00:00",
+      "title": "Cerca de 90 países y 180 empresas han aprobado un plan para lograr la electrificación del 35% en 2035.",
+      "title_original": "Почти 90 стран и 180 компаний одобрили план достичь 35% электрификации к 2035 году",
+      "url": "https://ecopolitic.com.ua/news/pochti-90-stran-i-180-kompanij-odobrili-plan-dostich-35-elektrifikacii-k-2035-godu/",
+      "date": "2026-11-27T10:29:41+00:00",
       "medium": "EcoPolitic",
       "country": "Ucrania",
       "code": "UA",
-      "type": "national",
-      "color": "#C82135",
-      "image": "flags_news/UA.webp",
-      "score": 2,
+      "type": "nature",
+      "color": "#4CAF50",
+      "image": null,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "De la movilización cívica a la gestión sostenible: ¿Qué puede aprender Albania de áreas protegidas en Eslovenia e Italia?",
@@ -755,20 +755,20 @@
       "period": "mes"
     },
     {
-      "title": "Los Pirineos abren una consulta ciudadana sobre el cambio climático",
-      "title_original": "Els Pirineus obren una consulta ciutadana sobre el canvi climàtic",
-      "url": "https://www.diariandorra.ad/nacional/261128/els-pirineus-obren-consulta-ciutadana-sobre-canvi-climatic_209857.html",
-      "date": "2026-11-28T10:08:41+00:00",
+      "title": "Pierre Fauré: “Le damos soluciones a la vivienda, la decisión final es política”",
+      "title_original": "Pierre Fauré: “Donem solucions a l’habitatge, la decisió final és política”",
+      "url": "https://www.diariandorra.ad/la-contra/261129/pierre-faure-donem-solucions-l-habitatge-decisio-final-politica_209890.html",
+      "date": "2026-11-29T04:43:47+00:00",
       "medium": "Diari d'Andorra",
       "country": "Andorra",
       "code": "AD",
       "type": "national",
       "color": "#586169",
       "image": "flags_news/AD.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Un cambio de patrón migratorio reduce la presencia de ánsares en Doñana",
@@ -848,7 +848,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "La sociedad de protección de aves de Serbia dice que la planta PV de 500 hectáreas amenaza la naturaleza",
@@ -883,7 +883,7 @@
       "period": "semana"
     },
     {
-      "title": "Desde la eliminación del PFAS hasta la gestión de los acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
+      "title": "Desde la eliminación del PFAS hasta la gestión de acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
       "title_original": "De l’élimination des PFAS à la gestion des aquifères par l’IA : le projet européen MAR2PROTECT dévoile à Bruxelles ses solutions pour préserver les eaux souterraines",
       "url": "https://bluetunisia.com/fr/articles/communique-de-presse",
       "date": "2026-11-23T12:28:31+00:00",
@@ -899,20 +899,20 @@
       "period": "semana"
     },
     {
-      "title": "Benin y el Togo preparan la gestión conjunta de la cuenca del Mono",
-      "title_original": "Le Bénin et le Togo préparent une gestion commune du bassin du Mono",
-      "url": "https://www.vidome.com/le-benin-et-le-togo-preparent-une-gestion-commune-du-bassin-du-mono",
-      "date": "2026-11-28T13:29:50+00:00",
+      "title": "En Cotonou, el pacto de inundación muestra 52% de logros",
+      "title_original": "À Cotonou, le pacte contre les inondations affiche 52 % de réalisation",
+      "url": "https://www.vidome.com/a-cotonou-le-pacte-contre-les-inondations-affiche-52-de-realisation",
+      "date": "2026-11-25T11:29:42+00:00",
       "medium": "Vidome",
       "country": "Benín",
       "code": "BJ",
-      "type": "national",
-      "color": "#A85E32",
-      "image": "flags_news/BJ.webp",
-      "score": 2,
+      "type": "nature",
+      "color": "#4CAF50",
+      "image": null,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Innovación digital: LIGDI, una aplicación Burkinabe para simplificar las transferencias de dinero entre redes",
@@ -928,7 +928,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Grecia rescató a más de mil migrantes en las aguas de Creta este sábado",
@@ -944,7 +944,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Darboe rechaza los esfuerzos para bloquear el rallye de Boiram",
@@ -992,7 +992,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Comentario en Déficit de formación mental libra afirmación de jugadores guineanos en Europa, defiende Academia Vitalaise por Mamadú N’Bola di Bolanha",
@@ -1040,10 +1040,10 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Maradi: 590 candidatos, incluidas 90 niñas, a las pruebas físicas de la competencia de reclutamiento de agua y bosques",
+      "title": "Maradi: 590 candidatos, incluidas 90 niñas, a las pruebas físicas del Concurso de Reclutamiento de Aguas y Bosques",
       "title_original": "Maradi : 590 candidats, dont 90 filles, aux épreuves physiques du concours de recrutement des agents des Eaux et Forêts",
       "url": "https://anp.ne/maradi-590-candidats-dont-90-filles-aux-epreuves-physiques-du-concours-de-recrutement-des-agents-des-eaux-et-forets/",
       "date": "2026-11-28T18:23:43+00:00",
@@ -1056,7 +1056,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El Papa Leo expresa preocupación por el fracaso de las conversaciones COP31",
@@ -1088,10 +1088,10 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Chimp santuario turismo: los números detrás de la conservación",
+      "title": "Turismo santuario de chimp: los números detrás de la conservación",
       "title_original": "Chimp sanctuary tourism: the numbers behind the conservation",
       "url": "https://awokonewspaper.sl/news/chimps-sanctuary-tourism-numbers/",
       "date": "2026-10-18",
@@ -1139,10 +1139,10 @@
       "period": "semana"
     },
     {
-      "title": "República Centroafricana: residentes de Mbata denuncian el cese de la financiación de las acciones sociales de SCAD",
-      "title_original": "Centrafrique : des habitants de Mbata dénoncent l’arrêt du financement des actions sociales de la SCAD",
-      "url": "https://www.radiondekeluka.org/109042-centrafrique-des-habitants-de-mbata-denoncent-larret-du-financement-des-actions-sociales-de-la-scad",
-      "date": "2026-11-27T09:31:33+00:00",
+      "title": "Bangui: tumbas destruidas en Liton, PK 22, para dar paso a casas",
+      "title_original": "Bangui : des tombes détruites à Liton, au PK 22, pour faire place à des habitations",
+      "url": "https://www.radiondekeluka.org/109075-bangui-des-tombes-detruites-a-liton-au-pk-22-pour-faire-place-a-des-habitations",
+      "date": "2026-11-29T06:50:38+00:00",
       "medium": "Radio Ndeke Luka",
       "country": "República Centroafricana",
       "code": "CF",
@@ -1152,7 +1152,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Conservación: Zonas protegidas en la República Democrática del Congo, hacia un fondo de apoyo a las víctimas y una mejor gestión de las denuncias",
@@ -1235,10 +1235,10 @@
       "period": "semana"
     },
     {
-      "title": "INNOVACIÓN - Mejora digital la vigilancia de áreas protegidas",
-      "title_original": "INNOVATION - Le numérique renforce la surveillance des aires protégées",
-      "url": "https://www.lexpress.mg/2026/11/innovation-le-numerique-renforce-la.html",
-      "date": "2026-11-25T02:45:00+00:00",
+      "title": "FOOD SAFETY - El Primer Ministro pide una estrategia común",
+      "title_original": "SÉCURITÉ ALIMENTAIRE - Le Premier ministre appelle à une stratégie commune",
+      "url": "https://www.lexpress.mg/2026/11/securite-alimentaire-le-premier.html",
+      "date": "2026-11-28T02:50:00+00:00",
       "medium": "L'Express de Madagascar",
       "country": "Madagascar",
       "code": "MG",
@@ -1251,20 +1251,20 @@
       "period": "semana"
     },
     {
-      "title": "FAM presenta nuevo miembro del personal de la sala trasera de Scorchers",
-      "title_original": "FAM unveils new member of Scorchers’ backroom staff",
-      "url": "https://mwnation.com/fam-unveils-new-member-of-scorchers-backroom-staff/",
-      "date": "2026-11-28T08:20:43+00:00",
+      "title": "Gobierno reconoce las dificultades económicas, promete alivio",
+      "title_original": "Government acknowledges economic hardships, promises relief",
+      "url": "https://mwnation.com/government-acknowledges-economic-hardships-promises-relief/",
+      "date": "2026-11-29T05:06:37+00:00",
       "medium": "The Nation",
       "country": "Malaui",
       "code": "MW",
       "type": "national",
       "color": "#A77D4D",
       "image": "flags_news/MW.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Reciclaje: INI",
@@ -1328,7 +1328,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Comentario sobre De la pobreza a la prosperidad: TASAF transforma vidas, restaura la esperanza por experiencias 2",
@@ -1488,7 +1488,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Butterfly Fair en JU destaca la necesidad de conservar la biodiversidad",
@@ -1568,10 +1568,10 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Grupos verdes marcan US$ 15.3bn en la financiación vinculada a la incineración del ADB, Sri Lanka entre los receptores - Business TEN Daily Mirror",
+      "title": "Grupos verdes marcan US$ 15.3bn en la financiación relacionada con la incineración del ADB, Sri Lanka entre los receptores - Business TEN Daily Mirror",
       "title_original": "Green groups flag US$ 15.3bn in ADB’s incineration-linked financing, Sri Lanka among recipients - Business | Daily Mirror",
       "url": "https://www.dailymirror.lk/business/Green-groups-flag-US-15-3bn-in-ADBs-incineration-linked-financing-Sri-Lanka-among-recipients/215-355965",
       "date": "2026-11-28T12:49:02+00:00",
@@ -1584,13 +1584,13 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Opini: Satwa sin protección, ¿no se puede cazar sin fronteras?",
-      "title_original": "Opini: Satwa Tak Dilindungi, Bolehkah Diburu Tanpa Batas?",
-      "url": "https://mongabay.co.id/2026/11/27/opini-satwa-tak-dilindungi-bolehkah-diburu-tanpa-batas/",
-      "date": "2026-11-27T11:48:17+00:00",
+      "title": "Aprender de Tsunami de Menanwai, ¿por qué debería protegerse la isla de Sirumata?",
+      "title_original": "Belajar dari Tsunami Mentawai, Mengapa Pulau Siruamata Harus Dijaga?",
+      "url": "https://mongabay.co.id/2026/11/28/belajar-dari-tsunami-mentawai-mengapa-pulau-siruamata-harus-dijaga/",
+      "date": "2026-11-28T13:20:54+00:00",
       "medium": "Mongabay Indonesia",
       "country": "Indonesia",
       "code": "ID",
@@ -1603,23 +1603,23 @@
       "period": "semana"
     },
     {
-      "title": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Begin with USD₮",
-      "title_original": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
-      "url": "https://laotiantimes.com/2026/11/28/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd%e2%82%ae/",
-      "date": "2026-11-28T07:27:00+00:00",
+      "title": "DPC Dash – Domino’s Pizza China gana el sexto premio de siete estrellas, subrayando su ventaja de control de calidad y la eficiencia operativa sostenible a medida que expande",
+      "title_original": "DPC Dash – Domino’s Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands",
+      "url": "https://laotiantimes.com/2026/11/28/dpc-dash-dominos-pizza-china-wins-sixth-seven-star-award-underscoring-its-quality-control-advantage-and-sustainable-operating-efficiency-as-it-expands/",
+      "date": "2026-11-28T03:00:00+00:00",
       "medium": "Laotian Times",
       "country": "Laos",
       "code": "LA",
       "type": "national",
       "color": "#E8DCC3",
       "image": "flags_news/LA.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Se están realizando esfuerzos para restaurar la Pagoda y Pilares de Paz Japoneses en Sagaing Hill - Global New Light",
+      "title": "Se están realizando esfuerzos para restaurar la Pagoda Japonesa y los Pilares de Paz en Sagaing Hill - Global New Light",
       "title_original": "Efforts underway to restore quake-hit Japanese Pagoda and Peace Pillars on Sagaing Hill - Global New Light",
       "url": "https://www.gnlm.com.mm/efforts-underway-to-restore-quake-hit-japanese-pagoda-and-peace-pillars-on-sagaing-hill/",
       "date": "2026-07-07T12:13:08+00:00",
@@ -1648,7 +1648,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Avaliasaun Impaktu Ambientál no sistema lisensiamentu ba projetu públiku no Rasionaliza Prosedimentu Avaliasaun Ambientál",
@@ -1667,10 +1667,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Los innovadores saudíes toman las tecnologías alimentarias y de agua al mercado",
-      "title_original": "Saudi innovators take food and water technologies to market",
-      "url": "https://www.arabnews.com/green-blue/saudi-innovators-take-food-and-water-technologies-to-market-3013805",
-      "date": "2026-11-27T19:16:00+00:00",
+      "title": "Agit Kabayel conserva el título de peso pesado WBC después de lesión temprana a Nelson Hysa",
+      "title_original": "Agit Kabayel retains WBC heavyweight title after early injury to Nelson Hysa",
+      "url": "https://www.arabnews.com/sport/agit-kabayel-retains-wbc-heavyweight-title-after-early-injury-to-nelson-hysa-3014438",
+      "date": "2026-11-28T23:17:53+00:00",
       "medium": "Arab News",
       "country": "Arabia Saudita",
       "code": "SA",
@@ -1699,23 +1699,23 @@
       "period": "semana"
     },
     {
-      "title": "KAHRAMAA firma contratos estratégicos QAR 3 Billones para desarrollar electricidad, redes de agua",
-      "title_original": "KAHRAMAA signs over QAR 3 Billion strategic contracts to develop electricity, water networks",
-      "url": "https://www.gulf-times.com/article/739057/qatar/kahramaa-signs-over-qar-3-billion-strategic-contracts-to-develop-electricity-water-networks",
-      "date": "2026-11-26T08:57:41+00:00",
+      "title": "Bolsas de Earthna Green Apple Award",
+      "title_original": "Earthna bags Green Apple Award",
+      "url": "https://www.gulf-times.com/article/739196/business/earthna-bags-green-apple-award",
+      "date": "2026-11-29T03:16:56+00:00",
       "medium": "Gulf Times",
       "country": "Catar",
       "code": "QA",
       "type": "national",
       "color": "#8A1538",
       "image": "flags_news/QA.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "semana"
     },
     {
-      "title": "Chelsea sufre tercera pérdida exitosa como Gibbs-White agarra doble para Nottingham Forest",
+      "title": "Chelsea sufre tercera pérdida sucesiva como Gibbs-White agarra doble para Nottingham Forest",
       "title_original": "Chelsea suffer third successive loss as Gibbs-White grabs double for Nottingham Forest",
       "url": "https://cyprus-mail.com/2026/11/28/chelsea-suffer-third-successive-loss-as-gibbs-white-grabs-double-for-nottingham-forest",
       "date": "2026-11-28T13:16:43+00:00",
@@ -1728,20 +1728,20 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Las conversaciones climáticas colapsan sin acuerdo en Cop31 en Turquía",
-      "title_original": "Climate talks collapse without deal at Cop31 in Turkey",
-      "url": "https://www.thenationalnews.com:443/news/mena/2026/11/22/climate-talks-collapse-without-deal-at-cop31-in-turkey/",
-      "date": "2026-11-22T14:04:55.248000+00:00",
+      "title": "El fracaso de Cop31 no dejará de alejarse de los combustibles fósiles, dicen los analistas del clima",
+      "title_original": "Cop31 failure will not stop move away from fossil fuels, climate analysts say",
+      "url": "https://www.thenationalnews.com:443/news/uae/2026/11/23/cop31-talks-failure-will-not-stop-move-away-from-fossil-fuels-climate-analysts-say/",
+      "date": "2026-11-23T15:12:17.174000+00:00",
       "medium": "The National",
       "country": "Emiratos Árabes Unidos",
       "code": "AE",
       "type": "national",
       "color": "#AE2B32",
       "image": "flags_news/AE.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "semana"
@@ -1811,26 +1811,26 @@
       "period": "semana"
     },
     {
-      "title": "Comment on Cash-strapped council demands renewable energy developers put more into community benefit funds by Food+ Fibre+Productor de energía",
-      "title_original": "Comment on Cash-strapped council demands renewable energy developers put more into community benefit funds by Food+Fibre+Energy producer",
-      "url": "https://reneweconomy.com.au/cash-strapped-council-demands-renewable-energy-developers-put-more-into-community-benefit-funds/",
-      "date": "2026-11-28T21:43:03+00:00",
+      "title": "Comentario sobre la transición de energía verde de Australia en el limbo como Victoria Labor aplastado por las fuerzas políticas de derecha por Joachim Staats",
+      "title_original": "Comment on Australia’s green energy transition in limbo as Victoria Labor crushed by right-wing political forces by Joachim Staats",
+      "url": "https://reneweconomy.com.au/australias-green-energy-transition-in-limbo-as-victoria-labor-crushed-by-right-wing-political-forces/",
+      "date": "2026-11-29T06:52:13+00:00",
       "medium": "RenewEconomy",
       "country": "Australia",
       "code": "AU",
       "type": "national",
       "color": "#B74125",
       "image": "flags_news/AU.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
     },
     {
-      "title": "La lucha contra el clima continúa a pesar de las decepciones de la COP31:",
-      "title_original": "Climate fight continues despite COP31 disappointments: Fiji deputy PM Kamikamica",
-      "url": "https://www.postcourier.com.pg/climate-fight-continues-despite-cop31-disappointments-fiji-deputy-pm-kamikamica/",
-      "date": "2026-11-29T01:21:20+00:00",
+      "title": "Las Islas Salomón aseguran 10 millones de dólares para la agricultura y la seguridad alimentaria resistentes al clima",
+      "title_original": "Solomon Islands secures US$10m for climate-resilient agriculture and food security",
+      "url": "https://www.postcourier.com.pg/solomon-islands-secures-us10m-for-climate-resilient-agriculture-and-food-security/",
+      "date": "2026-11-29T04:05:42+00:00",
       "medium": "Post-Courier",
       "country": "Papúa Nueva Guinea",
       "code": "PG",
@@ -1840,7 +1840,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Vanuatu acoge con beneplácito la financiación de Nueva Zelandia para la nueva etapa del parque Feiawa",
