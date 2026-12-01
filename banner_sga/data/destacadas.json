@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:55:35.011004+00:00",
+  "updated_at": "2026-12-01T02:40:39.308984+00:00",
   "editorial_day": "2026-11-30",
   "items": [
     {
@@ -35,10 +35,10 @@
       "period": "semana"
     },
     {
-      "title": "En el Día Nacional de la Conservación, México recuerda que ser megadiverso no es lo mismo que estar protegido",
-      "title_original": "En el Día Nacional de la Conservación, México recuerda que ser megadiverso no es lo mismo que estar protegido",
-      "url": "https://ecoosfera.com/medio-ambiente/desierto-de-los-leones-primer-parque-nacional-mexico-historia/",
-      "date": "2026-11-28T01:03:01+00:00",
+      "title": "Japón logró el primer nacimiento de pingüino saltarrocas del norte por inseminación",
+      "title_original": "Japón logró el primer nacimiento de pingüino saltarrocas del norte por inseminación",
+      "url": "https://ecoosfera.com/sci-innovacion/pinguino-saltarrocas-norte-nacimiento-inseminacion-artificial-japon/",
+      "date": "2026-11-30T20:39:04+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
@@ -48,7 +48,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -115,10 +115,10 @@
       "period": "trimestre"
     },
     {
-      "title": "Estudiantes de Nicaragua presentan soluciones ecológicas en el festival ECOTÓN 2026",
-      "title_original": "Estudiantes de Nicaragua presentan soluciones ecológicas en el festival ECOTÓN 2026",
-      "url": "https://www.canal4.com.ni/estudiantes-de-nicaragua-presentan-soluciones-ecologicas-en-el-festival-ecoton-2026/",
-      "date": "2026-11-30T18:10:57+00:00",
+      "title": "Festival educativo destaca logros y metas alcanzadas por estudiantes de Nicaragua en 2026",
+      "title_original": "Festival educativo destaca logros y metas alcanzadas por estudiantes de Nicaragua en 2026",
+      "url": "https://www.canal4.com.ni/festival-educativo-destaca-logros-y-metas-alcanzadas-por-estudiantes-de-nicaragua-en-2026/",
+      "date": "2026-11-30T22:05:47+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -211,16 +211,16 @@
       "period": "mes"
     },
     {
-      "title": "Sánchez dimite como secretario general de los socialistas españoles",
-      "title_original": "Sánchez dimite como secretario general de los socialistas españoles",
-      "url": "https://www.diariolibre.com/mundo/espana/2026/11/30/sanchez-dimite-como-secretario-general-de-los-socialistas-espanoles/3735591",
-      "date": "2026-11-30T08:08:00+00:00",
+      "title": "De cada RD$100 en alimentación, RD$37 son para comer fuera en RD",
+      "title_original": "De cada RD$100 en alimentación, RD$37 son para comer fuera en RD",
+      "url": "https://www.diariolibre.com/economia/consumo/2026/11/30/de-cada-rd100-en-alimentacion-rd37-son-para-comer-fuera-en-rd/3736102",
+      "date": "2026-11-30T17:19:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
+      "type": "national",
+      "color": "#71CDDA",
+      "image": "flags_news/DO.webp",
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
@@ -243,10 +243,10 @@
       "period": "quincena"
     },
     {
-      "title": "Vehículos abandonados en la unidad de prevención del delito de Dennery",
-      "title_original": "Derelict vehicles removed in Dennery crime prevention drive",
-      "url": "https://stluciatimes.com/186232/2026/11/derelict-vehicles-removed-in-dennery-crime-prevention-drive/",
-      "date": "2026-11-27T20:36:00+00:00",
+      "title": "Los climatólogos instan a la planificación mientras El Niño intensifica, con sequía y calor esperado a principios de 2027",
+      "title_original": "Climatologists urge planning as El Niño intensifies, with drought and heat expected early in 2027",
+      "url": "https://stluciatimes.com/186334/2026/11/climatologists-urge-planning-as-el-nino-intensifies-with-drought-and-heat-expected-early-in-2027/",
+      "date": "2026-12-01T00:02:18+00:00",
       "medium": "St. Lucia Times",
       "country": "Santa Lucía",
       "code": "LC",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Signo esperanzador para los arrecifes de Granadinas como raro coral escalonado encontrado en Battowia – iWitness News",
@@ -275,10 +275,10 @@
       "period": "cuatrimestre"
     },
     {
-      "title": "Área en restauración en Brasil más que triplica en cinco años",
-      "title_original": "Área em restauração no Brasil mais que triplica em cinco anos",
-      "url": "https://oeco.org.br/noticias/area-em-restauracao-no-brasil-mais-que-triplica-em-cinco-anos/",
-      "date": "2026-11-27T20:47:36+00:00",
+      "title": "Tres décadas de estudios apuntan el manejo forestal como solución sostenible para la Amazonía",
+      "title_original": "Três décadas de estudos apontam o manejo florestal como solução sustentável para a Amazônia",
+      "url": "https://oeco.org.br/reportagens/tres-decadas-de-estudos-apontam-o-manejo-florestal-como-solucao-sustentavel-para-a-amazonia/",
+      "date": "2026-11-30T21:57:10+00:00",
       "medium": "((o))eco",
       "country": "Brasil",
       "code": "BR",
@@ -288,7 +288,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "«Megaminería y petróleo debilitan protección de la Amazonía»",
@@ -1030,7 +1030,7 @@
       "title": "Albinismo en Guinea: 6.000 tubos de crema solar movilizados por ARSJPA y sus socios para proteger a las personas vulnerables",
       "title_original": "Albinisme en Guinée : 6 000 tubes de crème solaire mobilisés par l’ARSJPA et ses partenaires pour protéger les personnes vulnérables",
       "url": "https://guineenews.org/2026/11/28/albinisme-en-guinee-6-000-tubes-de-creme-solaire-mobilises-par-larsjpa-et-ses-partenaires-pour-proteger-les-personnes-vulnerables/",
-      "date": "2026-11-28T19:42:37+00:00",
+      "date": "2026-11-28",
       "medium": "Guineenews",
       "country": "Guinea",
       "code": "GN",
@@ -1459,20 +1459,20 @@
       "period": "dia"
     },
     {
-      "title": "Descubre belleza, cultura, aventura de Mantenga!",
-      "title_original": "Discover beauty, culture, adventure of Mantenga!",
-      "url": "https://times.co.sz/49553/tourism/discover-beauty-culture-adventure-of-mantenga/",
-      "date": "2026-11-28T22:39:00+00:00",
+      "title": "Esqueletos de pescado encontrados en bancos de Luphandzane decolorados",
+      "title_original": "Fish skeletons found on discoloured Luphandzane banks",
+      "url": "https://times.co.sz/49601/news/fish-skeletons-found-on-discoloured-luphandzane-banks/",
+      "date": "2026-12-01T01:30:00+00:00",
       "medium": "Times of Eswatini",
       "country": "Esuatini",
       "code": "SZ",
       "type": "national",
       "color": "#A73D30",
       "image": "flags_news/SZ.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Los Arquitectos de Transición: Mujeres que conforman el futuro energético de Sudáfrica",
@@ -1667,20 +1667,20 @@
       "period": "dia"
     },
     {
-      "title": "Aprender de Tsunami de Menanwai, ¿por qué debería protegerse la isla de Sirumata?",
-      "title_original": "Belajar dari Tsunami Mentawai, Mengapa Pulau Siruamata Harus Dijaga?",
-      "url": "https://mongabay.co.id/2026/11/28/belajar-dari-tsunami-mentawai-mengapa-pulau-siruamata-harus-dijaga/",
-      "date": "2026-11-28T13:20:54+00:00",
+      "title": "Annual Forest Fire and Land, Push the Government Enhanced Mitigation",
+      "title_original": "Antisipasi Kebakaran Hutan dan Lahan, Dorong Pemerintah Perkuat Mitigasi",
+      "url": "https://mongabay.co.id/2026/12/01/antisipasi-kebakaran-hutan-dan-lahan-dorong-pemerintah-perkuat-mitigasi/",
+      "date": "2026-12-01T02:00:08+00:00",
       "medium": "Mongabay Indonesia",
       "country": "Indonesia",
       "code": "ID",
       "type": "national",
       "color": "#754528",
       "image": "flags_news/ID.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Laos, WWF Avances para proteger Vientiane’ Nong Kham Saen Wetland",
@@ -1699,36 +1699,36 @@
       "period": "dia"
     },
     {
-      "title": "Myeik University acoge el Foro Internacional de Ciencias Marinas y Ambientales 2026 - Nueva Luz Global de Myanmar",
-      "title_original": "Myeik University hosts International Marine and Environmental Science Forum 2026 - Global New Light Of Myanmar",
-      "url": "https://www.gnlm.com.mm/myeik-university-hosts-international-marine-and-environmental-science-forum-2026/",
-      "date": "2026-11-29T20:18:49+00:00",
+      "title": "Monghsu completó el proyecto de suministro de agua de primavera inspeccionado",
+      "title_original": "Monghsu’s completed spring water supply project inspected",
+      "url": "https://www.gnlm.com.mm/monghsus-completed-spring-water-supply-project-inspected/",
+      "date": "2026-11-30T21:17:30+00:00",
       "medium": "Global New Light of Myanmar",
       "country": "Myanmar",
       "code": "MM",
       "type": "national",
       "color": "#A52B20",
       "image": "flags_news/MM.webp",
-      "score": 2,
-      "title_language": "es",
-      "translation_status": "translated",
-      "period": "semana"
-    },
-    {
-      "title": "COP31 expuso las grietas en la negociación climática, no en cooperación",
-      "title_original": "COP31 exposed the cracks in climate negotiation, not in cooperation",
-      "url": "https://www.eco-business.com/news/cop31-exposed-the-cracks-in-climate-negotiation-not-in-cooperation/",
-      "date": "2026-11-28T16:12:00+00:00",
-      "medium": "Eco-Business",
-      "country": "Singapur",
-      "code": "SG",
-      "type": "un",
-      "color": "#009EDB",
-      "image": "un_news/UN.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
+    },
+    {
+      "title": "El Super El Niño nos recuerda que los derechos migratorios deben ser una prioridad",
+      "title_original": "The Super El Niño reminds us that migration rights must be a priority",
+      "url": "https://www.eco-business.com/opinion/the-super-el-nino-reminds-us-that-migration-rights-must-be-a-priority/",
+      "date": "2026-12-01T02:00:00+00:00",
+      "medium": "Eco-Business",
+      "country": "Singapur",
+      "code": "SG",
+      "type": "national",
+      "color": "#50B9AA",
+      "image": "flags_news/SG.webp",
+      "score": 2,
+      "title_language": "es",
+      "translation_status": "translated",
+      "period": "dia"
     },
     {
       "title": "Kaer Rasik Kuda-Talin: Francisco Xavier Proklama en Francisco Guterres Lú Olo Restaura",
@@ -1830,7 +1830,7 @@
       "title": "Ruben OSIPYAN: \"Traemos tres tipos de capital: financiero, experto y capital de red a través de la diáspora\"",
       "title_original": "Ruben OSIPYAN: \"We bring three types of capital: financial, expertise, and network capital through the diaspora\"",
       "url": "https://www.caucasianjournal.org/2026/11/ruben-osipyan-we-bring-capital.html",
-      "date": "2026-11-16T15:33:52+00:00",
+      "date": "2026-11-16T15:33:52.479000+00:00",
       "medium": "Caucasian Journal",
       "country": "Georgia",
       "code": "GE",
@@ -1939,10 +1939,10 @@
       "period": "bimestre"
     },
     {
-      "title": "SPREP fortalece las alianzas del Océano Pacífico en China",
-      "title_original": "SPREP strengthens Pacific Ocean partnerships in China",
-      "url": "https://www.postcourier.com.pg/sprep-strengthens-pacific-ocean-partnerships-in-china/",
-      "date": "2026-11-29T14:38:13+00:00",
+      "title": "Reforma del transhipment de alta mar crítica para el monitoreo del atún y la protección del tiburón – Bubba Cook",
+      "title_original": "High seas transhipment reform critical to tuna monitoring and shark protection – Bubba Cook",
+      "url": "https://www.postcourier.com.pg/high-seas-transhipment-reform-critical-to-tuna-monitoring-and-shark-protection-bubba-cook/",
+      "date": "2026-11-30T23:47:21+00:00",
       "medium": "Post-Courier",
       "country": "Papúa Nueva Guinea",
       "code": "PG",
@@ -1952,7 +1952,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Vanuatu acoge con beneplácito la financiación de Nueva Zelandia para la nueva etapa del parque Feiawa",
