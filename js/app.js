@@ -5,7 +5,7 @@ const menu = [
   ['Ejes ambientales', base + 'pages/ejes.html'],
   ['Noticias', base + 'pages/noticias.html'],
   ['Participa', base + 'pages/participa.html'],
-  ['Biblioteca', base + 'pages/biblioteca.html'],
+  ['Catálogo', base + 'pages/biblioteca.html'],
   ['Contacto', base + 'pages/contacto.html'],
 ];
 const header = document.querySelector('#site-header');

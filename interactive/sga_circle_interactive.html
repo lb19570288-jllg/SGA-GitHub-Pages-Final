@@ -207,6 +207,67 @@ h1 {
 .center-manual-link:focus-visible .center-disc {
   filter: drop-shadow(0 0 9px #1B396A);
 }
+
+/* Panel de documentación del centro SGA. */
+.documentation-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(470px, calc(100% - 28px));
+  max-height: calc(100% - 28px);
+  overflow: auto;
+  padding: clamp(24px, 5vw, 38px) clamp(18px, 5vw, 36px) 40px;
+  border: 0;
+  border-radius: 34px;
+  background: linear-gradient(42deg, #0D3B17 0%, #145A24 28%, #2E8B37 54%, #70B62C 81%, #EBF5EC 100%);
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 12px 40px #0a301c40;
+}
+.documentation-dialog::backdrop {
+  background: #0a1824ad;
+  backdrop-filter: blur(4px);
+}
+.documentation-dialog h2 {
+  margin: 0 0 26px;
+  color: #fff;
+  font-size: clamp(18px, 4vw, 29px);
+  font-weight: 800;
+  text-shadow: 0 1px 4px #0D3B17b0;
+}
+.documentation-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(12px, 5vw, 28px);
+}
+.documentation-action {
+  display: block;
+  flex: 0 1 132px;
+  min-width: 0;
+  border-radius: 50%;
+  transition: transform .2s ease, filter .2s ease;
+}
+.documentation-action img { display: block; width: 100%; height: auto; }
+.documentation-action:hover { transform: scale(1.06); filter: brightness(1.08); }
+.documentation-action:active { transform: scale(.96); }
+.documentation-action:focus-visible, .documentation-close:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.documentation-close {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: #0D3B17;
+  color: #fff;
+  font: 700 22px Arial, sans-serif;
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+  .documentation-action { transition: none; }
+}
 </style>
   </head>
 
@@ -312,14 +373,16 @@ h1 {
             </text>
           </g>
 
-          <a
+          <g
             class="center-manual-link"
-            href="../docs/TecNM-GA-MA.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Centro interactivo: tocar o hacer clic para abrir el Manual del Sistema de Gestión Ambiental en PDF"
+            role="button"
+            tabindex="0"
+            aria-haspopup="dialog"
+            aria-controls="documentation-dialog"
+            aria-expanded="false"
+            aria-label="Abrir documentación del Sistema de Gestión Ambiental"
           >
-            <title>Abrir manual TecNM-GA-MA (PDF)</title>
+            <title>Abrir documentación del SGA</title>
             <g class="center-disc">
               <circle cx="320" cy="320" r="124" fill="#fff" />
               <circle cx="320" cy="320" r="118" fill="#b38a1b" />
@@ -335,7 +398,7 @@ h1 {
                 aria-label="Logo SGA TecNM"
               />
             </g>
-          </a>
+          </g>
           <defs>
             <linearGradient id="golden" x1="0" y1="0" x2="1" y2="1">
               <stop stop-color="#fffbe2" />
@@ -348,6 +411,19 @@ h1 {
         >Selecciona una de las cuatro áreas del círculo</div
       >
     </main>
+    <dialog class="documentation-dialog" id="documentation-dialog" aria-labelledby="documentation-title">
+      <button type="button" class="documentation-close" id="documentation-close" aria-label="Cerrar documentación">×</button>
+      <h2 id="documentation-title">DOCUMENTACIÓN</h2>
+      <div class="documentation-actions">
+        <a class="documentation-action" href="../docs/TecNM-GA-MA.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consultar el Manual del SGA en PDF" title="Manual del SGA (PDF)">
+          <img src="../img/documentacion/SGA_logo.webp" width="1000" height="1000" alt="" />
+        </a>
+        <a class="documentation-action" href="../docs/TecNM-GA-MA-A05.doc" download="TecNM-GA-MA-A05.doc" aria-label="Descargar programas ambientales del SGA en Word" title="Programas ambientales (DOC)">
+          <img src="../img/documentacion/schedule_SGA.webp" width="1000" height="1000" alt="" />
+        </a>
+      </div>
+    </dialog>
+
     <div
       class="dialog"
       id="dialog"
@@ -1656,19 +1732,35 @@ h1 {
     <!-- 4. JAVASCRIPT: INTERACCIÓN Y CONTROL DE VENTANAS -->
     <script>
 const centerManual = document.querySelector('.center-manual-link');
-if (centerManual) {
-  centerManual.setAttribute('tabindex', '0');
-  centerManual.addEventListener('pointerenter', () => centerManual.classList.add('is-hovered'));
-  centerManual.addEventListener('pointerleave', () => centerManual.classList.remove('is-hovered'));
-  centerManual.addEventListener('focus', () => centerManual.classList.add('is-hovered'));
-  centerManual.addEventListener('blur', () => centerManual.classList.remove('is-hovered'));
-  centerManual.addEventListener('keydown', (e) => {
-    if (e.key === ' ') {
-      e.preventDefault();
-      centerManual.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
-    }
-  });
+const documentationDialog = document.getElementById('documentation-dialog');
+const documentationClose = document.getElementById('documentation-close');
+function openDocumentation() {
+  if (documentationDialog.open) return;
+  documentationDialog.showModal();
+  centerManual.setAttribute('aria-expanded', 'true');
+  documentationClose.focus();
 }
+centerManual.addEventListener('pointerenter', () => centerManual.classList.add('is-hovered'));
+centerManual.addEventListener('pointerleave', () => centerManual.classList.remove('is-hovered'));
+centerManual.addEventListener('focus', () => centerManual.classList.add('is-hovered'));
+centerManual.addEventListener('blur', () => centerManual.classList.remove('is-hovered'));
+centerManual.addEventListener('click', openDocumentation);
+centerManual.addEventListener('keydown', (event) => {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    openDocumentation();
+  }
+});
+documentationClose.addEventListener('click', () => documentationDialog.close());
+documentationDialog.addEventListener('close', () => {
+  centerManual.setAttribute('aria-expanded', 'false');
+  centerManual.focus();
+});
+documentationDialog.addEventListener('click', (event) => {
+  if (event.target !== documentationDialog) return;
+  const rect = documentationDialog.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) documentationDialog.close();
+});
 const sectors = [...document.querySelectorAll('.sector')];
 const descriptions = [
   'USO RACIONAL Y EFICIENTE DEL AGUA',
