@@ -1,5 +1,6 @@
 """Validación previa al despliegue. Sin dependencias ni consultas a Internet."""
 import argparse
+import hashlib
 import json
 from html.parser import HTMLParser
 from pathlib import Path
@@ -10,6 +11,22 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ('index.html', 'pages/aviso-privacidad.html', 'pages/biblioteca.html', 'pages/conoce.html', 'pages/contacto.html', 'pages/educacion.html', 'pages/ejes.html', 'pages/indicadores.html', 'pages/noticias.html', 'pages/participa.html', 'novedades/novedades.html', 'cartelera/cartelera.html')
 PUBLIC_EXT = {'.html','.css','.js','.json','.pdf','.jpg','.jpeg','.png','.webp','.svg','.gif','.mp4','.ico','.woff','.woff2','.ttf','.txt','.webm','.avif'}
+
+# Excepcion de publicacion: solo el documento institucional aprobado.
+DOC_PUBLICO = 'docs/TecNM-GA-MA-A05.doc'
+DOC_SHA256 = '91e5a1607e929d9d2f579e17c74eabc4192e88fc7ce08c666d282d6e6199f2b0'
+
+
+def archivo_publicable(ruta, rel):
+    """Conservar la lista original y autorizar solo el DOC con huella aprobada."""
+    if ruta.suffix.lower() in PUBLIC_EXT:
+        return True
+    if rel.as_posix() != DOC_PUBLICO or ruta.is_symlink():
+        return False
+    if not ruta.is_file() or ruta.stat().st_size >= 100*1024**2:
+        return False
+    with ruta.open('rb') as contenido:
+        return hashlib.file_digest(contenido, 'sha256').hexdigest() == DOC_SHA256
 
 
 def require(condition, message):
@@ -99,7 +116,7 @@ def all_site(root):
         require(not p.is_symlink(),f'Enlace simbólico: {p}')
         if not p.is_file(): continue
         rel=p.relative_to(root)
-        require(rel.as_posix()=='.nojekyll' or (p.suffix.lower() in PUBLIC_EXT and not any(x.startswith('.') for x in rel.parts)),f'Archivo inesperado en sitio público: {rel}')
+        require(rel.as_posix()=='.nojekyll' or (archivo_publicable(p, rel) and not any(x.startswith('.') for x in rel.parts)),f'Archivo inesperado en sitio público: {rel}')
         require(not any(x.lower() in ('private','database','adjuntos','api') for x in rel.parts[:-1]),f'Ruta privada: {rel}')
         require(p.stat().st_size < 100*1024**2,f'Archivo individual de 100 MiB o más: {rel}')
         size+=p.stat().st_size; count+=1

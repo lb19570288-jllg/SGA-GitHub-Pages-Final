@@ -10,7 +10,7 @@ import tempfile
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import quote, urlsplit
 from PIL import Image
-from blindaje import PUBLIC_EXT, all_site
+from blindaje import archivo_publicable, all_site
 
 ROOT = Path(__file__).resolve().parent.parent
 MODULOS = ('novedades', 'cartelera')
@@ -79,7 +79,7 @@ def publicar(destino, usar_git=True):
                 raise SystemExit(f'Enlace simbólico no permitido: {rel}')
             if not ruta.is_file() or any(p.startswith('.') for p in rel.parts):
                 continue
-            if ruta.suffix.lower() not in PUBLIC_EXT:
+            if not archivo_publicable(ruta, rel):
                 raise SystemExit(f'Archivo no publicable: {rel}')
             salida = destino / rel
             salida.parent.mkdir(parents=True, exist_ok=True)
