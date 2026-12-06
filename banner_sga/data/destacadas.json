@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-04T14:07:11.966768+00:00",
-  "editorial_day": "2026-12-04",
+  "updated_at": "2026-12-06T02:01:07.002784+00:00",
+  "editorial_day": "2026-12-05",
   "items": [
     {
-      "title": "Todo lo que el gobierno de Ford está haciendo para alimentar Ontario — y centros de datos AI",
-      "title_original": "Everything the Ford government is doing to power Ontario — and AI data centres",
-      "url": "https://thenarwhal.ca/ontario-electricity-demand-nuclear-energy-expansion/",
-      "date": "2026-12-04T13:00:00+00:00",
+      "title": "27 contaminantes encontrados aguas abajo de minas de carbón B.C. en las principales investigaciones internacionales",
+      "title_original": "27 pollutants found downstream of B.C. coal mines in major international investigation",
+      "url": "https://thenarwhal.ca/international-joint-commission-draft-report/?utm_source=rss",
+      "date": "2026-12-01T18:20:45+00:00",
       "medium": "The Narwhal",
       "country": "Canadá",
       "code": "CA",
       "type": "national",
       "color": "#C62D32",
       "image": "flags_news/CA.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Trump firmó un proyecto de ley que acelera la energía limpia. Los ambientalistas lo odian.",
-      "title_original": "Trump signed a bill that speeds up clean energy. Environmentalists hate it.",
-      "url": "https://grist.org/energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it/",
-      "date": "2026-12-02T00:15:27+00:00",
+      "title": "Las líneas de transmisión son el gran ganador del nuevo proyecto de reforma que permite",
+      "title_original": "Transmission lines are the big winner of new permitting reform bill",
+      "url": "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/",
+      "date": "2026-12-05T14:00:00+00:00",
       "medium": "Grist",
       "country": "Estados Unidos",
       "code": "US",
@@ -32,19 +32,19 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Las galletas para astronautas que están hechas de plástico reciclado",
-      "title_original": "Las galletas para astronautas que están hechas de plástico reciclado",
-      "url": "https://ecoosfera.com/sci-innovacion/galletas-plastico-reciclado-astronautas-ubites/",
-      "date": "2026-12-02T22:08:40+00:00",
+      "title": "Cristina Mittermeier y SeaLegacy: las fotos que le ganaron el mayor premio ambiental de la ONU",
+      "title_original": "Cristina Mittermeier y SeaLegacy: las fotos que le ganaron el mayor premio ambiental de la ONU",
+      "url": "https://ecoosfera.com/medio-ambiente/cristina-mittermeier-premio-campeones-tierra-2026-onu/",
+      "date": "2026-12-05T02:17:03+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
-      "type": "national",
-      "color": "#E4007C",
-      "image": "flags_news/MX.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/UN.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
@@ -83,10 +83,10 @@
       "period": "semana"
     },
     {
-      "title": "Congresistas piden a embajada de EE.UU. en Guatemala supervisar la investigación sobre el asesinato de Solórzano Foppa",
-      "title_original": "Congresistas piden a embajada de EE.UU. en Guatemala supervisar la investigación sobre el asesinato de Solórzano Foppa",
-      "url": "https://prensacomunitaria.org/2026/11/congresistas-piden-a-embajada-de-ee-uu-en-guatemala-supervisar-la-investigacion-sobre-el-asesinato-de-solorzano-foppa/?utm_source=rss&utm_medium=rss&utm_campaign=congresistas-piden-a-embajada-de-ee-uu-en-guatemala-supervisar-la-investigacion-sobre-el-asesinato-de-solorzano-foppa",
-      "date": "2026-11-27T00:00:56+00:00",
+      "title": "Autoridades indígenas exigen a diputados aprobar ley que protege las semillas nativas",
+      "title_original": "Autoridades indígenas exigen a diputados aprobar ley que protege las semillas nativas",
+      "url": "https://prensacomunitaria.org/2026/12/autoridades-indigenas-exigen-a-diputados-aprobar-ley-que-protege-las-semillas-nativas/?utm_source=rss&utm_medium=rss&utm_campaign=autoridades-indigenas-exigen-a-diputados-aprobar-ley-que-protege-las-semillas-nativas",
+      "date": "2026-12-04T23:05:58+00:00",
       "medium": "Prensa Comunitaria",
       "country": "Guatemala",
       "code": "GT",
@@ -96,7 +96,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "quincena"
+      "period": "semana"
     },
     {
       "title": "Exigen garantías para proteger el derecho al agua ante acercamientos con Mekorot",
@@ -115,10 +115,10 @@
       "period": "semana"
     },
     {
-      "title": "Más de 30 estudiantes reciben reconocimientos por su formación en percusión en Managua",
-      "title_original": "Más de 30 estudiantes reciben reconocimientos por su formación en percusión en Managua",
-      "url": "https://www.canal4.com.ni/mas-de-30-estudiantes-reciben-reconocimientos-por-su-formacion-en-percusion-en-managua/",
-      "date": "2026-12-04T03:46:21+00:00",
+      "title": "Taller navideño de escultura con material reciclado fomenta las artes plásticas en Managua",
+      "title_original": "Taller navideño de escultura con material reciclado fomenta las artes plásticas en Managua",
+      "url": "https://www.canal4.com.ni/taller-navideno-de-escultura-con-material-reciclado-fomenta-las-artes-plasticas-en-managua/",
+      "date": "2026-12-05T17:08:47+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Sir Viv pide límites más largos para restaurar el equilibrio entre bate y bola",
@@ -195,20 +195,20 @@
       "period": "semana"
     },
     {
-      "title": "Caricom podría enfrentar US$3.6 billones de factura de envío bajo reglas climáticas de la OMI",
-      "title_original": "Caricom could face US$3.6 billion shipping bill under IMO climate rules",
-      "url": "https://nowgrenada.com/2026/11/caricom-could-face-us3-6-billion-shipping-bill-under-imo-climate-rules/",
-      "date": "2026-11-27T20:10:09+00:00",
+      "title": "GSDTF: Llamada para consultores – Especialista en Finanzas de Conservación Corporativa",
+      "title_original": "GSDTF: Call for consultants – Corporate Conservation Finance Specialist",
+      "url": "https://nowgrenada.com/2026/12/gsdtf-call-for-consultants-corporate-conservation-finance-specialist/?utm_source=rss&utm_medium=rss&utm_campaign=gsdtf-call-for-consultants-corporate-conservation-finance-specialist",
+      "date": "2026-12-04T20:51:29+00:00",
       "medium": "Now Grenada",
       "country": "Granada",
       "code": "GD",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
-      "score": 2,
+      "type": "national",
+      "color": "#926344",
+      "image": "flags_news/GD.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "semana"
     },
     {
       "title": "Daniel Élie, el arquitecto que quería conservar la memoria de Haití, ha fallecido",
@@ -243,20 +243,20 @@
       "period": "mes"
     },
     {
-      "title": "Diario Libre gana galardones en el Premio Pluma Sostenible 2026",
-      "title_original": "Diario Libre gana galardones en el Premio Pluma Sostenible 2026",
-      "url": "https://www.diariolibre.com/revista/sociales/2026/12/03/diario-libre-gana-galardones-en-el-premio-pluma-sostenible-2026/3739567",
-      "date": "2026-12-03T21:07:00+00:00",
+      "title": "Aguaceros en República Dominicana para este sábado y domingo",
+      "title_original": "Aguaceros en República Dominicana para este sábado y domingo",
+      "url": "https://www.diariolibre.com/planeta/clima/2026/12/05/aguaceros-en-republica-dominicana-para-este-sabado-y-domingo/3741117",
+      "date": "2026-12-05T18:59:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Saint Kitts para iniciar la restauración del histórico reloj conmemorativo de Berkeley en 2027",
@@ -307,20 +307,20 @@
       "period": "cuatrimestre"
     },
     {
-      "title": "Rodoanel de BH necesita conectar infraestructura viria y sociobiodiversidad",
-      "title_original": "Rodoanel de BH precisa conectar infraestrutura viária e sociobiodiversidade",
-      "url": "https://oeco.org.br/analises/rodoanel-de-bh-precisa-conectar-infraestrutura-viaria-e-sociobiodiversidade/",
-      "date": "2026-12-04T11:56:00+00:00",
+      "title": "ABC y SBPC repudian PL del gobernador de SP que extingue fondos de instituciones de investigación",
+      "title_original": "ABC e SBPC repudiam PL do governador de SP que extingue fundos de instituições de pesquisas",
+      "url": "https://oeco.org.br/salada-verde/abc-e-sbpc-repudiam-pl-do-governador-de-sp-que-extingue-fundos-de-instituicoes-de-pesquisas/",
+      "date": "2026-12-04T21:38:51+00:00",
       "medium": "((o))eco",
       "country": "Brasil",
       "code": "BR",
       "type": "national",
       "color": "#B22222",
       "image": "flags_news/BR.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "«Megaminería y petróleo debilitan protección de la Amazonía»",
@@ -339,17 +339,17 @@
       "period": "quincena"
     },
     {
-      "title": "Dónde estarán los nuevos empleos del sector energético",
-      "title_original": "Dónde estarán los nuevos empleos del sector energético",
-      "url": "https://youtopiaecuador.com/donde-estaran-nuevos-empleos-sector-energetico/",
-      "date": "2026-12-04T05:01:00+00:00",
+      "title": "Ecuador deberá cumplir reformas de sostenibilidad ante el FMI",
+      "title_original": "Ecuador deberá cumplir reformas de sostenibilidad ante el FMI",
+      "url": "https://youtopiaecuador.com/ecuador-reformas-sostenibilidad-acuerdo-fmi-2027/",
+      "date": "2026-12-05T05:01:00+00:00",
       "medium": "Youtopía",
       "country": "Ecuador",
       "code": "EC",
-      "type": "national",
-      "color": "#F3E6C9",
-      "image": "flags_news/EC.webp",
-      "score": 2,
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/FMI.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "semana"
@@ -387,20 +387,20 @@
       "period": "semana"
     },
     {
-      "title": "Government announceds law on protection of habitats",
-      "title_original": "Regering kondigt wet voor bescherming woon- en leefgebieden af",
-      "url": "https://dwtonline.com/regering-kondigt-wet-voor-bescherming-woon-en-leefgebieden-af/",
-      "date": "2026-12-03T21:29:15+00:00",
+      "title": "Situación económica Suriname favorablemente, pero hay un montón de deberes",
+      "title_original": "Economisch vooruitzicht Suriname gunstig, maar er is veel huiswerk",
+      "url": "https://dwtonline.com/economisch-vooruitzicht-suriname-gunstig-maar-er-is-veel-huiswerk/",
+      "date": "2026-12-06T01:02:00+00:00",
       "medium": "de Ware Tijd",
       "country": "Surinam",
       "code": "SR",
       "type": "national",
       "color": "#FF4500",
       "image": "flags_news/SR.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Agua, medicamentos y un chalet en los Alpes suizos; las recomendaciones para protegerse de los efectos de El Niño",
@@ -496,13 +496,13 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
-      "title": "Irlanda genera más residuos de alimentos y embalaje, pero recicla menos que el promedio de la UE",
-      "title_original": "Ireland generates more food and packaging waste but recycles less than EU average",
-      "url": "https://www.irishexaminer.com/news/arid-41945871.html",
-      "date": "2026-12-03T12:40:00+00:00",
+      "title": "Comentario del restaurante: Un nuevo favorito en este restaurante West Cork con alma verdadera en cada plato",
+      "title_original": "Restaurant review: A new favourite at this West Cork eatery with true soul on every plate",
+      "url": "https://www.irishexaminer.com/food/arid-41945505.html",
+      "date": "2026-12-05T20:00:00+00:00",
       "medium": "Irish Examiner",
       "country": "Irlanda",
       "code": "IE",
@@ -512,7 +512,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "gato gordo sobre el restaurante: pobre cocina y servicio",
@@ -544,7 +544,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "COP31: Principales resultados para la alimentación, los bosques, los océanos y la naturaleza en las conversaciones climáticas de las Naciones Unidas en Antalya",
@@ -579,10 +579,10 @@
       "period": "semana"
     },
     {
-      "title": "La neutralidad climática, pero más barata",
-      "title_original": "Klimaneutralität, aber billiger",
-      "url": "https://klimareporter.de/strom/klimaneutralitaet-aber-billiger",
-      "date": "2026-12-04T07:09:00+00:00",
+      "title": "Quaschning explica: acción constitucional",
+      "title_original": "Quaschning erklärt: Verfassungsklage",
+      "url": "https://klimareporter.de/deutschland/quaschning-erklaert-verfassungsklage",
+      "date": "2026-12-05T14:00:00+00:00",
       "medium": "Klimareporter",
       "country": "Alemania",
       "code": "DE",
@@ -624,7 +624,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Resultados del inventario de protección de plantas 2026 de los bosques de Luxemburgo – Infogreen",
@@ -659,26 +659,26 @@
       "period": "mes"
     },
     {
-      "title": "Notable: El agujero en la capa de ozono es excepcionalmente grande este año.",
-      "title_original": "Opmerkelijk: Het gat in de ozonlaag is dit jaar uitzonderlijk groot",
-      "url": "https://www.change.inc/transities/opmerkelijk-het-gat-in-de-ozonlaag-is-dit-jaar-uitzonderlijk-groot",
-      "date": "2026-12-04T10:40:15+00:00",
+      "title": "Actualización de noticias: Nuclear Energy Company T Horizon seleccionada para los Premios UE de Inversión y Cambio 2026",
+      "title_original": "Nieuwsupdate: Kernenergiebedrijf Thorizon geselecteerd voor EU-investering en Changemaker Awards 2026 uitgereikt",
+      "url": "https://www.change.inc/transities/energie-transitie/nieuwsupdate-kernenergie-scale-up-thorizon-geselecteerd-voor-eu-investering-en-changemaker-awards-2026-uitgereikt",
+      "date": "2026-11-30T06:02:12+00:00",
       "medium": "Change Inc.",
       "country": "Países Bajos",
       "code": "NL",
       "type": "national",
       "color": "#FF6600",
       "image": "flags_news/NL.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Se pagará a los agricultores suizos por reducir las emisiones con arreglo al nuevo régimen climático",
-      "title_original": "Swiss farmers to be paid for cutting emissions under new climate scheme",
-      "url": "https://www.swissinfo.ch/eng/agribusiness/swiss-farmers-to-be-paid-for-cutting-emissions-under-new-climate-scheme/92474222",
-      "date": "2026-12-02T11:03:56+00:00",
+      "title": "El Consejo de Europa quiere que Suiza actúe sobre la resolución del clima de la ECHR",
+      "title_original": "Council of Europe wants Swiss to act on ECHR climate ruling",
+      "url": "https://www.swissinfo.ch/eng/climate-solutions/council-of-europe-urges-bern-to-act-following-the-2024-echr-ruling/92488536?utm_source=multiple&utm_medium=website&utm_campaign=news_en&utm_content=o&utm_term=wpblock_highlighted-compact-news-carousel",
+      "date": "2026-12-04T15:27:31+00:00",
       "medium": "Swissinfo",
       "country": "Suiza",
       "code": "CH",
@@ -691,10 +691,10 @@
       "period": "semana"
     },
     {
-      "title": "Nuevo residente de FEZ \"Brest\" se dedicará a la producción de equipos de ventilación industrial",
-      "title_original": "Новый резидент СЭЗ \"Брест\" займется производством промышленного вентиляционного оборудования",
-      "url": "https://belta.by/economics/view/novyj-rezident-sez-brest-zajmetsja-proizvodstvom-promyshlennogo-ventiljatsionnogo-oborudovanija-814066-2026/",
-      "date": "2026-12-04T13:13:36+00:00",
+      "title": "En Alemania, debido a la escasez de viento y generación solar se ven obligados a quemar aceite de combustible",
+      "title_original": "В Германии из-за дефицита ветровой и солнечной генерации вынуждены сжигать мазут",
+      "url": "https://belta.by/world/view/v-germanii-iz-za-defitsita-vetrovoj-i-solnechnoj-generatsii-vynuzhdeny-szhigat-mazut-814190-2026/",
+      "date": "2026-12-05T15:47:03+00:00",
       "medium": "BelTA",
       "country": "Bielorrusia",
       "code": "BY",
@@ -707,17 +707,17 @@
       "period": "dia"
     },
     {
-      "title": "Ayuda a limpiar la República Checa",
-      "title_original": "Pomozte uklízet Česko",
-      "url": "https://ekolist.cz/cz/zelena-domacnost/rady-a-navody/pomozte-nam-uklizet-cesko-2",
-      "date": "2026-12-04T10:14:00+00:00",
+      "title": "El nuevo sendero de enseñanza en Lošov trae el trabajo de los boscosos y la vida del bosque más cerca de",
+      "title_original": "Nová naučná stezka v Lošově přibližuje práci lesníků i život lesa",
+      "url": "https://ekolist.cz/cz/zpravodajstvi/zpravy/nova-naucna-stezka-v-losove-priblizuje-praci-lesniku-i-zivot-lesa",
+      "date": "2026-12-05T17:05:00+00:00",
       "medium": "Ekolist",
       "country": "Chequia",
       "code": "CZ",
       "type": "national",
       "color": "#8B1538",
       "image": "flags_news/CZ.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -755,20 +755,20 @@
       "period": "quincena"
     },
     {
-      "title": "¿Qué queda de las promesas verdes de Donald Tusk? Evaluado por el Prof. Skubała",
-      "title_original": "Co zostało z zielonych obietnic rządu Donalda Tuska? Ocenia prof. Skubała",
-      "url": "https://smoglab.pl/co-zostalo-z-zielonych-obietnic-rzadu-donalda-tuska-ocenia-prof-skubala/",
-      "date": "2026-12-03T18:15:00+00:00",
+      "title": "\"Esta ciudad está tratando de matarte.\" Los pakistaníes han obtenido acceso a datos",
+      "title_original": "„To miasto próbuje cię zabić”. Pakistańczycy wywalczyli sobie dostęp do danych",
+      "url": "https://smoglab.pl/lahore-smog-pakistan/",
+      "date": "2026-12-05T08:29:30+00:00",
       "medium": "SmogLab",
       "country": "Polonia",
       "code": "PL",
-      "type": "national",
-      "color": "#C92D39",
-      "image": "flags_news/PL.webp",
+      "type": "nature",
+      "color": "#4CAF50",
+      "image": null,
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Coca-Cola, 35 años en Rumania: botellas PET 100% recicladas excepto etiquetas y tapas",
@@ -800,7 +800,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "De la movilización cívica a la gestión sostenible: ¿Qué puede aprender Albania de áreas protegidas en Eslovenia e Italia?",
@@ -832,7 +832,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El 61% de los desechos de la UE ya reciclados pero todavía 113 millones de toneladas terminan en vertederos",
@@ -848,26 +848,26 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Pueblos indígenas de cinco países de América forman alianza frente a la crisis climática",
-      "title_original": "Pueblos indígenas de cinco países de América forman alianza frente a la crisis climática",
-      "url": "https://efeverde.com/pueblos-indigenas-de-cinco-paises-de-america-forman-alianza-frente-a-la-crisis-climatica/",
-      "date": "2026-12-04T09:21:20+00:00",
+      "title": "Las biocostras como clave para recuperar suelos afectados por incendios forestales",
+      "title_original": "Las biocostras como clave para recuperar suelos afectados por incendios forestales",
+      "url": "https://efeverde.com/biocostras-clave-recuperar-suelos-afectados-incendios-forestales/",
+      "date": "2026-12-05T09:30:33+00:00",
       "medium": "EFEverde",
       "country": "España",
       "code": "ES",
-      "type": "un",
-      "color": "#009EDB",
-      "image": "un_news/UNIDO.webp",
+      "type": "national",
+      "color": "#D9A441",
+      "image": "flags_news/ES.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "dia"
     },
     {
-      "title": "λλλνις ταιρία VIEWροσταστασίας τcadeς Ёσς: 4 στος 10 στοος 10 λćενς πετον τόφιιιμα δεχίνει ρενα τίς",
+      "title": "λλλνις ταιρία VIEWροσταστασίας τcadeς Ёσς: 4 στος 10 στος 10 λćενς πετον τόφιιιμα δεχίνει ρενα τίς",
       "title_original": "Ελληνική Εταιρία Προστασίας της Φύσης: 4 στους 10 Έλληνες πολίτες πετούν τρόφιμα δείχνει έρευνα της Metron Analysis",
       "url": "https://greenagenda.gr/122276-2/",
       "date": "2026-12-03T18:02:00+00:00",
@@ -883,26 +883,26 @@
       "period": "semana"
     },
     {
-      "title": "UP FER X: ARERA define las reglas del MMBR",
-      "title_original": "Dispacciamento UP FER X: ARERA definisce le regole per l’MBR",
-      "url": "https://www.rinnovabili.it/energia/infrastrutture/dispacciamento-elettrico-fer-x-regole-arera/",
-      "date": "2026-12-04T11:14:37+00:00",
+      "title": "Drive y retrofit: cómo renovar un soplador con tecnología ABB",
+      "title_original": "Drive e retrofit: come rinnovare una soffiatrice con la tecnologia ABB",
+      "url": "https://www.rinnovabili.it/mercato/le-aziende-informano/drive-e-retrofit-rinnovare-soffiatrice-tecnologia-abb/",
+      "date": "2026-12-04T16:51:59+00:00",
       "medium": "Rinnovabili",
       "country": "Italia",
       "code": "IT",
       "type": "national",
       "color": "#4B61D1",
       "image": "flags_news/IT.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Proyecto portugués de conservación de los polinizadores vence el “European Bee Award 2026”",
-      "title_original": "Projeto português de conservação dos polinizadores vence o “European Bee Award 2026”",
-      "url": "https://wilder.pt/historias/projeto-portugues-de-conservacao-dos-polinizadores-vence-o-european-bee-award-2026",
-      "date": "2026-12-04T10:10:56+00:00",
+      "title": "Lista Roja de la UICN: Baleia-sardinheira y orix-da-Arábia recuperan, moluscos de agua dulce no",
+      "title_original": "Lista Vermelha da UICN: Baleia-sardinheira e órix-da-Arábia recuperam, moluscos de água doce não",
+      "url": "https://wilder.pt/historias/lista-vermelha-da-uicn-baleia-sardinheira-e-orix-da-arabia-recuperam-moluscos-de-agua-doce-nao",
+      "date": "2026-12-04T19:23:08+00:00",
       "medium": "Wilder",
       "country": "Portugal",
       "code": "PT",
@@ -912,45 +912,45 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Fano, 72 hectáreas isla artificial frente a la costa: mil millones de proyectos",
-      "title_original": "Fano, isola artificiale di 72 ettari al largo della costa: progetto da miliardi",
-      "url": "https://sanmarinortv.sm/news/italia-c7/fano-isola-artificiale-di-72-ettari-al-largo-della-costa-progetto-da-miliardi-a299415",
-      "date": "2026-12-04T09:20:39+00:00",
+      "title": "Fútbol femenino: San Marino escribe la historia, Gibraltar ko 3-0",
+      "title_original": "Calcio Femminile: San Marino scrive la storia, Gibilterra ko 3-0",
+      "url": "https://sanmarinortv.sm/sport/calcio-sammarinese-c15/calcio-femminile-san-marino-scrive-la-storia-gibilterra-ko-3-0-a299489",
+      "date": "2026-12-05T07:57:00+00:00",
       "medium": "San Marino RTV",
       "country": "San Marino",
       "code": "SM",
       "type": "national",
       "color": "#B5AD9E",
       "image": "flags_news/SM.webp",
-      "score": 3,
-      "title_language": "es",
-      "translation_status": "translated",
-      "period": "dia"
-    },
-    {
-      "title": "Audición pública HPP de almacenamiento bombeado Bistrica: construcción trasera local, 12 hogares para ser reasentados",
-      "title_original": "Bistrica pumped storage HPP public hearing: locals back construction, 12 households to be resettled",
-      "url": "https://balkangreenenergynews.com/bistrica-pumped-storage-hpp-public-hearing-locals-back-construction-12-households-to-be-resettled/?utm_source=rss&utm_medium=rss&utm_campaign=bistrica-pumped-storage-hpp-public-hearing-locals-back-construction-12-households-to-be-resettled",
-      "date": "2026-12-04T13:36:11+00:00",
-      "medium": "Balkan Green Energy News",
-      "country": "Serbia",
-      "code": "RS",
-      "type": "national",
-      "color": "#A52A36",
-      "image": "flags_news/RS.webp",
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
     },
     {
-      "title": "El avión de El Cairo aterriza en Damasco mientras Egipto restaura los enlaces aéreos directos con Siria después de 14 años",
-      "title_original": "Air Cairo flight lands in Damascus as Egypt restores direct air links with Syria after 14 years",
-      "url": "https://www.egypttoday.com/Article/1/150920/Air-Cairo-flight-lands-in-Damascus-as-Egypt-restores-direct",
-      "date": "2026-12-03T14:11:39+00:00",
+      "title": "Los ambientalistas serbios presentan una denuncia penal sobre el proyecto de litio de Rio Tinto Jadar",
+      "title_original": "Serbian environmentalists file criminal complaint about Rio Tinto’s lithium project Jadar",
+      "url": "https://balkangreenenergynews.com/serbian-environmentalists-file-criminal-complaint-about-rio-tintos-lithium-project-jadar/",
+      "date": "2026-11-30T15:11:24+00:00",
+      "medium": "Balkan Green Energy News",
+      "country": "Serbia",
+      "code": "RS",
+      "type": "national",
+      "color": "#A52A36",
+      "image": "flags_news/RS.webp",
+      "score": 3,
+      "title_language": "es",
+      "translation_status": "translated",
+      "period": "semana"
+    },
+    {
+      "title": "Zona Económica del Canal de Suez, Antipollution Egipto firma acuerdo para establecer una instalación integrada de gestión de residuos",
+      "title_original": "Suez Canal Economic Zone, Antipollution Egypt sign deal to establish integrated waste management facility",
+      "url": "https://www.egypttoday.com/Article/1/150958/Suez-Canal-Economic-Zone-Antipollution-Egypt-sign-deal-to-establish",
+      "date": "2026-12-05T21:32:04+00:00",
       "medium": "Egypt Today",
       "country": "Egipto",
       "code": "EG",
@@ -960,7 +960,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "OCP Maintenance Solutions y Sychem Africa se unen para optimizar el rendimiento de la estación de desalinización",
@@ -976,10 +976,10 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Desde la eliminación del PFAS hasta la gestión de acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
+      "title": "Desde la eliminación del PFAS hasta la gestión de los acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
       "title_original": "De l’élimination des PFAS à la gestion des aquifères par l’IA : le projet européen MAR2PROTECT dévoile à Bruxelles ses solutions pour préserver les eaux souterraines",
       "url": "https://bluetunisia.com/fr/articles/communique-de-presse",
       "date": "2026-11-23T12:28:31+00:00",
@@ -1011,26 +1011,26 @@
       "period": "semana"
     },
     {
-      "title": "Senegal: 1.350 migrantes rescatados en el mar a bordo de nueve canoas en nueve días",
-      "title_original": "Sénégal : 1 350 migrants secourus en mer à bord de neuf pirogues en neuf jours",
-      "url": "https://burkina24.com/2026/12/04/senegal-1-350-migrants-secourus-en-mer-a-bord-de-neuf-pirogues-en-neuf-jours/",
-      "date": "2026-12-04T11:11:10+00:00",
+      "title": "Clima, agua y energía: Saïdou Kinda lanza un grito de alarma en \"Le Monde à la Croisée du Chaos\"",
+      "title_original": "Climat, eau et énergie : Saïdou Kinda lance un cri d’alarme dans « Le Monde à la Croisée du Chaos »",
+      "url": "https://burkina24.com/2026/12/06/climat-eau-et-energie-saidou-kinda-lance-un-cri-dalarme-dans-le-monde-a-la-croisee-du-chaos/",
+      "date": "2026-12-06T01:25:43+00:00",
       "medium": "Burkina24",
       "country": "Burkina Faso",
       "code": "BF",
       "type": "national",
       "color": "#283960",
       "image": "flags_news/BF.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
     },
     {
-      "title": "Libro de Olavo Freire propone un nuevo enfoque a la soberanía y al futuro marítimo del país",
-      "title_original": "Livro de Olavo Freire propõe uma nova abordagem à soberania e ao futuro marítimo do país",
-      "url": "https://expressodasilhas.cv/cultura/2026/12/04/livro-de-olavo-freire-propoe-uma-nova-abordagem-a-soberania-e-ao-futuro-maritimo-do-pais/105813",
-      "date": "2026-12-04T12:29:31+00:00",
+      "title": "Cobertura vegetal en Cabo Verde supera el 22% desde la independencia",
+      "title_original": "Cobertura vegetal em Cabo Verde ultrapassa 22% desde a independência",
+      "url": "https://expressodasilhas.cv/pais/2026/12/05/cobertura-vegetal-em-cabo-verde-ultrapassa-22-desde-a-independencia/105830",
+      "date": "2026-12-05T13:33:05+00:00",
       "medium": "Expresso das Ilhas",
       "country": "Cabo Verde",
       "code": "CV",
@@ -1123,10 +1123,10 @@
       "period": "semana"
     },
     {
-      "title": "Kati: La ministra Doumbia Mariam Tangara saluda a los habitantes que limpian sus propios barrios",
-      "title_original": "Kati : la ministre Doumbia Mariam Tangara salue les habitants qui assainissent eux-mêmes leurs quartiers",
-      "url": "https://malijet.com/actualite_de_la_nation_malienne/313117-kati-la-ministre-doumbia-mariam-tangara-salue-les-habitant.html",
-      "date": "2026-12-04T07:54:15+00:00",
+      "title": "Environment: Mali lanza su primer Foro de Innovación Verde",
+      "title_original": "Environnement : le Mali lance son premier forum de l'innovation verte",
+      "url": "https://malijet.com/a_la_une_du_mali/313129-environnement-le-mali-lance-son-premier-forum-de-linnovat.html",
+      "date": "2026-12-04T20:58:50+00:00",
       "medium": "Malijet",
       "country": "Malí",
       "code": "ML",
@@ -1136,7 +1136,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Burkina defiende la inscripción del primado para bromear sobre el patrimonio de la UNESCO",
@@ -1155,26 +1155,26 @@
       "period": "semana"
     },
     {
-      "title": "COP31: Una Cumbre sobre el clima sin consenso",
-      "title_original": "COP31: A Climate Summit Without Consensus",
-      "url": "https://naturenews.africa/cop31-a-climate-summit-without-consensus/",
-      "date": "2026-12-04T05:57:38+00:00",
+      "title": "Lagos sella 14 propiedades sobre la eliminación ilegal de aguas residuales",
+      "title_original": "Lagos seals 14 properties over illegal wastewater disposal",
+      "url": "https://naturenews.africa/lagos-seals-14-properties-over-illegal-wastewater-disposal/",
+      "date": "2026-12-05T08:13:40+00:00",
       "medium": "NatureNews Africa",
       "country": "Nigeria",
       "code": "NG",
-      "type": "un",
-      "color": "#009EDB",
-      "image": "un_news/UN.webp",
-      "score": 3,
+      "type": "national",
+      "color": "#24376B",
+      "image": "flags_news/NG.webp",
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Desalination: La planta de Mamelles inyectará 50.000 m3 de agua potable al día en el sistema",
-      "title_original": "Dessalement : l’usine des Mamelles injectera 50 000 m³ d’eau potable par jour dans le réseau",
-      "url": "https://lesoleil.sn/actualites/politique/dessalement-lusine-des-mamelles-injectera-50-000-m%c2%b3-deau-potable-par-jour-dans-le-reseau/",
-      "date": "2026-12-03T12:40:59+00:00",
+      "title": "El mercado del miedo (por Aly DIOUF)",
+      "title_original": "Le marché de la peur (Par Aly DIOUF)",
+      "url": "https://lesoleil.sn/le-decodeur/chronique/le-marche-de-la-peur-par-aly-diouf/",
+      "date": "2026-12-05T15:17:49+00:00",
       "medium": "Le Soleil",
       "country": "Senegal",
       "code": "SN",
@@ -1184,10 +1184,10 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Turismo santuario de chimp: los números detrás de la conservación",
+      "title": "Chimp santuario turismo: los números detrás de la conservación",
       "title_original": "Chimp sanctuary tourism: the numbers behind the conservation",
       "url": "https://awokonewspaper.sl/news/chimps-sanctuary-tourism-numbers/",
       "date": "2026-10-18",
@@ -1219,20 +1219,20 @@
       "period": "semana"
     },
     {
-      "title": "SEEG split: 31 December 2026, still far from being achieved",
-      "title_original": "Scission de la SEEG : le 31 décembre 2026, une échéance encore loin d’être acquise",
-      "url": "https://www.gabonreview.com/scission-de-la-seeg-le-31-decembre-2026-une-echeance-encore-loin-detre-acquise/",
-      "date": "2026-12-04T11:25:19+00:00",
+      "title": "62a sesión de la UNSAC: África Central se movilizó en Libreville para asegurar sus mares, ríos y lagos",
+      "title_original": "62e session de l’UNSAC : l’Afrique centrale mobilisée à Libreville pour sécuriser ses mers, fleuves et lacs",
+      "url": "https://www.gabonreview.com/62e-session-de-lunsac-lafrique-centrale-mobilisee-a-libreville-pour-securiser-ses-mers-fleuves-et-lacs/",
+      "date": "2026-12-04T16:24:08+00:00",
       "medium": "Gabon Review",
       "country": "Gabón",
       "code": "GA",
-      "type": "national",
-      "color": "#EDE5D6",
-      "image": "flags_news/GA.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/UN.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El Gobierno y la empresa rusa Nueva Producción de Cacao firman un acuerdo para impulsar la producción y transformación del cacao",
@@ -1267,10 +1267,10 @@
       "period": "semana"
     },
     {
-      "title": "Forest: JICA 600 millones de yenes para la gestión sostenible de las turberas en la RDC",
-      "title_original": "Forêt : 600 millions de yens de la JICA pour la gestion durable des tourbières en RDC",
-      "url": "https://environews-rdc.net/foret-600-millions-de-yens-de-la-jica-pour-la-gestion-durable-des-tourbieres-en-rdc/",
-      "date": "2026-12-03T19:11:22+00:00",
+      "title": "Bosque: Día Nacional del Árbol 2026, el RDC se compromete a plantar dos millones de árboles para 2027 para construir \"ciudades verdes\"",
+      "title_original": "Forêt : Journée Nationale de l’Arbre 2026, la RDC s’engage à planter deux millions d’arbres d’ici 2027 pour bâtir des « villes vertes »",
+      "url": "https://environews-rdc.net/foret-journee-nationale-de-larbre-2026-la-rdc-sengage-a-planter-deux-millions-darbres-dici-2027-pour-batir-des-villes-vertes/",
+      "date": "2026-12-05T09:56:58+00:00",
       "medium": "EnviroNews RDC",
       "country": "República Democrática del Congo",
       "code": "CD",
@@ -1280,23 +1280,23 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Credenciación de las primeras guías locales de Agua Izé y la presentación del nuevo circuito de turismo sostenible y comunitario de la región",
-      "title_original": "Credenciação dos primeiros guias locais de Água Izé e a apresentação do novo circuito de turismo sustentável e comunitário da região",
-      "url": "https://www.telanon.info/sociedade/2026/12/03/55098/credenciacao-dos-primeiros-guias-locais-de-agua-ize-e-a-apresentacao-do-novo-circuito-de-turismo-sustentavel-e-comunitario-da-regiao/",
-      "date": "2026-12-03T20:29:10+00:00",
+      "title": "La iniciativa Cinturón y Ruta del presidente Xi Jinping da señales en Oporto y en el Aeropuerto de Santo Tomé",
+      "title_original": "A iniciativa Cinturão e Rota do Presidente Xi Jinping dá sinais no Porto e no Aeroporto de São Tomé",
+      "url": "https://www.telanon.info/destaques/2026/12/05/55117/a-iniciativa-cinturao-e-rota-do-presidente-xi-jinping-da-sinais-no-porto-e-no-aeroporto-de-sao-tome/",
+      "date": "2026-12-05T16:23:35+00:00",
       "medium": "Téla Nón",
       "country": "Santo Tomé y Príncipe",
       "code": "ST",
       "type": "national",
       "color": "#623B29",
       "image": "flags_news/ST.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Handicap: derechos reconocidos pero la vida siempre se ven afectados por obstáculos",
@@ -1312,10 +1312,10 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "“Ciento setenta y cinco países más tarde, Eritrea: Hegemonías derrotadas, Resiliencia silenciosa y Resuelva verde” Prof. Saleem H. Ali",
+      "title": "“Ciento setenta y cinco países más tarde, Eritrea: Hegemonías derrotadas, Resiliencia silenciosa y Resolve Verde” Prof. Saleem H. Ali",
       "title_original": "“One Hundred Seventy-five Countries Later, Eritrea: Vanquished Hegemonies, Quiet Resilience, and Green Resolve” Prof. Saleem H. Ali",
       "url": "https://shabait.com/2026/09/10/one-hundred-seventy-five-countries-later-eritrea-vanquished-hegemonies-quiet-resilience-and-green-resolve-prof-saleem-h-ali/",
       "date": "2026-09-10T15:39:13+00:00",
@@ -1331,26 +1331,26 @@
       "period": "trimestre"
     },
     {
-      "title": "Cómo el programa de adquisición de KES 20 mil millones de EABL conecta a proveedores locales con la fabricación ecológica",
-      "title_original": "How EABL’s KES 20 billion procurement programme connects local suppliers to green manufacturing",
-      "url": "https://econews.co.ke/2026/12/02/eabl-supplier-spending-20-billion/",
-      "date": "2026-12-02T13:10:38+00:00",
+      "title": "EABL impulsa la meta net-zero a medida que aumentan las emisiones y se deslizan las energías renovables",
+      "title_original": "EABL pushes back net-zero goal as emissions rise and renewables slip",
+      "url": "https://econews.co.ke/2026/12/05/eabl-pushes-back-net-zero-goal-as-emissions-rise-and-renewables-slip/",
+      "date": "2026-12-05T14:57:01+00:00",
       "medium": "EcoNews",
       "country": "Kenia",
       "code": "KE",
       "type": "national",
       "color": "#C8102E",
       "image": "flags_news/KE.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "TRANSPORTE AIR - El enlace entre Mahajanga y Nosy Ser restaurado",
-      "title_original": "TRANSPORT AÉRIEN - La liaison entre Mahajanga et Nosy Be rétablie",
-      "url": "https://www.lexpress.mg/2026/12/transport-aerien-la-liaison-entre.html",
-      "date": "2026-12-04T02:35:00+00:00",
+      "title": "MAHAJANGA - Cuarenta empresarios capacitados en restauración forestal",
+      "title_original": "MAHAJANGA - Quarante entrepreneurs formés à la restauration forestière",
+      "url": "https://www.lexpress.mg/2026/12/mahajanga-quarante-entrepreneurs-formes.html",
+      "date": "2026-12-05T02:45:00+00:00",
       "medium": "L'Express de Madagascar",
       "country": "Madagascar",
       "code": "MG",
@@ -1379,10 +1379,10 @@
       "period": "semana"
     },
     {
-      "title": "Parques Naturales de Casela: Turista herido por cheetah, Autoridad Turística investiga",
-      "title_original": "À Casela Nature Parks : Une touriste blessée par un guépard, la Tourism Authority enquête",
-      "url": "https://lexpress.mu/s/une-touriste-blessee-par-un-guepard-la-tourism-authority-enquete-565334",
-      "date": "2026-12-02T08:30:00+00:00",
+      "title": "U.S.-Africa Business Summit Questions to... Anupah Makoond: \"Investing in biomedical research paves the way for health sovereignty\"",
+      "title_original": "U.S.-Africa Business Summit Questions à... Anupah Makoond : «Investir dans la recherche biomédicale ouvre la voie à la souveraineté sanitaire»",
+      "url": "https://lexpress.mu/s/questions-a-anupah-makoond-investir-dans-la-recherche-biomedicale-ouvre-la-voie-a-la-souverainete-sanitaire-565465",
+      "date": "2026-12-05T13:00:00+00:00",
       "medium": "L'Express",
       "country": "Mauricio",
       "code": "MU",
@@ -1392,29 +1392,29 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Mozambique participa en la sesión de la UNESCO sobre patrimonio cultural inmaterial",
-      "title_original": "Moçambique participa na sessão da UNESCO sobre património cultural imaterial",
-      "url": "https://opais.co.mz/mocambique-participa-na-sessao-da-unesco-sobre-patrimonio-cultural-imaterial/",
-      "date": "2026-12-04T10:50:38+00:00",
+      "title": "Nuevo sistema de agua en Mágoè reduce distancias para mujeres y niños",
+      "title_original": "Novo sistema de água em Mágoè reduz distâncias para mulheres e crianças",
+      "url": "https://opais.co.mz/novo-sistema-de-agua-em-magoe-reduz-distancias-para-mulheres-e-criancas/",
+      "date": "2026-12-05T15:05:07+00:00",
       "medium": "O País",
       "country": "Mozambique",
       "code": "MZ",
-      "type": "un",
-      "color": "#009EDB",
-      "image": "un_news/UNESCO.webp",
+      "type": "national",
+      "color": "#D05A31",
+      "image": "flags_news/MZ.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
     },
     {
-      "title": "Proyectos de obras públicas inteligentes para el clima destinados a crear empleo en las zonas rurales de Rwanda",
-      "title_original": "Climate-smart public works projects set to create jobs in rural Rwanda",
-      "url": "https://www.newtimes.co.rw/article/40962/news/economy/climate-smart-public-works-projects-set-to-create-jobs-in-rural-rwanda",
-      "date": "2026-12-04T12:39:39+00:00",
+      "title": "BK Foundation planta 24.200 árboles en esfuerzo por restaurar tierras degradadas",
+      "title_original": "BK Foundation plants 24,200 trees in effort to restore degraded land",
+      "url": "https://www.newtimes.co.rw/article/40987/news/featured/bk-foundation-plants-24200-treesin-effort-to-restore-degraded-land",
+      "date": "2026-12-05T17:25:32+00:00",
       "medium": "The New Times",
       "country": "Ruanda",
       "code": "RW",
@@ -1443,10 +1443,10 @@
       "period": "semana"
     },
     {
-      "title": "Pedir a DAWASA que incluya empresas de energía renovable en sus sistemas de bombeo de agua",
-      "title_original": "Call for DAWASA to involve renewable energy firms in its water-pumping systems",
-      "url": "https://dailynews.co.tz/call-for-dawasa-to-involve-renewable-energy-firms-in-its-water-pumping-systems/",
-      "date": "2026-12-03T18:07:51+00:00",
+      "title": "Botswana investiga las muertes de más de 40 elefantes después del fracaso de la bomba de agua",
+      "title_original": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "url": "https://dailynews.co.tz/botswana-investigates-deaths-of-over-40-elephants-after-water-pump-failure/",
+      "date": "2026-12-04T08:04:24+00:00",
       "medium": "Daily News",
       "country": "Tanzania",
       "code": "TZ",
@@ -1504,7 +1504,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Etapa fijada para el Maratón Mokhotlong Highlands de LHDA",
@@ -1523,16 +1523,16 @@
       "period": "semana"
     },
     {
-      "title": "Khumalo pide una gobernanza unificada para proteger las finanzas públicas",
-      "title_original": "Khumalo calls for unified governance to protect public finances",
-      "url": "https://times.co.sz/49804/news/khumalo-calls-for-unified-governance-to-protect-public-finances/",
-      "date": "2026-12-03T01:30:00+00:00",
+      "title": "La delegación del Banco Mundial visita Eswatini en misión de proyectos de agua",
+      "title_original": "World Bank delegation visit Eswatini on water projects mission",
+      "url": "https://times.co.sz/49928/news/world-bank-delegation-visit-eswatini-on-water-projects-mission/",
+      "date": "2026-12-04T14:31:39+00:00",
       "medium": "Times of Eswatini",
       "country": "Esuatini",
       "code": "SZ",
-      "type": "national",
-      "color": "#A73D30",
-      "image": "flags_news/SZ.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/World_Bank.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
@@ -1584,7 +1584,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Las Renovables de Kazajstán generan el 8,5% de Electricidad, alcanzando 2026 Meta",
@@ -1600,7 +1600,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Noviembre-2026: siguiendo las iniciativas de política exterior del jefe de Estado",
@@ -1619,20 +1619,20 @@
       "period": "semana"
     },
     {
-      "title": "Kabul Form: El acceso de Afganistán a los recursos y acciones climáticos mundiales en las conferencias sobre el clima",
-      "title_original": "فورم کابل: زمینه دسترسی افغانستان به منابع مالی اقلیمی جهان و اشتراک در کنفرانس‌های اقلیمی فراهم شود",
-      "url": "https://pajhwok.com/fa/2026/12/03/kabul-forum-afghanistan-should-be-given-access-to-global-climate-finance-resources-and-participation-in-climate-conferences/",
-      "date": "2026-12-03T09:58:50+00:00",
+      "title": "La construcción de siete proyectos de agua por valor de más de 39 millones de afganos comenzó en Ghu.",
+      "title_original": "کار ساخت هفت پروژۀ آب‌رسانی به ارزش بیش از ۳۹ میلیون افغانی در غور آغاز شد",
+      "url": "https://pajhwok.com/fa/2026/12/05/construction-work-on-seven-water-supply-projects-valued-at-over-39-million-afghanis-has-begun-in-ghor/",
+      "date": "2026-12-05T09:09:35+00:00",
       "medium": "Pajhwok Afghan News",
       "country": "Afganistán",
       "code": "AF",
       "type": "national",
       "color": "#244CA0",
       "image": "flags_news/AF.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "La cumbre de Dhaka exige vincular la salud mental con la recuperación ambiental",
@@ -1667,20 +1667,20 @@
       "period": "semana"
     },
     {
-      "title": "Sei ballena rebotes, bordes de oryx árabe una vez extinguidos hacia la recuperación: UICN",
-      "title_original": "Sei whale rebounds, once-extinct-in-the-wild Arabian oryx edges towards recovery: IUCN",
-      "url": "https://www.downtoearth.org.in/wildlife-biodiversity/sei-whale-rebounds-once-extinct-in-the-wild-arabian-oryx-edges-towards-recovery-iucn",
-      "date": "2026-12-03T13:35:51+00:00",
+      "title": "'La biota del suelo es el motor de la salud del suelo. Si la biota no está allí, la salud del suelo no puede ser restaurada",
+      "title_original": "'Soil biota is the engine of soil health. If biota is not there soil health cannot be restored'",
+      "url": "https://www.downtoearth.org.in/environment/soil-biota-is-the-engine-of-soil-health-if-biota-is-not-there-soil-health-cannot-be-restored",
+      "date": "2026-12-05T13:09:48+00:00",
       "medium": "Down To Earth",
       "country": "India",
       "code": "IN",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
+      "type": "national",
+      "color": "#FF9933",
+      "image": "flags_news/IN.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Las medidas específicas del DOE apuntan a garantizar la supervivencia de Asiatic Cheetah",
@@ -1696,13 +1696,13 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "Proyecto de restauración de arrecifes de coral Dharavandhoo",
-      "title_original": "Dharavandhoo coral reef restoration project to begin December 12",
-      "url": "https://edition.mv/news/56268",
-      "date": "2026-12-03T13:52:54+00:00",
+      "title": "El líder conservador de España promete 'gobierno estable' después de la victoria electoral",
+      "title_original": "Spain's conservative leader vows 'stable government' after election win",
+      "url": "https://edition.mv/world/56299",
+      "date": "2026-12-05T07:15:50+00:00",
       "medium": "The Edition",
       "country": "Maldivas",
       "code": "MV",
@@ -1712,13 +1712,13 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Nepal hace primeros partidos de ADN de víctimas de inundaciones de agosto",
-      "title_original": "Nepal makes first DNA matches of August flood victims",
-      "url": "https://www.dawn.com/news/2048981/nepal-makes-first-dna-matches-of-august-flood-victims",
-      "date": "2026-12-04T06:55:36+00:00",
+      "title": "India despliega francotiradores, drones, cabras en búsqueda de tigre \"man-eater\"",
+      "title_original": "India deploys snipers, drones, goats in 'man-eater' tiger search",
+      "url": "https://www.dawn.com/news/2049241/india-deploys-snipers-drones-goats-in-man-eater-tiger-search",
+      "date": "2026-12-05T17:01:59+00:00",
       "medium": "Dawn",
       "country": "Pakistán",
       "code": "PK",
@@ -1763,10 +1763,10 @@
       "period": "semana"
     },
     {
-      "title": "Banco de Promoción Agrícola gana dos premios internacionales para 2026",
-      "title_original": "Agricultural Promotion Bank Wins Two International Awards for 2026",
-      "url": "https://laotiantimes.com/2026/12/04/agricultural-promotion-bank-wins-two-international-awards-for-2026/",
-      "date": "2026-12-04T07:07:09+00:00",
+      "title": "Artera recibe el 2026 de Frost & Sullivan en la Estratificación de Cáncer de Seno Contaminado por AI Norteamericano Tecnología Innovación Reconocimiento de Liderazgo para la Excelencia en la Oncología de Precisión Activada por AI",
+      "title_original": "Artera Receives Frost & Sullivan’s 2026 North American AI-Powered Breast Cancer Stratification Technology Innovation Leadership Recognition for Excellence in AI-Enabled Precision Oncology",
+      "url": "https://laotiantimes.com/2026/12/05/artera-receives-frost-sullivans-2026-north-american-ai-powered-breast-cancer-stratification-technology-innovation-leadership-recognition-for-excellence-in-ai-enabled-precision-oncology/",
+      "date": "2026-12-04T19:00:00+00:00",
       "medium": "Laotian Times",
       "country": "Laos",
       "code": "LA",
@@ -1776,7 +1776,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Mandalay Royal Palace Tower Set de Restauración para Jan Completion",
@@ -1795,20 +1795,20 @@
       "period": "semana"
     },
     {
-      "title": "El combustible de aviación sostenible funciona hoy. Entonces, ¿por qué representa menos del 1% del combustible jet?",
-      "title_original": "Sustainable aviation fuel works today. So why does it account for less than 1% of jet fuel?",
-      "url": "https://www.eco-business.com/news/sustainable-aviation-fuel-works-today-so-why-does-it-account-for-less-than-1-of-jet-fuel/",
-      "date": "2026-12-04T06:00:00+00:00",
+      "title": "Con agroforestería, las familias de refugiados rehabilitan paisajes degradados en el campamento de Bangladesh",
+      "title_original": "With agroforestry, refugee families rehabilitate degraded landscape in Bangladesh camp",
+      "url": "https://www.eco-business.com/news/with-agroforestry-refugee-families-rehabilitate-degraded-landscape-in-bangladesh-camp/",
+      "date": "2026-12-02T02:42:00+00:00",
       "medium": "Eco-Business",
       "country": "Singapur",
       "code": "SG",
       "type": "national",
       "color": "#50B9AA",
       "image": "flags_news/SG.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Ai@@",
@@ -1856,7 +1856,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Derecho español, muy derecho, comienzan las conversaciones para formar el próximo govt",
@@ -1875,36 +1875,36 @@
       "period": "semana"
     },
     {
-      "title": "La desalización no puede ser la única solución a la escasez de agua de Chipre, advierte Kokkinos",
-      "title_original": "Desalination cannot be the sole solution to Cyprus’ water scarcity, Kokkinos warns",
-      "url": "https://cyprus-mail.com/2026/12/04/desalination-cannot-be-the-sole-solution-to-cyprus-water-scarcity-kokkinos-warns",
-      "date": "2026-12-04T06:02:00+00:00",
+      "title": "Seis empresas buscan 300 trabajadores egipcios para llenar la escasez de trabajo",
+      "title_original": "Six companies seek 300 Egyptian workers to fill labour shortage",
+      "url": "https://cyprus-mail.com/2026/12/05/six-companies-seek-300-egyptian-workers-to-fill-labour-shortage",
+      "date": "2026-12-05T15:01:24+00:00",
       "medium": "Cyprus Mail",
       "country": "Chipre",
       "code": "CY",
       "type": "national",
       "color": "#B87333",
       "image": "flags_news/CY.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
     },
     {
-      "title": "El fracaso de Cop31 no dejará de alejarse de los combustibles fósiles, dicen los analistas del clima",
-      "title_original": "Cop31 failure will not stop move away from fossil fuels, climate analysts say",
-      "url": "https://www.thenationalnews.com:443/news/uae/2026/11/23/cop31-talks-failure-will-not-stop-move-away-from-fossil-fuels-climate-analysts-say/",
-      "date": "2026-11-23T15:12:17.174000+00:00",
+      "title": "UAE para mostrar los esfuerzos de sostenibilidad del agua en la conferencia de la ONU en Abu Dhabi",
+      "title_original": "UAE to showcase water sustainability efforts at UN conference in Abu Dhabi",
+      "url": "https://www.thenationalnews.com:443/news/uae/2026/12/05/uae-to-showcase-water-sustainability-efforts-at-un-conference-in-abu-dhabi/",
+      "date": "2026-12-05T08:50:36.945000+00:00",
       "medium": "The National",
       "country": "Emiratos Árabes Unidos",
       "code": "AE",
-      "type": "national",
-      "color": "#AE2B32",
-      "image": "flags_news/AE.webp",
-      "score": 2,
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/UN.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "dia"
     },
     {
       "title": "Ruben OSIPYAN: \"Traemos tres tipos de capital: financiero, experto y capital de red a través de la diáspora\"",
@@ -1955,20 +1955,20 @@
       "period": "semana"
     },
     {
-      "title": "Omán Botanic Garden muestra la rica diversidad de plantas de Omán",
-      "title_original": "Oman Botanic Garden showcases Oman’s rich plant diversity",
-      "url": "https://www.omanobserver.om/article/1200592/oman/tourism/oman-botanic-garden-showcases-omans-rich-plant-diversity",
-      "date": "2026-12-02T14:15:45+00:00",
+      "title": "ICV Achievements Book 2026: El viaje de Omán hacia un valor sostenible",
+      "title_original": "ICV Achievements Book 2026: Oman’s journey towards sustainable value",
+      "url": "https://www.omanobserver.om/article/1200678/opinion/icv-achievements-book-2026-omans-journey-towards-sustainable-value",
+      "date": "2026-12-05T12:23:57+00:00",
       "medium": "Oman Observer",
       "country": "Omán",
       "code": "OM",
       "type": "national",
       "color": "#E7D6B5",
       "image": "flags_news/OM.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "&quot; News in Doctors &quot; . 17 siglos de historia médica.",
@@ -1984,7 +1984,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Palestina: Israel destruyó por completo nuestra capacidad de energía renovable",
@@ -2003,17 +2003,17 @@
       "period": "quincena"
     },
     {
-      "title": "Comentario sobre David Davis confirmado como nuevo ministro de energía del estado ... y para volver a gas por Geoff Miell",
-      "title_original": "Comment on David Davis confirmed as state’s new minister for energy … and for getting back on gas by Geoff Miell",
-      "url": "https://reneweconomy.com.au/new-state-lnp-government-confirms-david-davis-as-minister-for-energy-and-getting-back-on-gas/",
-      "date": "2026-12-04T06:39:51+00:00",
+      "title": "Comentario sobre la salida récord de energía renovable y las baterías protegen la red como las chispas de calor más alta demanda por Stan Holmes",
+      "title_original": "Comment on Record renewables output and batteries protect grid as heatwave sparks highest ever demand levels by Stan Holmes",
+      "url": "https://reneweconomy.com.au/record-renewables-output-and-batteries-protect-grid-as-heatwave-sparks-highest-ever-demand-levels/",
+      "date": "2026-12-05T23:24:23+00:00",
       "medium": "RenewEconomy",
       "country": "Australia",
       "code": "AU",
       "type": "national",
       "color": "#B74125",
       "image": "flags_news/AU.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -2048,7 +2048,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "ABM conserva el escudo de bienestar corporativo",
@@ -2112,7 +2112,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Mejora de la resiliencia climática para 7 escuelas primarias en Vava'u y Ha'apai",
