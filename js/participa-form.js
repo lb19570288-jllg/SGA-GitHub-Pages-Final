@@ -85,6 +85,10 @@
   imagenes.addEventListener('change', actualizarImagenes);
   formulario.addEventListener('submit', async evento => {
     evento.preventDefault();
+    if (window.SGAForms.tienePendientes(formulario)) {
+      await window.SGAForms.enviar(formulario, estado, finalizar);
+      return;
+    }
     const seleccionados = temasSeleccionados();
     if (!seleccionados.length) {
       error.hidden = false;
@@ -99,14 +103,16 @@
       window.SGAForms.estado(estado, 'Corrige la selección de imágenes.', 'error');
       return;
     }
-    await window.SGAForms.enviar(formulario, estado, () => {
+    await window.SGAForms.enviar(formulario, estado, finalizar);
+  });
+  function finalizar() {
       limpiarPrevia();
       actualizarResumen();
       actualizarContador();
       actualizarImagenes();
       detalles.open = false;
-    });
-  });
+  }
   actualizarResumen();
   actualizarContador();
+  window.SGAForms.preparar(formulario, estado).catch(err => window.SGAForms.estado(estado, err.message, 'error'));
 }());

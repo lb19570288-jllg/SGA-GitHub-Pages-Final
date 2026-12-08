@@ -1,4 +1,6 @@
 {
-  "api_base": "",
-  "static_pages": true
+    "api_base":  "https://sga-formularios-api.lb19570288.workers.dev/api/",
+    "static_pages":  true,
+    "enabled":  false,
+    "turnstile_site_key":  "0x4AAAAAAGmTjNYJ7jaPYyhz"
 }

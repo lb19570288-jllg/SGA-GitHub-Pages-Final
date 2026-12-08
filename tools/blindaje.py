@@ -127,7 +127,11 @@ def all_site(root):
     cfg=read(root,'js/api-config.json')
     base=cfg.get('api_base','')
     require(cfg.get('static_pages') is True and (not base or (http(base) and urlsplit(base).scheme=='https' and urlsplit(base).path.endswith('/api/') and not urlsplit(base).query and not urlsplit(base).fragment)), 'Configuración pública de API incorrecta')
-    require(set(cfg)<= {'api_base','static_pages'}, 'Configuración pública contiene campos inesperados')
+    require(set(cfg) == {'api_base','static_pages','enabled','turnstile_site_key'}, 'Campos de configuracion publica incorrectos')
+    require(type(cfg.get('enabled')) is bool, 'Estado de envio invalido')
+    require(cfg.get('api_base') == 'https://sga-formularios-api.lb19570288.workers.dev/api/', 'API no autorizada')
+    sitekey = cfg.get('turnstile_site_key')
+    require(isinstance(sitekey, str) and __import__('re').fullmatch(r'[A-Za-z0-9_-]{10,128}', sitekey) is not None, 'Site Key publica invalida')
     banner(root); library(root)
     news=read(root,'data/pages-snapshot/news.json'); records(news.get('items'),'Noticias guardadas',500)
     ids={r.get('id') for r in news['items']}
