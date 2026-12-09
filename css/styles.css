@@ -2133,6 +2133,11 @@ button {
   .ods-actions a { transition: none; }
 }
 
+/* Separación del explorador internacional de investigaciones */
+#featured-essays-grid + .research-heading {
+    margin-top: 30px;
+    padding-left: 15px;
+}
 
 /* Biblioteca: accesos independientes a catálogos externos. */
 .library-catalogues { margin: 0 0 clamp(32px, 5vw, 60px); }
