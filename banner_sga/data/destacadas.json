@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-10T08:47:00.276330+00:00",
+  "updated_at": "2026-12-10T14:31:16.934873+00:00",
   "editorial_day": "2026-12-10",
   "items": [
     {
-      "title": "Carney da a Canadá 23 años para lograr nuevos objetivos climáticos",
-      "title_original": "Carney gives Canada 23 years to achieve new climate goals",
-      "url": "https://thenarwhal.ca/carney-canada-climate-plan-2026/?utm_source=rss",
-      "date": "2026-12-09T15:00:00+00:00",
+      "title": "A medida que la financiación pesquera desaparece, los Guardianes de las Primeras Naciones quedan para recoger las piezas",
+      "title_original": "As fisheries funding disappears, First Nations Guardians are left to pick up the pieces",
+      "url": "https://thenarwhal.ca/bc-fisheries-cuts-salmon-conservation-green-crabs/?utm_source=rss",
+      "date": "2026-12-10T13:00:00+00:00",
       "medium": "The Narwhal",
       "country": "Canadá",
       "code": "CA",
       "type": "national",
       "color": "#C62D32",
       "image": "flags_news/CA.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Las líneas de transmisión son el gran ganador del nuevo proyecto de reforma que permite",
@@ -243,20 +243,20 @@
       "period": "mes"
     },
     {
-      "title": "reducción diputados 2028 en Santo Domingo y otras provincias",
-      "title_original": "reducción diputados 2028 en Santo Domingo y otras provincias",
-      "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/10/reduccion-diputados-2028-en-santo-domingo-y-otras-provincias/3744786",
-      "date": "2026-12-10T00:01:00+00:00",
+      "title": "Ataque con dron en Colombia deja dos muertos",
+      "title_original": "Ataque con dron en Colombia deja dos muertos",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/10/ataque-con-dron-en-colombia-deja-dos-muertos/3745370",
+      "date": "2026-12-10T08:11:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Saint Kitts para iniciar la restauración del histórico reloj conmemorativo de Berkeley en 2027",
@@ -307,20 +307,20 @@
       "period": "semana"
     },
     {
-      "title": "Océano y amenazas renovables: la resistencia ancestral en el litoral del Río Grande del Norte",
-      "title_original": "Oceano e ameaças renováveis: a resistência ancestral no litoral do Rio Grande do Norte",
-      "url": "https://oeco.org.br/reportagens/oceano-e-ameacas-renovaveis-a-resistencia-ancestral-no-litoral-do-rio-grande-do-norte/",
-      "date": "2026-12-08T21:00:00+00:00",
+      "title": "Biblioteca digital reúne materiales gratuitos sobre Ecopsicología",
+      "title_original": "Biblioteca digital reúne materiais gratuitos sobre Ecopsicologia",
+      "url": "https://oeco.org.br/salada-verde/biblioteca-digital-reune-materiais-gratuitos-sobre-ecopsicologia/",
+      "date": "2026-12-10T13:58:00+00:00",
       "medium": "((o))eco",
       "country": "Brasil",
       "code": "BR",
       "type": "national",
       "color": "#B22222",
       "image": "flags_news/BR.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "«Megaminería y petróleo debilitan protección de la Amazonía»",
@@ -387,7 +387,7 @@
       "period": "semana"
     },
     {
-      "title": "Beijing rechaza la injerencia de Estados Unidos en el intento de establecer un órgano de la ONU",
+      "title": "Beijing rechaza la injerencia de Estados Unidos en el intento de establecer el cuerpo de la ONU",
       "title_original": "Beijing verwerpt bemoeienis VS in gooi naar vestiging VN-orgaan",
       "url": "https://dwtonline.com/beijing-verwerpt-bemoeienis-vs-in-gooi-naar-vestiging-vn-orgaan/",
       "date": "2026-12-09T23:01:00+00:00",
@@ -531,10 +531,10 @@
       "period": "quincena"
     },
     {
-      "title": "Estas son las reacciones al acuerdo presupuestario entre los verdes rojos.",
-      "title_original": "Dette er reaksjonene på budsjett­avtalen mellom de rødgrønne",
-      "url": "https://www.energiogklima.no/nyhet/dette-er-reaksjonene-pa-budsjett-avtalen-mellom-de-rodgronne",
-      "date": "2026-12-07T11:08:20+00:00",
+      "title": "2 mil millones más para renovables en U-land: La necesidad es grande",
+      "title_original": "2 milliarder mer til fornybar i u-land: – Behovet er stort",
+      "url": "https://www.energiogklima.no/nyhet/2-milliarder-mer-til-fornybar-i-u-land-behovet-er-stort",
+      "date": "2026-12-10T10:03:11+00:00",
       "medium": "Energi og Klima",
       "country": "Noruega",
       "code": "NO",
@@ -544,7 +544,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "COP31: Principales resultados para la alimentación, los bosques, los océanos y la naturaleza en las conversaciones climáticas de las Naciones Unidas en Antalya",
@@ -563,10 +563,10 @@
       "period": "mes"
     },
     {
-      "title": "Cemvision es elogiada – desarrollo de cemento verde",
-      "title_original": "Cemvision prisas – utvecklar grön cement",
-      "url": "https://www.aktuellhallbarhet.se/ekonomi-och-strategi/affarsstrategi/cemvision-prisas-utvecklar-gron-cement/",
-      "date": "2026-12-10T06:30:00+00:00",
+      "title": "El Parlamento pospone el voto sobre el comercio de emisiones",
+      "title_original": "Parlamentet skjuter upp omröstning om utsläppshandel",
+      "url": "https://www.aktuellhallbarhet.se/miljo-och-klimat/klimatpolitik/parlamentet-skjuter-upp-omrostning-om-utslappshandel/",
+      "date": "2026-12-10T14:05:00+00:00",
       "medium": "Aktuell Hållbarhet",
       "country": "Suecia",
       "code": "SE",
@@ -659,10 +659,10 @@
       "period": "semana"
     },
     {
-      "title": "Actualización de noticias: Boss IEA alienta a los países a reducir las importaciones de fósiles y las aseguradoras afianzan las demandas de batería de enchufe",
-      "title_original": "Nieuwsupdate: Baas IEA spoort landen aan fossiele import af te bouwen en verzekeraars scherpen eisen voor stekkerbatterij aan",
-      "url": "https://www.change.inc/future-leadership/nieuwsupdate-baas-iea-spoort-landen-aan-fossiele-import-af-te-bouwen-en-verzekeraars-scherpen-eisen-voor-stekkerbatterij-aan",
-      "date": "2026-12-10T06:15:29+00:00",
+      "title": "El jurado ha hablado: estos son los 7 finalistas del Premio Nacional del Clima",
+      "title_original": "De jury heeft gesproken: dit zijn de 7 finalisten van de Nationale Klimaat Prijs",
+      "url": "https://www.change.inc/partner/de-jury-heeft-gesproken-dit-zijn-de-zeven-finalisten-van-de-nationale-klimaat-prijs",
+      "date": "2026-12-10T12:00:11+00:00",
       "medium": "Change Inc.",
       "country": "Países Bajos",
       "code": "NL",
@@ -707,7 +707,7 @@
       "period": "semana"
     },
     {
-      "title": "Los hongos pueden ser capaces de restaurar la estructura dañada del hormigón. Los científicos de Viena exploran sus posibilidades.",
+      "title": "Los hongos pueden ser capaces de restaurar la estructura dañada del hormigón. Los científicos de Viena exploran sus opciones.",
       "title_original": "Houby možná dokáží obnovit narušenou strukturu betonu. Jejich možnosti zkoumají vídeňští vědci",
       "url": "https://ekolist.cz/cz/publicistika/civilizace/houby-mozna-dokazi-obnovit-narusenou-strukturu-betonu.jejich-moznosti-zkoumaji-vidensti-vedci",
       "date": "2026-12-10T03:26:00+00:00",
@@ -771,36 +771,36 @@
       "period": "semana"
     },
     {
-      "title": "Coca-Cola, 35 años en Rumania: botellas PET 100% recicladas excepto etiquetas y tapas",
-      "title_original": "Coca-Cola, 35 de ani în România: sticle din PET 100% reciclat, cu excepția etichetelor și a capacelor",
-      "url": "https://green-report.ro/coca-cola-35-de-ani-in-romania-sticle-din-pet-100-reciclat/",
-      "date": "2026-11-25T10:44:33+00:00",
+      "title": "SGR a 3 años: 86.4% retorno y la estaca se mueve en los 6 millones de toneladas restantes de residuos",
+      "title_original": "SGR la 3 ani: 86,4% returnare, iar miza se mută pe restul de 6 milioane de tone de deșeuri",
+      "url": "https://green-report.ro/sgr-la-3-ani-864-returnare-iar-miza-se-muta-pe-restul-de-6-milioane-de-tone-de-deseuri/",
+      "date": "2026-12-10T09:12:57+00:00",
       "medium": "Green Report",
       "country": "Rumanía",
       "code": "RO",
       "type": "national",
       "color": "#3979B7",
       "image": "flags_news/RO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "dia"
     },
     {
-      "title": "De la captura a la confiscación: Ucrania quiere actualizar las reglas para el uso de plantas y animales",
-      "title_original": "От вылова до конфискации: в Украине хотят обновить правила использования растений и животных",
-      "url": "https://ecopolitic.com.ua/news/ot-vylova-do-konfiskacii-v-ukraine-hotyat-obnovit-pravila-ispolzovaniya-rastenij-i-zhivotnyh/",
-      "date": "2026-12-09T14:50:19+00:00",
+      "title": "Ríos en la región de Kiev simplemente borrados de los documentos, para no interferir con el desarrollo de tiras protectoras",
+      "title_original": "Реки на Киевщине просто стерли из документов, чтобы не мешали застройке защитных полос",
+      "url": "https://ecopolitic.com.ua/news/reki-na-kievshhine-prosto-sterli-iz-dokumentov-chtoby-ne-meshali-zastrojke-zashhitnyh-polos/",
+      "date": "2026-12-10T12:14:43+00:00",
       "medium": "EcoPolitic",
       "country": "Ucrania",
       "code": "UA",
       "type": "national",
       "color": "#C82135",
       "image": "flags_news/UA.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Vjo Naerta frente al Convenio de Berna: El diálogo no puede desarrollarse a expensas de la naturaleza",
@@ -819,10 +819,10 @@
       "period": "semana"
     },
     {
-      "title": "Andorra se adhiere a un proyecto europeo para prevenir la extinción del almizcle",
-      "title_original": "Andorra s'adhereix a un projecte europeu per evitar l'extinció de l'almesquera",
-      "url": "https://www.diariandorra.ad/nacional/261209/andorra-s-adhereix-projecte-europeu-per-evitar-l-extincio-l-almesquera_210655.html",
-      "date": "2026-12-09T12:48:46+00:00",
+      "title": "El Conservatorio de Andorra la Vella ofrecerá cinco conciertos gratis durante el ciclo de invierno",
+      "title_original": "El Conservatori d'Andorra la Vella oferirà cinc concerts gratuïts durant el Cicle d'hivern",
+      "url": "https://www.diariandorra.ad/parroquies/261210/conservatori-d-andorra-vella-oferira-cinc-concerts-gratuits-durant-cicle-d-hivern_210753.html",
+      "date": "2026-12-10T11:26:38+00:00",
       "medium": "Diari d'Andorra",
       "country": "Andorra",
       "code": "AD",
@@ -832,7 +832,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "¿Por qué la inteligencia artificial escribe libros y la gente todavía trabaja en minas peligrosas y limpia nuestros residuos?",
@@ -851,20 +851,20 @@
       "period": "dia"
     },
     {
-      "title": "El calentamiento global supera los 2 grados en noviembre, un récord que no significa incumplir el Acuerdo de París",
-      "title_original": "El calentamiento global supera los 2 grados en noviembre, un récord que no significa incumplir el Acuerdo de París",
-      "url": "https://efeverde.com/el-calentamiento-global-supera-los-2-grados-en-noviembre-estamos-incumpliendo-paris-no/",
-      "date": "2026-12-10T03:00:28+00:00",
+      "title": "‘Matar a un oso’: la serie sobre el caso de Cachou que retrata las fracturas sociales",
+      "title_original": "‘Matar a un oso’: la serie sobre el caso de Cachou que retrata las fracturas sociales",
+      "url": "https://efeverde.com/matar-a-un-oso-la-serie-sobre-el-caso-de-cachou-que-retrata-las-fracturas-sociales/",
+      "date": "2026-12-10T09:33:41+00:00",
       "medium": "EFEverde",
       "country": "España",
       "code": "ES",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
-      "score": 3,
+      "type": "national",
+      "color": "#D9A441",
+      "image": "flags_news/ES.webp",
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "EDPSA letter to RIS on food waste management in hotels and restaurants",
@@ -883,10 +883,10 @@
       "period": "quincena"
     },
     {
-      "title": "Emilia Romagna: 100% renovable eléctrica a 2035",
-      "title_original": "Emilia Romagna: 100% di rinnovabili elettriche al 2035",
-      "url": "https://www.rinnovabili.it/energia/efficienza-energetica/legge-clima-emilia-romagna-fer-elettriche/",
-      "date": "2026-12-09T18:36:09+00:00",
+      "title": "Dl bi bills: amendment limiting premiums to renewable infrastructures",
+      "title_original": "Dl bollette bis: emendamento limita sconto corrispettivo a rinnovabili infragruppo",
+      "url": "https://www.rinnovabili.it/energia/fotovoltaico/dl-bollette-bis-tetto-15-euro-mwh-fer-gruppo/",
+      "date": "2026-12-10T10:31:35+00:00",
       "medium": "Rinnovabili",
       "country": "Italia",
       "code": "IT",
@@ -896,7 +896,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Wilder Ciencia: En Ria Formosa, proteger las praderas marinas es proteger el futuro del turismo costero",
@@ -933,7 +933,7 @@
     {
       "title": "Los hogares podrían reducir las facturas de energía en un 76% combinando energía solar, baterías, bombas de calor, EVs",
       "title_original": "Households could cut energy bills by 76% by combining solar, batteries, heat pumps, EVs",
-      "url": "https://balkangreenenergynews.com/households-could-cut-energy-bills-by-76-by-combining-solar-batteries-heat-pumps-evs/?utm_source=rss&utm_medium=rss&utm_campaign=households-could-cut-energy-bills-by-76-by-combining-solar-batteries-heat-pumps-evs",
+      "url": "https://balkangreenenergynews.com/households-could-cut-energy-bills-by-76-by-combining-solar-batteries-heat-pumps-evs/",
       "date": "2026-12-08T14:33:08+00:00",
       "medium": "Balkan Green Energy News",
       "country": "Serbia",
@@ -979,7 +979,7 @@
       "period": "semana"
     },
     {
-      "title": "Desde la eliminación del PFAS hasta la gestión de acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
+      "title": "Desde la eliminación del PFAS hasta la gestión de los acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
       "title_original": "De l’élimination des PFAS à la gestion des aquifères par l’IA : le projet européen MAR2PROTECT dévoile à Bruxelles ses solutions pour préserver les eaux souterraines",
       "url": "https://bluetunisia.com/fr/articles/communique-de-presse",
       "date": "2026-11-23T12:28:31+00:00",
@@ -1011,7 +1011,7 @@
       "period": "dia"
     },
     {
-      "title": "Acceso al agua potable: Gourcy-Ouahigouya red puesta en servicio",
+      "title": "Acceso al agua potable: La red Gourcy-Ouahigouya puesta en servicio",
       "title_original": "‎Accès à l’eau potable : Le réseau Gourcy-Ouahigouya mis en service",
       "url": "https://burkina24.com/2026/12/08/acces-a-leau-potable-le-reseau-gourcy-ouahigouya-mis-en-service/",
       "date": "2026-12-08T17:33:42+00:00",
@@ -1027,26 +1027,26 @@
       "period": "semana"
     },
     {
-      "title": "Praia integra red de 300 ciudades del Fondo Juventud y Acción Climática",
-      "title_original": "​Praia integra rede de 300 cidades do Fundo Juventude e Ação Climática",
-      "url": "https://expressodasilhas.cv/pais/2026/12/09/praia-integra-rede-de-300-cidades-do-fundo-juventude-e-acao-climatica/105881",
-      "date": "2026-12-09T15:07:31+00:00",
+      "title": "Sur Global asume un compromiso de reforzar la asistencia técnica y las políticas de vivienda",
+      "title_original": "Sul Global assume compromisso de reforçar assistência técnica e políticas de habitação",
+      "url": "https://expressodasilhas.cv/politica/2026/12/10/sul-global-assume-compromisso-de-reforcar-assistencia-tecnica-e-politicas-de-habitacao/105888",
+      "date": "2026-12-10T10:46:51+00:00",
       "medium": "Expresso das Ilhas",
       "country": "Cabo Verde",
       "code": "CV",
-      "type": "national",
-      "color": "#303B5C",
-      "image": "flags_news/CV.webp",
+      "type": "nature",
+      "color": "#4CAF50",
+      "image": null,
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Fallecimiento del hombre por el asesinato de Tujereng",
-      "title_original": "Court sentences man to death over Tujereng murder",
-      "url": "https://thepoint.gm/africa/gambia/headlines/court-sentences-man-to-death-over-tujereng-murder",
-      "date": "2026-12-02T11:32:35+00:00",
+      "title": "Gibba insta a la CEI a revisar los nombres desaparecidos en las listas de votantes",
+      "title_original": "Gibba urges IEC to review missing names on voter lists",
+      "url": "https://thepoint.gm/africa/gambia/headlines/gibba-urges-iec-to-review-missing-names-on-voter-lists",
+      "date": "2026-12-10T12:12:40+00:00",
       "medium": "The Point",
       "country": "Gambia",
       "code": "GM",
@@ -1056,7 +1056,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "dia"
     },
     {
       "title": "Las Naciones del África Occidental impulsan a formalizar la conservación de las semillas comunitarias como 2030 límites.",
@@ -1107,10 +1107,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Antes de Votar por el US$5.7 Billion Bea Mountain Deal, Oído de Abogados, Ingenieros, Geólogos, Expertos Ambientales y Financieros, Historiadores y Comunidades Afectadas: Un consejo a los miembros de la Legislatura de Liberia",
-      "title_original": "Before You Vote on the US$5.7 Billion Bea Mountain Deal, Hear from Lawyers, Engineers, Geologists, Environmental and Financial Experts, Historians, and Affected Communities: An Advice to members of the Liberian Legislature",
-      "url": "https://frontpageafricaonline.com/before-you-vote-on-the-us5-7-billion-bea-mountain-deal-hear-from-lawyers-engineers-geologists-environmental-and-financial-experts-historians-and-affected-communities-an-advice-to-members-of-th/",
-      "date": "2026-12-08T06:19:00+00:00",
+      "title": "Liberia: El Palacio Presidencial de Gbarnga se acerca a la compleción pero el equilibrio de contratistas no remunerados mantiene el mobiliario",
+      "title_original": "Liberia: Gbarnga Presidential Palace Nears Completion But Unpaid Contractor Balance Holds Up Furnishing",
+      "url": "https://frontpageafricaonline.com/liberia-gbarnga-presidential-palace-nears-completion-but-unpaid-contractor-balance-holds-up-furnishing/",
+      "date": "2026-12-10T04:38:00+00:00",
       "medium": "FrontPage Africa",
       "country": "Liberia",
       "code": "LR",
@@ -1155,26 +1155,26 @@
       "period": "semana"
     },
     {
-      "title": "China dona $1m para apoyar la recuperación de las inundaciones de Nigeria",
-      "title_original": "China donates $1m to support Nigeria’s flood recovery",
-      "url": "https://naturenews.africa/china-donates-1m-to-support-nigerias-flood-recovery/",
-      "date": "2026-12-09T12:51:41+00:00",
+      "title": "FG busca $694 millones del Banco Mundial, JICA para proyectos de energía renovable",
+      "title_original": "FG seeks $694 million from world bank, JICA for renewable energy projects",
+      "url": "https://naturenews.africa/fg-seeks-694-million-from-world-bank-jica-for-renewable-energy-projects-2/",
+      "date": "2026-12-10T10:57:49+00:00",
       "medium": "NatureNews Africa",
       "country": "Nigeria",
       "code": "NG",
-      "type": "national",
-      "color": "#24376B",
-      "image": "flags_news/NG.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/World_Bank.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Diamaguène Sicap Mbao: 4 men referred for misappropriation and rape of a 15-year-old minor",
-      "title_original": "Diamaguène Sicap Mbao : quatre hommes déférés pour détournement et viol d’une mineure de 15 ans",
-      "url": "https://lesoleil.sn/actualites/societe-fait-divers/diamaguene-sicap-mbao-quatre-hommes-deferes-pour-detournement-et-viol-dune-mineure-de-15-ans/",
-      "date": "2026-12-10T06:54:15+00:00",
+      "title": "Babacar Abba Mbaye, DG de SONAGED: \"Senegal tiene 120 vertederos, todos los factores de contaminación de los recursos hídricos\"",
+      "title_original": "Babacar Abba Mbaye, DG de la SONAGED : « Le Sénégal compte 120 décharges, autant de facteurs de pollution des ressources en eau »",
+      "url": "https://lesoleil.sn/actualites/environnement/babacar-abba-mbaye-dg-de-la-sonaged-le-senegal-compte-120-decharges-autant-de-facteurs-de-pollution-des-ressources-en-eau/",
+      "date": "2026-12-10T11:42:31+00:00",
       "medium": "Le Soleil",
       "country": "Senegal",
       "code": "SN",
@@ -1187,7 +1187,7 @@
       "period": "dia"
     },
     {
-      "title": "Turismo santuario de chimp: los números detrás de la conservación",
+      "title": "Chimp santuario turismo: los números detrás de la conservación",
       "title_original": "Chimp sanctuary tourism: the numbers behind the conservation",
       "url": "https://awokonewspaper.sl/news/chimps-sanctuary-tourism-numbers/",
       "date": "2026-10-18",
@@ -1219,10 +1219,10 @@
       "period": "quincena"
     },
     {
-      "title": "Cáncer: Después de siete años de interrupción, Gabón reactiva la radioterapia",
-      "title_original": "Cancer : après sept ans d’interruption, le Gabon relance la radiothérapie",
-      "url": "https://www.gabonreview.com/cancer-apres-sept-ans-dinterruption-le-gabon-relance-la-radiotherapie/",
-      "date": "2026-12-10T06:01:29+00:00",
+      "title": "Agua potable: hasta el 70% del agua producida en Ntoum no llega a hogares en Libreville",
+      "title_original": "Eau potable : jusqu’à 70 % de l’eau produite à Ntoum ne parvient pas aux ménages de Libreville",
+      "url": "https://www.gabonreview.com/eau-potable-jusqua-70-de-leau-produite-a-ntoum-ne-parvient-pas-aux-menages-de-libreville/",
+      "date": "2026-12-10T08:45:37+00:00",
       "medium": "Gabon Review",
       "country": "Gabón",
       "code": "GA",
@@ -1315,7 +1315,7 @@
       "period": "semana"
     },
     {
-      "title": "“Ciento setenta y cinco países más tarde, Eritrea: Hegemonías derrotadas, Resiliencia silenciosa y Resuelva verde” Prof. Saleem H. Ali",
+      "title": "“Ciento setenta y cinco países más tarde, Eritrea: Hegemonías derrotadas, Resiliencia silenciosa y Resolve Verde” Prof. Saleem H. Ali",
       "title_original": "“One Hundred Seventy-five Countries Later, Eritrea: Vanquished Hegemonies, Quiet Resilience, and Green Resolve” Prof. Saleem H. Ali",
       "url": "https://shabait.com/2026/09/10/one-hundred-seventy-five-countries-later-eritrea-vanquished-hegemonies-quiet-resilience-and-green-resolve-prof-saleem-h-ali/",
       "date": "2026-09-10T15:39:13+00:00",
@@ -1443,17 +1443,17 @@
       "period": "dia"
     },
     {
-      "title": "NCAA apunta el crecimiento del turismo en 2027",
-      "title_original": "NCAA targets tourism growth in 2027",
-      "url": "https://dailynews.co.tz/ncaa-targets-tourism-growth-in-2027/",
-      "date": "2026-12-10T07:38:06+00:00",
+      "title": "Tanzanian lleva la lección de conservación del río Kihansi a la cuenca de Rufiji para proteger sus principales recursos hídricos",
+      "title_original": "Tanzanian takes Kihansi River conservation lesson to Rufiji Basin in bid to protect its major water resources",
+      "url": "https://dailynews.co.tz/tanzanian-takes-kihansi-river-conservation-lesson-to-rufiji-basin-in-bid-to-protect-its-major-water-resources/",
+      "date": "2026-12-10T13:48:33+00:00",
       "medium": "Daily News",
       "country": "Tanzania",
       "code": "TZ",
       "type": "national",
       "color": "#5355A5",
       "image": "flags_news/TZ.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -1555,20 +1555,20 @@
       "period": "semana"
     },
     {
-      "title": "Por qué los equipos de J-League trabajan en energía renovable y agricultura",
-      "title_original": "Ｊリーグのチームが「再エネ＋農業」に取り組む理由とは",
-      "url": "https://www.alterna.co.jp/181098/",
-      "date": "2026-12-06T08:44:41+00:00",
+      "title": "Ene Sour to Awary Matching: La diferencia entre convencional “renovar 100%”",
+      "title_original": "エネ調達はアワリーマッチングへ: 従来の「再エネ100％」との違いは",
+      "url": "https://www.alterna.co.jp/181289/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2582%25a8%25e3%2583%258d%25e8%25aa%25bf%25e9%2581%2594%25e3%2581%25af%25e3%2582%25a2%25e3%2583%25af%25e3%2583%25aa%25e3%2583%25bc%25e3%2583%259e%25e3%2583%2583%25e3%2583%2581%25e3%2583%25b3%25e3%2582%25b0%25e3%2581%25b8-%25e5%25be%2593%25e6%259d%25a5%25e3%2581%25ae%25e3%2580%258c%25e5%2586%258d%25e3%2582%25a8%25e3%2583%258d",
+      "date": "2026-12-10T11:49:39+00:00",
       "medium": "Alterna",
       "country": "Japón",
       "code": "JP",
       "type": "national",
       "color": "#264348",
       "image": "flags_news/JP.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "0 daños a instalaciones de gas en los incendios forestales···· Gas Corporation, Presidente de gestión de desastres",
@@ -1587,16 +1587,16 @@
       "period": "dia"
     },
     {
-      "title": "Kazajstán pretende reducir la pérdida de agua en la mitad, añadir 4 millones de metros cúbicos de almacenamiento en 2030",
-      "title_original": "Kazakhstan Aims to Cut Water Losses in Half, Add 4 Billion Cubic Meters of Storage by 2030",
-      "url": "https://astanatimes.com/2026/12/kazakhstan-aims-to-cut-water-losses-in-half-add-4-billion-cubic-meters-of-storage-by-2030/",
-      "date": "2026-12-08T07:40:02+00:00",
+      "title": "Kazajstán se suma a la Iniciativa del Banco Mundial sobre el Agua, Metas $8,4 millones en inversión",
+      "title_original": "Kazakhstan Joins World Bank’s Water Initiative, Targets $8.4 Billion in Investment",
+      "url": "https://astanatimes.com/2026/12/kazakhstan-joins-world-banks-water-initiative-targets-8-4-billion-in-investment/",
+      "date": "2026-12-08T14:24:55+00:00",
       "medium": "The Astana Times",
       "country": "Kazajistán",
       "code": "KZ",
-      "type": "national",
-      "color": "#40B4CE",
-      "image": "flags_news/KZ.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/World_Bank.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
@@ -1619,10 +1619,10 @@
       "period": "semana"
     },
     {
-      "title": "Las propuestas de inversión de las empresas iraníes, el proyecto del mercado Kunduz",
-      "title_original": "Iranian firms’ investment proposals, Kunduz market project discussed",
-      "url": "https://pajhwok.com/2026/12/09/iranian-firms-investment-proposals-kunduz-market-project-discussed/",
-      "date": "2026-12-09T07:01:54+00:00",
+      "title": "La labor de un proyecto de consolidación offshore comenzó a costa de más de 45 millones de afganos en lentitud.",
+      "title_original": "کار یک پروژۀ تحکیم سواحل دریا به هزینۀ بیش از ۴۵ میلیون افغانی در کندز آغاز شد",
+      "url": "https://pajhwok.com/fa/2026/12/10/%da%a9%d8%a7%d8%b1-%db%8c%da%a9-%d9%be%d8%b1%d9%88%da%98%db%80-%d8%aa%d8%ad%da%a9%db%8c%d9%85-%d8%b3%d9%88%d8%a7%d8%ad%d9%84-%d8%af%d8%b1%db%8c%d8%a7-%d8%a8%d9%87-%d9%87%d8%b2%db%8c%d9%86%db%80-%d8%a8/",
+      "date": "2026-12-10T10:53:42+00:00",
       "medium": "Pajhwok Afghan News",
       "country": "Afganistán",
       "code": "AF",
@@ -1632,7 +1632,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Banco Oriental publica informe de sostenibilidad independiente para 2025",
@@ -1667,10 +1667,10 @@
       "period": "semana"
     },
     {
-      "title": "Corredores de tigre de Gadchiroli: Maharashtra estrecha el alcance del escrutinio de fauna",
-      "title_original": "Gadchiroli's tiger corridors: Maharashtra narrows the scope of wildlife scrutiny",
-      "url": "https://www.downtoearth.org.in/wildlife-biodiversity/gadchirolis-tiger-corridors-maharashtra-narrows-the-scope-of-wildlife-scrutiny",
-      "date": "2026-12-10T06:17:53+00:00",
+      "title": "Lagos de sal desaparecidos: Cómo el cambio climático y la actividad humana amenazan los hábitats flamencos",
+      "title_original": "Vanishing salt lakes: How climate change and human activity are threatening flamingo habitats",
+      "url": "https://www.downtoearth.org.in/wildlife-biodiversity/vanishing-salt-lakes-how-climate-change-and-human-activity-are-threatening-flamingo-habitats",
+      "date": "2026-12-10T10:47:02+00:00",
       "medium": "Down To Earth",
       "country": "India",
       "code": "IN",
@@ -1731,10 +1731,10 @@
       "period": "semana"
     },
     {
-      "title": "Los científicos descubren las ocupaciones que brillan azul, verde &amp; amarillo bajo luz UV - Internacional ← Daily Mirror",
-      "title_original": "Scientists discover porcupines that glow blue, green & yellow under UV light - International | Daily Mirror",
-      "url": "https://www.dailymirror.lk/international/Scientists-discover-porcupines-that-glow-blue-green-yellow-under-UV-light/107-356890",
-      "date": "2026-12-09T17:27:29+00:00",
+      "title": "Hemas Labs lanza el primer centro de salud diario de Sri Lanka, llevando la atención médica preventiva a la vida cotidiana - Comunicados de prensa ← Daily Mirror",
+      "title_original": "Hemas Labs Launches Sri Lanka’s First Everyday Health Hub, Bringing Preventive Healthcare into Daily Life - Press Releases | Daily Mirror",
+      "url": "https://www.dailymirror.lk/press_releases/Hemas-Labs-Launches-Sri-Lankas-First-Everyday-Health-Hub-Bringing-Preventive-Healthcare-into-Daily-Life/335-356942",
+      "date": "2026-12-10T11:47:29+00:00",
       "medium": "Daily Mirror",
       "country": "Sri Lanka",
       "code": "LK",
@@ -1744,20 +1744,20 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Gigi de hierro, armas naturales de Commodo",
-      "title_original": "Gigi Tajam Berlapis Besi, Senjata Alami Komodo Merobek Daging Mangsa",
-      "url": "https://mongabay.co.id/2026/12/10/gigi-tajam-berlapis-besi-senjata-alami-komodo-merobek-daging-mangsa/",
-      "date": "2026-12-10T08:00:08+00:00",
+      "title": "ADB Panel Soroti Project PLTGU Java 1",
+      "title_original": "Panel ADB Soroti Proyek PLTGU Jawa 1",
+      "url": "https://mongabay.co.id/2026/12/10/panel-adb-soroti-proyek-pltgu-jawa-1/",
+      "date": "2026-12-10T09:05:57+00:00",
       "medium": "Mongabay Indonesia",
       "country": "Indonesia",
       "code": "ID",
       "type": "national",
       "color": "#754528",
       "image": "flags_news/ID.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -1811,20 +1811,20 @@
       "period": "semana"
     },
     {
-      "title": "Ai@@",
-      "title_original": "Ai-parapa oan 15.940 mate, komunidade Irabin de Baixo enfrenta dezafiu restaurasaun mangrove",
-      "url": "https://tatoli.tl/2026/11/30/ai-parapa-oan-15-940-mate-komunidade-irabin-de-baixo-enfrenta-dezafiu-restaurasaun-mangrove/",
-      "date": "2026-11-30T10:30:50+00:00",
+      "title": "Inur-hitu Atabae sai area protejida mariña hodi hametin Ekonomia Azúl",
+      "title_original": "Inur-hitu Atabae sai área protejida mariña hodi hametin Ekonomia Azúl",
+      "url": "https://tatoli.tl/2026/12/10/inur-hitu-atabae-sai-area-protejida-marina-hodi-hametin-ekonomia-azul/",
+      "date": "2026-12-10T11:50:40+00:00",
       "medium": "Tatoli",
       "country": "Timor Oriental",
       "code": "TL",
       "type": "national",
       "color": "#BC2937",
       "image": "flags_news/TL.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "dia"
     },
     {
       "title": "Lily Collins cierra el capítulo de ‘Emily in Paris’ en Elie Saab",
@@ -1859,20 +1859,20 @@
       "period": "semana"
     },
     {
-      "title": "QDB lanza 3 programas para fortalecer el ecosistema de inversiones de Qatar",
-      "title_original": "QDB launches 3 programmes to strengthen Qatar’s investment ecosystem",
-      "url": "https://www.gulf-times.com/article/739813/business/qdb-launches-3-programmes-to-strengthen-qatars-investment-ecosystem",
-      "date": "2026-12-08T14:11:45+00:00",
+      "title": "Provincia iraní cierra escuelas, universidades para ahorrar energía",
+      "title_original": "Iranian province closes schools, universities to save energy",
+      "url": "https://www.gulf-times.com/article/739965/region/iranian-province-closes-schools-universities-to-save-energy",
+      "date": "2026-12-10T08:18:53+00:00",
       "medium": "Gulf Times",
       "country": "Catar",
       "code": "QA",
       "type": "national",
       "color": "#8A1538",
       "image": "flags_news/QA.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Proyecto de carretera Limassol-Saittas de “interés público mayor”",
@@ -1910,7 +1910,7 @@
       "title": "Ruben OSIPYAN: \"Traemos tres tipos de capital: financiero, experto y capital de red a través de la diáspora\"",
       "title_original": "Ruben OSIPYAN: \"We bring three types of capital: financial, expertise, and network capital through the diaspora\"",
       "url": "https://www.caucasianjournal.org/2026/11/ruben-osipyan-we-bring-capital.html",
-      "date": "2026-11-16T15:33:52+00:00",
+      "date": "2026-11-16T15:33:52.479000+00:00",
       "medium": "Caucasian Journal",
       "country": "Georgia",
       "code": "GE",
@@ -2003,10 +2003,10 @@
       "period": "mes"
     },
     {
-      "title": "Premier saluda “plan ambicioso” para construir $3 billones de aceros verdes alimentados por hidrógeno renovable",
-      "title_original": "Premier hails “ambitious plan” to build $3 billion green steelworks powered by renewable hydrogen",
-      "url": "https://reneweconomy.com.au/premier-hails-ambitious-plan-to-build-3-billion-green-steelworks-powered-by-renewable-hydrogen/?utm_source=rss&utm_medium=rss&utm_campaign=premier-hails-ambitious-plan-to-build-3-billion-green-steelworks-powered-by-renewable-hydrogen",
-      "date": "2026-12-09T23:32:16+00:00",
+      "title": "Comment on Government that ripped up renewables target now plans a mostly renewable grid, because it's cheaper by Scott S",
+      "title_original": "Comment on Government that ripped up renewables target now plans a mostly renewable grid, because it’s cheaper by Scott S",
+      "url": "https://reneweconomy.com.au/nt-to-have-mostly-green-grid-as-new-10-year-plan-finds-solar-and-batteries-half-the-price-of-gas/",
+      "date": "2026-12-10T10:06:29+00:00",
       "medium": "RenewEconomy",
       "country": "Australia",
       "code": "AU",
@@ -2016,7 +2016,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Nepal pide una alianza de montaña y el Pacífico sobre la acción climática",
