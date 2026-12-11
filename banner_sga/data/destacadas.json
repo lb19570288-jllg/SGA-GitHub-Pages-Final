@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:32:09.568014+00:00",
+  "updated_at": "2026-12-11T20:17:39.288986+00:00",
   "editorial_day": "2026-12-11",
   "items": [
     {
@@ -147,17 +147,17 @@
       "period": "semana"
     },
     {
-      "title": "Maury: La ocupación Marina sumerge otro 20 por ciento sobre Acción de Gracias",
-      "title_original": "Maury: Marina occupancy plunges another 20 percent over Thanksgiving",
-      "url": "https://tribune242.com/news/2026/dec/11/maury-marina-occupancy-plunges-another-20-percent-over-thanksgiving/",
-      "date": "2026-12-11T13:07:00+00:00",
+      "title": "Proyecto Eleuthera que provoca miedo a la zona marina protegida",
+      "title_original": "Eleuthera project sparking marine protected area fear",
+      "url": "https://tribune242.com/news/2026/dec/11/eleuthera-project-sparking-marine-protected-area-fear/",
+      "date": "2026-12-11T14:06:00+00:00",
       "medium": "The Tribune",
       "country": "Bahamas",
       "code": "BS",
       "type": "national",
       "color": "#F4C8CF",
       "image": "flags_news/BS.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -243,20 +243,20 @@
       "period": "mes"
     },
     {
-      "title": "Citi proyecta RD mantendrá sólido crecimiento económico en 2027",
-      "title_original": "Citi proyecta RD mantendrá sólido crecimiento económico en 2027",
-      "url": "https://www.diariolibre.com/economia/macroeconomia/2026/12/10/citi-proyecta-rd-mantendra-solido-crecimiento-economico-en-2027/3745909",
-      "date": "2026-12-10T16:25:00+00:00",
+      "title": "Madre e hija no eran rehenes: quedaron atrapadas en tiroteo en SDE",
+      "title_original": "Madre e hija no eran rehenes: quedaron atrapadas en tiroteo en SDE",
+      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/madre-e-hija-no-eran-rehenes-quedaron-atrapadas-en-tiroteo-en-sde/3746788",
+      "date": "2026-12-11T12:27:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Saint Kitts para iniciar la restauración del histórico reloj conmemorativo de Berkeley en 2027",
@@ -307,20 +307,20 @@
       "period": "semana"
     },
     {
-      "title": "Jiboia-do-Ribeira moviliza investigadores contra la amenaza del tráfico",
-      "title_original": "Jiboia-do-Ribeira mobiliza pesquisadores contra ameaça do tráfico",
-      "url": "https://oeco.org.br/reportagens/jiboia-do-ribeira-mobiliza-pesquisadores-contra-ameaca-do-trafico/",
-      "date": "2026-12-10T22:48:03+00:00",
+      "title": "Sociedad civil y ONG piden regulación de la profesión de brigadista forestal",
+      "title_original": "Sociedade civil e ONGs pedem regulamentação da profissão de brigadista florestal",
+      "url": "https://oeco.org.br/salada-verde/sociedade-civil-e-ongs-pedem-regulamentacao-da-profissao-de-brigadista-florestal/",
+      "date": "2026-12-11T19:34:22+00:00",
       "medium": "((o))eco",
       "country": "Brasil",
       "code": "BR",
       "type": "national",
       "color": "#B22222",
       "image": "flags_news/BR.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "«Megaminería y petróleo debilitan protección de la Amazonía»",
@@ -819,20 +819,20 @@
       "period": "semana"
     },
     {
-      "title": "El Conservatorio de Andorra la Vella ofrecerá cinco conciertos gratis durante el ciclo de invierno",
-      "title_original": "El Conservatori d'Andorra la Vella oferirà cinc concerts gratuïts durant el Cicle d'hivern",
-      "url": "https://www.diariandorra.ad/parroquies/261210/conservatori-d-andorra-vella-oferira-cinc-concerts-gratuits-durant-cicle-d-hivern_210753.html",
-      "date": "2026-12-10T11:26:38+00:00",
+      "title": "El CPI modera cuatro décimas y es 4,3%",
+      "title_original": "L'IPC es modera quatre dècimes i se situa en el 4,3%",
+      "url": "https://www.diariandorra.ad/nacional/261211/l-ipc-modera-quatre-decimes-i-situa-4-3_210836.html",
+      "date": "2026-12-11T16:17:43+00:00",
       "medium": "Diari d'Andorra",
       "country": "Andorra",
       "code": "AD",
       "type": "national",
       "color": "#586169",
       "image": "flags_news/AD.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "¿Por qué la inteligencia artificial escribe libros y la gente todavía trabaja en minas peligrosas y limpia nuestros residuos?",
@@ -867,10 +867,10 @@
       "period": "dia"
     },
     {
-      "title": "ΔδιCorrecto: πYouο 中文φιια το το το το το το τονο το το το το το το εο γινια τοusς εο",
-      "title_original": "Δαδιά: Υποψήφιο για το Ευρωπαϊκό Βραβείο Natura 2000 το έργο του ΟΦΥΠΕΚΑ για τους Μαυρόγυπες",
-      "url": "https://greenagenda.gr/dadia-ypopsifio-gia-to-evropaiko-vraveio-natura-2000-to-ergo-tou-ofypeka-gia-tous-mavrogypes/",
-      "date": "2026-12-10T15:13:29+00:00",
+      "title": "ενισταЁαροyou: TELÉFONO KINGα listenακτσσα στα «Aπλτα Βοντα δσχορό δίίν δίν προσταιας για 65 τοχλμ.",
+      "title_original": "Παπασταύρου: Το Καϊμακτσαλάν στα «Απάτητα Βουνά» – Ισχυρό δίχτυ προστασίας για 65 τ.χλμ. εντός του δικτύου Natura 2000",
+      "url": "https://greenagenda.gr/papastavrou-to-kaimaktsalan-sta-apatita-vouna-ischyro-dichty-prostasias-gia-65-t-chlm-entos-tou-diktyou-natura-2000/",
+      "date": "2026-12-11T15:41:06+00:00",
       "medium": "Greenagenda",
       "country": "Grecia",
       "code": "GR",
@@ -880,13 +880,13 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "hidrógeno renovable, fuera de las bandas del primer procedimiento competitivo. Preguntas para febrero 2027",
-      "title_original": "Idrogeno rinnovabile, fuori i bandi della prima procedura competitiva. Domande entro febbraio 2027",
-      "url": "https://www.rinnovabili.it/energia/idrogeno/idrogeno-rinnovabile-bandi-pubblicati-domande-entro-febbraio-2027/",
-      "date": "2026-12-11T11:31:14+00:00",
+      "title": "Alemania aprueba el paquete de reforma de la energía renovable",
+      "title_original": "La Germania approva il pacchetto di riforma delle energie rinnovabili",
+      "url": "https://www.rinnovabili.it/energia/eolico/germania-sussidi-rinnovabili/",
+      "date": "2026-12-11T14:48:47+00:00",
       "medium": "Rinnovabili",
       "country": "Italia",
       "code": "IT",
@@ -995,10 +995,10 @@
       "period": "mes"
     },
     {
-      "title": "El Parlamento de Benin aprueba un tratado de alta mar",
-      "title_original": "Le Parlement béninois autorise la ratification du traité sur la haute mer",
-      "url": "https://www.vidome.com/le-parlement-beninois-autorise-la-ratification-du-traite-sur-la-haute-mer",
-      "date": "2026-12-10T07:29:54+00:00",
+      "title": "En Calavi, el diagnóstico de úlcera Buruli en el corazón de una conferencia",
+      "title_original": "À Calavi, le diagnostic de l’ulcère de Buruli au cœur d’un colloque",
+      "url": "https://www.vidome.com/a-calavi-le-diagnostic-de-l-ulcere-de-buruli-au-coeur-d-un-colloque",
+      "date": "2026-12-11T14:29:49+00:00",
       "medium": "Vidome",
       "country": "Benín",
       "code": "BJ",
@@ -1008,7 +1008,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Acceso al agua potable: La red Gourcy-Ouahigouya puesta en servicio",
@@ -1155,20 +1155,20 @@
       "period": "dia"
     },
     {
-      "title": "Forzar la prohibición del mercurio, proteger la salud pública — BAN Toxics urge a la govt de Filipinas",
-      "title_original": "Enforce Mercury Ban, Protect Public Health — BAN Toxics Urges Philippine Govt",
-      "url": "https://naturenews.africa/enforce-mercury-ban-protect-public-health-ban-toxics-urges-philippine-govt/",
-      "date": "2026-12-10T20:36:26+00:00",
+      "title": "UE para alimentar 159 centros de salud con energía solar",
+      "title_original": "EU to power 159 health centres with solar energy",
+      "url": "https://naturenews.africa/eu-to-power-159-health-centres-with-solar-energy/",
+      "date": "2026-12-11T19:37:20+00:00",
       "medium": "NatureNews Africa",
       "country": "Nigeria",
       "code": "NG",
       "type": "national",
       "color": "#24376B",
       "image": "flags_news/NG.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Migración irregular: El Presidente quiere consultas inclusivas para encontrar soluciones rápidas",
@@ -1219,10 +1219,10 @@
       "period": "semana"
     },
     {
-      "title": "Agua potable: hasta el 70% del agua producida en Ntoum no llega a hogares en Libreville",
-      "title_original": "Eau potable : jusqu’à 70 % de l’eau produite à Ntoum ne parvient pas aux ménages de Libreville",
-      "url": "https://www.gabonreview.com/eau-potable-jusqua-70-de-leau-produite-a-ntoum-ne-parvient-pas-aux-menages-de-libreville/",
-      "date": "2026-12-10T08:45:37+00:00",
+      "title": "Bet241 y Assom-GR: cuatro años de compromiso con el desarrollo del deporte gaboneso",
+      "title_original": "Bet241 et l’Assom-GR : quatre ans d’engagement pour le développement du sport gabonais",
+      "url": "https://www.gabonreview.com/bet241-et-lassom-gr-quatre-ans-dengagement-pour-le-developpement-du-sport-gabonais/",
+      "date": "2026-12-11T09:35:22+00:00",
       "medium": "Gabon Review",
       "country": "Gabón",
       "code": "GA",
@@ -1232,7 +1232,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "CEIBA Intercontinental moderniza su sistema de venta de billetes y gestión operativa mediante una alianza estratégica con Hitit",
@@ -1267,20 +1267,20 @@
       "period": "dia"
     },
     {
-      "title": "Conservación: JUREC fortalece las habilidades prácticas de diez magistrados para juzgar eficazmente el crimen de fauna silvestre",
-      "title_original": "Conservation : JUREC renforce les compétences pratiques de dix magistrats pour juger efficacement la criminalité faunique",
-      "url": "https://environews-rdc.net/conservation-jurec-renforce-les-competences-pratiques-de-dix-magistrats-pour-juger-efficacement-la-criminalite-faunique/",
-      "date": "2026-12-10T16:47:17+00:00",
+      "title": "Clima: De COP31 a COP32, SOCEARUCO elabora su hoja de ruta para el clima y la justicia agroecológica",
+      "title_original": "Climat : De la COP31 à la COP32, la SOCEARUCO trace sa feuille de route pour une justice climatique et agro écologique",
+      "url": "https://environews-rdc.net/climat-de-la-cop31-a-la-cop32-la-socearuco-trace-sa-feuille-de-route-pour-une-justice-climatique-et-agro-ecologique/",
+      "date": "2026-12-11T18:37:20+00:00",
       "medium": "EnviroNews RDC",
       "country": "República Democrática del Congo",
       "code": "CD",
       "type": "national",
       "color": "#AD492E",
       "image": "flags_news/CD.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Programa del XX gobierno prioriza la sostenibilidad financiera del país",
@@ -1379,33 +1379,33 @@
       "period": "dia"
     },
     {
-      "title": "Preguntas para... Jean-Max Baya: \"Algunas pinturas conservadas en la fundación han sido dañadas\"",
-      "title_original": "Questions à... Jean-Max Baya : «Certains tableaux conservés à la fondation ont été abîmés»",
-      "url": "https://lexpress.mu/s/jean-max-baya-certains-tableaux-conserves-a-la-fondation-ont-ete-abimes-565677",
-      "date": "2026-12-10T22:00:00+00:00",
+      "title": "Entrevista... Hubert Perdreau: \"La competencia entre inversores puede fomentar condiciones de financiación más competitivas\"",
+      "title_original": "Interview… Hubert Perdrau : «La concurrence entre les investisseurs peut favoriser des conditions de financement plus compétitives»",
+      "url": "https://lexpress.mu/s/hubert-perdrau-la-concurrence-entre-les-investisseurs-peut-favoriser-des-conditions-de-financement-plus-competitives-565711",
+      "date": "2026-12-11T18:30:00+00:00",
       "medium": "L'Express",
       "country": "Mauricio",
       "code": "MU",
       "type": "national",
       "color": "#A36487",
       "image": "flags_news/MU.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Turismo en Zambézia busca aliento en la cuadra festiva",
-      "title_original": "Turismo na Zambézia procura fôlego na quadra festiva",
-      "url": "https://opais.co.mz/turismo-na-zambezia-procura-folego-na-quadra-festiva/",
-      "date": "2026-12-11T11:23:57+00:00",
+      "title": "Alemania financia programas de recuperación y resiliencia climática en Gaza con cuatro millones de euros",
+      "title_original": "Alemanha financia programa de recuperação e resiliência climática em Gaza com quatro milhões de euros",
+      "url": "https://opais.co.mz/alemanha-financia-programa-de-recuperacao-e-resiliencia-climatica-em-gaza-com-quatro-milhoes-de-euros/",
+      "date": "2026-12-11T15:26:49+00:00",
       "medium": "O País",
       "country": "Mozambique",
       "code": "MZ",
       "type": "national",
       "color": "#D05A31",
       "image": "flags_news/MZ.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -1443,17 +1443,17 @@
       "period": "semana"
     },
     {
-      "title": "Tanzanian abre puertas para inversiones privadas en la pesca de aguas profundas, plantas de procesamiento de peces",
-      "title_original": "Tanzanian unlocks doors for private investments in deep-sea fishing, fish processing plants",
-      "url": "https://dailynews.co.tz/tanzanian-unlocks-doors-for-private-investments-in-deep-sea-fishing-fish-processing-plants/",
-      "date": "2026-12-11T14:14:45+00:00",
+      "title": "Tanzania busca el apoyo de los interesados turísticos para proteger a Mt Kilimanjaro contra incendios forestales, caza furtiva",
+      "title_original": "Tanzania seeks tourism stakeholders’ support to protect Mt Kilimanjaro against wildfires, poaching",
+      "url": "https://dailynews.co.tz/tanzania-seeks-tourism-stakeholders-support-to-protect-mt-kilimanjaro-against-wildfires-poaching/",
+      "date": "2026-12-11T09:44:05+00:00",
       "medium": "Daily News",
       "country": "Tanzania",
       "code": "TZ",
-      "type": "national",
-      "color": "#5355A5",
-      "image": "flags_news/TZ.webp",
-      "score": 2,
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/WHO.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -1523,20 +1523,20 @@
       "period": "semana"
     },
     {
-      "title": "Dele a su restaurante nuevo hogar en Malkerns Parkview",
-      "title_original": "Give your restaurant new home at Malkerns Parkview",
-      "url": "https://times.co.sz/50055/business-opportunities/give-your-restaurant-new-home-at-malkerns-parkview/",
-      "date": "2026-12-07T01:30:00+00:00",
+      "title": "Eswatini busca asociación UAE en tecnología de agua y finanzas",
+      "title_original": "Eswatini seeks UAE partnership on water technology and finance",
+      "url": "https://times.co.sz/50370/news/eswatini-seeks-uae-partnership-on-water-technology-and-finance/",
+      "date": "2026-12-11T14:41:00+00:00",
       "medium": "Times of Eswatini",
       "country": "Esuatini",
       "code": "SZ",
-      "type": "national",
-      "color": "#A73D30",
-      "image": "flags_news/SZ.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/UN.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El costo verde de la energía verde",
@@ -1683,17 +1683,17 @@
       "period": "semana"
     },
     {
-      "title": "Pastores de montaña: guardianes de pastizales, conocimientos y medios de vida",
-      "title_original": "Mountain pastoralists: guardians of rangelands, knowledge and livelihoods",
-      "url": "https://www.tehrantimes.com/news/533027/Mountain-pastoralists-guardians-of-rangelands-knowledge-and",
-      "date": "2026-12-11T09:11:07+00:00",
+      "title": "Irán informa de apoderarse de drones submarinos estadounidenses y reducir MQM-170",
+      "title_original": "Iran reports seizing US underwater drone and downing MQM-170",
+      "url": "https://www.tehrantimes.com/news/533040/Iran-reports-seizing-US-underwater-drone-and-downing-MQM-170",
+      "date": "2026-12-11T16:41:52+00:00",
       "medium": "Tehran Times",
       "country": "Irán",
       "code": "IR",
       "type": "national",
       "color": "#1C39BB",
       "image": "flags_news/IR.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
@@ -1715,20 +1715,20 @@
       "period": "semana"
     },
     {
-      "title": "Restauración del Canal Verde",
-      "title_original": "Green Channel restoration sought",
-      "url": "https://www.dawn.com/news/2050456/green-channel-restoration-sought",
-      "date": "2026-12-11T00:51:01+00:00",
+      "title": "Consejo del FMI para asumir los programas de préstamos de Pakistán",
+      "title_original": "IMF board to take up Pakistan's loan programmes",
+      "url": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+      "date": "2026-12-11T17:34:28+00:00",
       "medium": "Dawn",
       "country": "Pakistán",
       "code": "PK",
-      "type": "national",
-      "color": "#922B3A",
-      "image": "flags_news/PK.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/FMI.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "3.8 acres destinados al centro de conservación genética animal en Kahapola - Breaking News Silencio Daily Mirror",
@@ -1763,17 +1763,17 @@
       "period": "dia"
     },
     {
-      "title": "Metalpha crece con activos totales a 687,9 millones de dólares de los EE.UU., gira profitable en medio de la volatilidad",
-      "title_original": "Metalpha Grows Total Assets to US$687.9 Million, Turns Profitable Amidst Volatility",
-      "url": "https://laotiantimes.com/2026/12/11/metalpha-grows-total-assets-to-us687-9-million-turns-profitable-amidst-volatility/",
-      "date": "2026-12-11T11:19:00+00:00",
+      "title": "Premios TVB ESG 2026 Ceremonia de presentación Celebra organizaciones HK y Macau para la excelencia en sostenibilidad",
+      "title_original": "TVB ESG Awards 2026 Presentation Ceremony Celebrates HK and Macau Organisations for Sustainability Excellence",
+      "url": "https://laotiantimes.com/2026/12/11/tvb-esg-awards-2026-presentation-ceremony-celebrates-hk-and-macau-organisations-for-sustainability-excellence/",
+      "date": "2026-12-11T12:26:00+00:00",
       "medium": "Laotian Times",
       "country": "Laos",
       "code": "LA",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
-      "score": 2,
+      "type": "national",
+      "color": "#E8DCC3",
+      "image": "flags_news/LA.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
       "period": "dia"
