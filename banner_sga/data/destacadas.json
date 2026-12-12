@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:07:06.680697+00:00",
+  "updated_at": "2026-12-12T19:59:10.449395+00:00",
   "editorial_day": "2026-12-12",
   "items": [
     {
@@ -99,26 +99,26 @@
       "period": "semana"
     },
     {
-      "title": "Bosques del Mundo se suma a la exigencia global tras la COP31",
-      "title_original": "Bosques del Mundo se suma a la exigencia global tras la COP31",
-      "url": "https://criterio.hn/bosques-del-mundo-se-suma-a-la-exigencia-global-tras-la-cop31/",
-      "date": "2026-12-10T22:18:32+00:00",
+      "title": "Eco-Bahía suma 28 alianzas en 2026 para proteger la Riviera Maya",
+      "title_original": "Eco-Bahía suma 28 alianzas en 2026 para proteger la Riviera Maya",
+      "url": "https://criterio.hn/eco-bahia-suma-28-alianzas-en-2026-para-proteger-la-riviera-maya/",
+      "date": "2026-12-12T14:00:00+00:00",
       "medium": "Criterio",
       "country": "Honduras",
       "code": "HN",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
-      "score": 2,
+      "type": "national",
+      "color": "#E4D6BD",
+      "image": "flags_news/HN.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Gemelo Promotions cierra el año con éxito en la velada Diciembre de Nocaut",
-      "title_original": "Gemelo Promotions cierra el año con éxito en la velada Diciembre de Nocaut",
-      "url": "https://www.canal4.com.ni/gemelo-promotions-cierra-ano-exito-velada-diciembre-nocaut/",
-      "date": "2026-12-12T12:21:31+00:00",
+      "title": "Investigación universitaria propone nuevas rutas para fortalecer la educación en Nicaragua",
+      "title_original": "Investigación universitaria propone nuevas rutas para fortalecer la educación en Nicaragua",
+      "url": "https://www.canal4.com.ni/investigacion-universitaria-propone-nuevas-rutas-para-fortalecer-la-educacion-en-nicaragua/",
+      "date": "2026-12-12T16:52:01+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -163,20 +163,20 @@
       "period": "semana"
     },
     {
-      "title": "Los estudiantes de Erdiston convierten la asignación de clases en santuario de bienestar",
-      "title_original": "Erdiston students turn class assignment into wellness sanctuary",
-      "url": "https://barbadostoday.bb/2026/12/08/erdiston-students-turn-class-assignment-into-wellness-sanctuary/",
-      "date": "2026-12-08T18:04:57+00:00",
+      "title": "CAF respalda los esfuerzos de conservación del patrimonio de Barbados",
+      "title_original": "CAF backs Barbados’ heritage preservation efforts",
+      "url": "https://barbadostoday.bb/2026/12/12/caf-backs-barbados-heritage-preservation-efforts/",
+      "date": "2026-12-12T17:45:12+00:00",
       "medium": "Barbados Today",
       "country": "Barbados",
       "code": "BB",
       "type": "national",
       "color": "#B45F45",
       "image": "flags_news/BB.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "LIVE (a partir de las 5:00pm): Apertura oficial de Ti Kai Nou – espacio cultural recientemente restaurado en Roseau",
@@ -243,10 +243,10 @@
       "period": "mes"
     },
     {
-      "title": "Prensa de Nicaragua dice que Daniel Ortega está grave",
-      "title_original": "Prensa de Nicaragua dice que Daniel Ortega está grave",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/11/prensa-de-nicaragua-dice-que-daniel-ortega-esta-grave/3747259",
-      "date": "2026-12-11T22:06:00+00:00",
+      "title": "Madre de Francheska pide piedad al taxista: \"¡Estoy desesperada!\"",
+      "title_original": "Madre de Francheska pide piedad al taxista: \"¡Estoy desesperada!\"",
+      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/12/madre-de-francheska-pide-piedad-al-taxista-estoy-desesperada/3747632",
+      "date": "2026-12-12T13:12:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Saint Kitts para iniciar la restauración del histórico reloj conmemorativo de Berkeley en 2027",
@@ -467,20 +467,20 @@
       "period": "mes"
     },
     {
-      "title": "La Junta Directiva adquirió la confianza del Parlamento por 97 a 58 votos",
-      "title_original": "Hallitus sai eduskunnan luottamuksen äänin 97–58",
-      "url": "https://yle.fi/uutiset/lyhyesti/74-20261923",
-      "date": "2026-12-11T11:09:23+00:00",
+      "title": "Proyecto de la UE para reducir las emisiones climáticas cayó bajo liderazgo italiano",
+      "title_original": "EU:n hanke vähentää ilmastopäästöjä kaatui Italian johdolla",
+      "url": "https://yle.fi/uutiset/lyhyesti/74-20262086",
+      "date": "2026-12-12T14:42:15+00:00",
       "medium": "Yle",
       "country": "Finlandia",
       "code": "FI",
       "type": "national",
       "color": "#003580",
       "image": "flags_news/FI.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "ISK 230 millones asignados a la Guardia Costera para reparaciones y conservación",
@@ -579,20 +579,20 @@
       "period": "semana"
     },
     {
-      "title": "Small success: Intergovernmental Panel on Climate Change agrees on partial budget",
-      "title_original": "Kleiner Erfolg: Weltklimarat einigt sich auf Teilbudget",
-      "url": "https://klimareporter.de/erdsystem/kleiner-erfolg-weltklimarat-einigt-sich-auf-teilbudget",
-      "date": "2026-12-08T06:44:25+00:00",
+      "title": "Quaschning explica: Plantas eléctricas de gas para centros de datos",
+      "title_original": "Quaschning erklärt: Gaskraftwerke für Rechenzentren",
+      "url": "https://klimareporter.de/strom/quaschning-erklaert-gaskraftwerke-fuer-rechenzentren",
+      "date": "2026-12-12T14:55:00+00:00",
       "medium": "Klimareporter",
       "country": "Alemania",
       "code": "DE",
       "type": "national",
       "color": "#003153",
       "image": "flags_news/DE.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Los refrigerantes naturales ahora tapan el menú",
@@ -691,20 +691,20 @@
       "period": "semana"
     },
     {
-      "title": "La Carta Eurasia puede crear un ambiente de confianza y contribuir a la solución de conflictos - diplomático ruso",
-      "title_original": "Евразийская хартия может создать атмосферу доверия и способствовать разрешению конфликтов - дипломат РФ",
-      "url": "https://belta.by/politics/view/evrazijskaja-hartija-mozhet-sozdat-atmosferu-doverija-i-sposobstvovat-razresheniju-konfliktov-diplomat-814654-2026/",
-      "date": "2026-12-09T10:26:47+00:00",
+      "title": "Este plato no es para todos: cómo preparar los zeppelins perfectos",
+      "title_original": "Это блюдо не каждому под силу: как приготовить идеальные цеппелины",
+      "url": "https://belta.by/kaleidoscope/view/eto-bljudo-ne-kazhdomu-pod-silu-kak-815267-2026/",
+      "date": "2026-12-12T17:11:07+00:00",
       "medium": "BelTA",
       "country": "Bielorrusia",
       "code": "BY",
       "type": "national",
       "color": "#D8C8AA",
       "image": "flags_news/BY.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Marta Gell: La renovación energética no es un lujo verde. El Estado protege su propia propiedad",
@@ -723,7 +723,7 @@
       "period": "semana"
     },
     {
-      "title": "Serán unidades de cogeneración y renovables. ¿Qué inversiones esperan las plantas de calor?",
+      "title": "Será unidades de cogeneración y renovables. ¿Qué inversiones esperan las plantas de calor?",
       "title_original": "Budú to kogeneračné jednotky aj obnoviteľné zdroje. Aké investície čakajú teplárne?",
       "url": "https://www.energie-portal.sk/Dokument/111878/teplarne-investicie-plyn-kogeneracne-jednotky-obnovitelne-zdroje",
       "date": "2026-12-11T11:36:07+00:00",
@@ -819,10 +819,10 @@
       "period": "semana"
     },
     {
-      "title": "El CPI modera cuatro décimas y es 4,3%",
-      "title_original": "L'IPC es modera quatre dècimes i se situa en el 4,3%",
-      "url": "https://www.diariandorra.ad/nacional/261211/l-ipc-modera-quatre-decimes-i-situa-4-3_210836.html",
-      "date": "2026-12-11T16:17:43+00:00",
+      "title": "Save the Layer pide un referéndum sobre la vigilancia si las alegaciones son rechazadas.",
+      "title_original": "Salvem la Capa demana un referèndum sobre el mirador si es rebutgen les al·legacions",
+      "url": "https://www.diariandorra.ad/nacional/261212/salvem-capa-demana-referendum-sobre-mirador-rebutgen-les-legacions_210912.html",
+      "date": "2026-12-12T17:45:59+00:00",
       "medium": "Diari d'Andorra",
       "country": "Andorra",
       "code": "AD",
@@ -832,7 +832,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "¿Por qué la inteligencia artificial escribe libros y la gente todavía trabaja en minas peligrosas y limpia nuestros residuos?",
@@ -979,7 +979,7 @@
       "period": "quincena"
     },
     {
-      "title": "Desde la eliminación del PFAS hasta la gestión de los acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
+      "title": "Desde la eliminación del PFAS hasta la gestión de acuíferos por AI: el proyecto europeo MAR2PROTECT revela en Bruselas sus soluciones para preservar las aguas subterráneas",
       "title_original": "De l’élimination des PFAS à la gestion des aquifères par l’IA : le projet européen MAR2PROTECT dévoile à Bruxelles ses solutions pour préserver les eaux souterraines",
       "url": "https://bluetunisia.com/fr/articles/communique-de-presse",
       "date": "2026-11-23T12:28:31+00:00",
@@ -1171,10 +1171,10 @@
       "period": "dia"
     },
     {
-      "title": "Migración irregular: El Presidente quiere consultas inclusivas para encontrar soluciones rápidas",
-      "title_original": "Migration irrégulière : Le Président veut des concertations inclusives pour trouver des solutions rapides",
-      "url": "https://lesoleil.sn/actualites/migration-irreguliere-le-president-veut-des-concertations-inclusives-pour-trouver-des-solutions-rapides/",
-      "date": "2026-12-11T07:50:28+00:00",
+      "title": "Salud maternoinfantil, juventud, soberanía sanitaria e innovaciones: prioridades para construir sistemas de salud sostenibles en África",
+      "title_original": "Santé maternelle et infantile, jeunesse, souveraineté sanitaire et innovations : les priorités pour bâtir des systèmes de santé durables en Afrique",
+      "url": "https://lesoleil.sn/actualites/sante/sante-maternelle-et-infantile-jeunesse-souverainete-sanitaire-et-innovations-les-priorites-pour-batir-des-systemes-de-sante-durables-en-afrique/",
+      "date": "2026-12-12T14:40:53+00:00",
       "medium": "Le Soleil",
       "country": "Senegal",
       "code": "SN",
@@ -1184,10 +1184,10 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Chimp santuario turismo: los números detrás de la conservación",
+      "title": "Turismo santuario de chimp: los números detrás de la conservación",
       "title_original": "Chimp sanctuary tourism: the numbers behind the conservation",
       "url": "https://awokonewspaper.sl/news/chimps-sanctuary-tourism-numbers/",
       "date": "2026-10-18",
@@ -1219,10 +1219,10 @@
       "period": "semana"
     },
     {
-      "title": "Bet241 y Assom-GR: cuatro años de compromiso con el desarrollo del deporte gaboneso",
-      "title_original": "Bet241 et l’Assom-GR : quatre ans d’engagement pour le développement du sport gabonais",
-      "url": "https://www.gabonreview.com/bet241-et-lassom-gr-quatre-ans-dengagement-pour-le-developpement-du-sport-gabonais/",
-      "date": "2026-12-11T09:35:22+00:00",
+      "title": "Bosque: Gabón y la Unión Europea aceleran la asociación",
+      "title_original": "Forêt-bois : le Gabon et l’Union européenne accélèrent leur partenariat",
+      "url": "https://www.gabonreview.com/foret-bois-le-gabon-et-lunion-europeenne-accelerent-leur-partenariat/",
+      "date": "2026-12-11T16:10:22+00:00",
       "medium": "Gabon Review",
       "country": "Gabón",
       "code": "GA",
@@ -1379,36 +1379,36 @@
       "period": "semana"
     },
     {
-      "title": "Preguntas para... Jean-Max Baya: \"Algunas pinturas conservadas en la fundación han sido dañadas\"",
-      "title_original": "Questions à... Jean-Max Baya : «Certains tableaux conservés à la fondation ont été abîmés»",
-      "url": "https://lexpress.mu/s/jean-max-baya-certains-tableaux-conserves-a-la-fondation-ont-ete-abimes-565677",
-      "date": "2026-12-10T22:00:00+00:00",
+      "title": "Vivienda: Mauricio y el Banco Mundial se unen a las fuerzas para desarrollar una nueva política nacional",
+      "title_original": "Logement : Maurice et la Banque mondiale s’associent pour élaborer une nouvelle politique nationale",
+      "url": "https://lexpress.mu/s/maurice-et-la-banque-mondiale-sassocient-pour-elaborer-une-nouvelle-politique-nationale-565749",
+      "date": "2026-12-12T17:00:00+00:00",
       "medium": "L'Express",
       "country": "Mauricio",
       "code": "MU",
-      "type": "national",
-      "color": "#A36487",
-      "image": "flags_news/MU.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/World_Bank.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Alemania financia programas de recuperación y resiliencia climática en Gaza con cuatro millones de euros",
-      "title_original": "Alemanha financia programa de recuperação e resiliência climática em Gaza com quatro milhões de euros",
-      "url": "https://opais.co.mz/alemanha-financia-programa-de-recuperacao-e-resiliencia-climatica-em-gaza-com-quatro-milhoes-de-euros/",
-      "date": "2026-12-11T15:26:49+00:00",
+      "title": "ONU advierte de déficit de 293 millones de dólares en ayuda humanitaria a Mozambique",
+      "title_original": "ONU alerta para défice de 293 milhões de dólares na ajuda humanitária a Moçambique",
+      "url": "https://opais.co.mz/onu-alerta-para-defice-de-293-milhoes-de-dolares-na-ajuda-humanitaria-a-mocambique/",
+      "date": "2026-12-12T16:28:11+00:00",
       "medium": "O País",
       "country": "Mozambique",
       "code": "MZ",
-      "type": "national",
-      "color": "#D05A31",
-      "image": "flags_news/MZ.webp",
+      "type": "un",
+      "color": "#009EDB",
+      "image": "un_news/UN.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "¿El agua limpia está limpia?",
@@ -1619,7 +1619,7 @@
       "period": "semana"
     },
     {
-      "title": "The Environmental Protection Agency emphasized the protection of mountains and natural resources of the country",
+      "title": "El Organismo de Protección del Medio Ambiente destacó la protección de las montañas y los recursos naturales del país",
       "title_original": "ادارۀ حفاظت از محیط زیست بر حفاظت از کوه‌ها و منابع طبیعی کشور تأکید کرد",
       "url": "https://pajhwok.com/fa/2026/12/11/the-environmental-protection-agency-emphasized-the-protection-of-the-countrys-mountains-and-natural-resources/",
       "date": "2026-12-11T10:52:38+00:00",
@@ -1747,7 +1747,7 @@
       "period": "semana"
     },
     {
-      "title": "El nombre del río Demon en Gorontalo, ¿es nuestro miedo proteger eficazmente la naturaleza?",
+      "title": "El nombre del río Demon en Gorontalo, ¿son nuestros temores que protegen eficazmente la naturaleza?",
       "title_original": "Ada Nama Sungai Iblis di Gorontalo, Apakah Rasa Takut Kita Efektif Melindungi Alam?",
       "url": "https://mongabay.co.id/2026/12/12/ada-nama-sungai-iblis-di-gorontalo-apakah-rasa-takut-kita-efektif-melindungi-alam/",
       "date": "2026-12-12T02:00:34+00:00",
@@ -1795,7 +1795,7 @@
       "period": "semana"
     },
     {
-      "title": "Q PulA: Cómo un acuerdo de minerales crítico de Pax Silica podría dañar a las comunidades filipinas",
+      "title": "Q PulA: Cómo un acuerdo de minerales críticos de Pax Silica podría perjudicar a las comunidades filipinas",
       "title_original": "Q&A: How a Pax Silica critical mineral deal could harm Philippine communities",
       "url": "https://www.eco-business.com/news/qa-how-a-pax-silica-critical-mineral-deal-could-harm-philippine-communities/",
       "date": "2026-12-11T04:03:00+00:00",
@@ -1827,20 +1827,20 @@
       "period": "semana"
     },
     {
-      "title": "Lily Collins cierra el capítulo de ‘Emily in Paris’ en Elie Saab",
-      "title_original": "Lily Collins closes ‘Emily in Paris’ chapter in Elie Saab",
-      "url": "https://www.arabnews.com/fashion/lily-collins-closes-emily-in-paris-chapter-in-elie-saab-3015747",
-      "date": "2026-12-09T08:00:13+00:00",
+      "title": "Corte Suprema suspende temporalmente la orden que podría reincorporar las protecciones de deportación para los venezolanos",
+      "title_original": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans",
+      "url": "https://www.arabnews.com/world/supreme-court-temporarily-halts-order-that-could-reinstate-deportation-protections-for-venezuelans-3016236",
+      "date": "2026-12-12T19:45:31+00:00",
       "medium": "Arab News",
       "country": "Arabia Saudita",
       "code": "SA",
       "type": "national",
       "color": "#C34532",
       "image": "flags_news/SA.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El almacenamiento de baterías se convierte en clave para la estrategia de energía renovable de Azerbaiyán",
@@ -1875,10 +1875,10 @@
       "period": "semana"
     },
     {
-      "title": "Netflix gana los derechos de EE.UU. para 2030 y 2034 Fifa Mundial, los informes de los medios dicen",
-      "title_original": "Netflix wins US rights for 2030 and 2034 Fifa World Cup, media reports say",
-      "url": "https://cyprus-mail.com/2026/12/12/netflix-wins-us-rights-for-2030-and-2034-fifa-world-cup-media-reports-say",
-      "date": "2026-12-12T12:23:10+00:00",
+      "title": "A diferencia de la Tierra, las condiciones habitables en Venus pueden haber sido breves",
+      "title_original": "Unlike on Earth, habitable conditions on Venus may have been brief",
+      "url": "https://cyprus-mail.com/2026/12/12/unlike-on-earth-habitable-conditions-on-venus-may-have-been-brief",
+      "date": "2026-12-12T15:30:00+00:00",
       "medium": "Cyprus Mail",
       "country": "Chipre",
       "code": "CY",
@@ -1910,7 +1910,7 @@
       "title": "Ruben OSIPYAN: \"Traemos tres tipos de capital: financiero, experto y capital de red a través de la diáspora\"",
       "title_original": "Ruben OSIPYAN: \"We bring three types of capital: financial, expertise, and network capital through the diaspora\"",
       "url": "https://www.caucasianjournal.org/2026/11/ruben-osipyan-we-bring-capital.html",
-      "date": "2026-11-16T15:33:52+00:00",
+      "date": "2026-11-16T15:33:52.479000+00:00",
       "medium": "Caucasian Journal",
       "country": "Georgia",
       "code": "GE",
@@ -1955,10 +1955,10 @@
       "period": "semana"
     },
     {
-      "title": "Biodiversidad marina de Omán: Un patrimonio natural digno de proteger",
-      "title_original": "Oman’s marine biodiversity: A natural heritage worth protecting",
-      "url": "https://www.omanobserver.om/article/1200964/features/travel/omans-marine-biodiversity-a-natural-heritage-worth-protecting",
-      "date": "2026-12-10T11:08:53+00:00",
+      "title": "La expansión de la energía renovable de Omán podría desbloquear mayor valor del gas natural",
+      "title_original": "Oman's renewable energy expansion could unlock greater value from natural gas",
+      "url": "https://www.omanobserver.om/article/1201035/opinion/omans-renewable-energy-expansion-could-unlock-greater-value-from-natural-gas",
+      "date": "2026-12-12T11:33:30+00:00",
       "medium": "Oman Observer",
       "country": "Omán",
       "code": "OM",
@@ -1968,23 +1968,23 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "Siria acoge con beneplácito la decisión de incluirla en el grupo de Estados (B) del Reglamento de Administración de Exportaciones de los Estados Unidos",
-      "title_original": "سوريا ترحب بقرار إدراجها ضمن ‏مجموعة الدول ‌‏(‏B‏) ‏في لوائح إدارة التصدير ‏الأمريكية ‏",
-      "url": "https://sana.sy/syria-and-the-world/2659946/",
-      "date": "2026-12-09T10:39:27+00:00",
+      "title": "Siria participa en el Comité de Protección del Medio Marino y destaca el apoyo a la sostenibilidad ambiental del transporte marítimo",
+      "title_original": "سوريا تشارك في لجنة حماية البيئة البحرية وتؤكد دعم الاستدامة البيئية للنقل البحري",
+      "url": "https://sana.sy/syria-and-the-world/2663102/",
+      "date": "2026-12-12T19:11:21+00:00",
       "medium": "SANA",
       "country": "Siria",
       "code": "SY",
       "type": "national",
       "color": "#D86A96",
       "image": "flags_news/SY.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Palestina: Israel destruyó por completo nuestra capacidad de energía renovable",
@@ -2003,16 +2003,16 @@
       "period": "mes"
     },
     {
-      "title": "Comentario sobre Último panel atornillado en el híbrido de energía solar y batería dirigido por agricultores, con miles de ovejas para venir por Glynn Palmer",
-      "title_original": "Comment on Last panel screwed on at farmer-led solar and battery hybrid, with thousands of sheep to come by Glynn Palmer",
-      "url": "https://reneweconomy.com.au/last-panel-screwed-on-at-farmer-led-solar-and-battery-hybrid-with-thousands-of-sheep-to-come/",
-      "date": "2026-12-12T07:43:59+00:00",
+      "title": "Comentario sobre NSW finalmente se pone en el centro de la etapa de las renovables, como Victoria y Queensland jugar juego de fantasía por Bobsiesays54",
+      "title_original": "Comment on NSW finally puts itself at centre stage of renewables, as Victoria and Queensland play fantasy game by Bobsiesays54",
+      "url": "https://reneweconomy.com.au/nsw-finally-puts-itself-at-centre-stage-of-renewables-as-victoria-and-queensland-play-fantasy-game/",
+      "date": "2026-12-12T19:46:38+00:00",
       "medium": "RenewEconomy",
       "country": "Australia",
       "code": "AU",
-      "type": "un",
-      "color": "#009EDB",
-      "image": "un_news/WHO.webp",
+      "type": "national",
+      "color": "#B74125",
+      "image": "flags_news/AU.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
