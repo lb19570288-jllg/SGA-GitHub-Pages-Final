@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:59:10.449395+00:00",
+  "updated_at": "2026-12-13T02:34:54.605282+00:00",
   "editorial_day": "2026-12-12",
   "items": [
     {
@@ -243,10 +243,10 @@
       "period": "mes"
     },
     {
-      "title": "Madre de Francheska pide piedad al taxista: \"¡Estoy desesperada!\"",
-      "title_original": "Madre de Francheska pide piedad al taxista: \"¡Estoy desesperada!\"",
-      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/12/madre-de-francheska-pide-piedad-al-taxista-estoy-desesperada/3747632",
-      "date": "2026-12-12T13:12:00+00:00",
+      "title": "Persecución policial en Barahona termina en intercambio de disparos",
+      "title_original": "Persecución policial en Barahona termina en intercambio de disparos",
+      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/12/persecucion-policial-en-barahona-termina-en-intercambio-de-disparos/3747794",
+      "date": "2026-12-12T17:46:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -403,10 +403,10 @@
       "period": "semana"
     },
     {
-      "title": "De Salinas al mundo: descubren una nueva especie de tijereta en Uruguay",
-      "title_original": "De Salinas al mundo: descubren una nueva especie de tijereta en Uruguay",
-      "url": "https://ladiaria.com.uy/ciencia/articulo/2026/12/de-salinas-al-mundo-descubren-una-nueva-especie-de-tijereta-en-uruguay/",
-      "date": "2026-12-11T03:18:45+00:00",
+      "title": "La Intergremial Marítima alcanzó un acuerdo para incorporar personal uruguayo al dragado del canal Martín García",
+      "title_original": "La Intergremial Marítima alcanzó un acuerdo para incorporar personal uruguayo al dragado del canal Martín García",
+      "url": "https://ladiaria.com.uy/trabajo/articulo/2026/12/la-intergremial-maritima-alcanzo-un-acuerdo-para-incorporar-personal-uruguayo-al-dragado-del-canal-martin-garcia/",
+      "date": "2026-12-12T23:21:16+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -416,7 +416,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -867,7 +867,7 @@
       "period": "dia"
     },
     {
-      "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
+      "title": "τορσταροαροus: TELÉFOα Кακτσσα στα «Aπѕτα ъον rin» – يσχορό δίρό δίοστοσισισιας για 65 τοχλομ. εντός δικο",
       "title_original": "Παπασταύρου: Το Καϊμακτσαλάν στα «Απάτητα Βουνά» – Ισχυρό δίχτυ προστασίας για 65 τ.χλμ. εντός του δικτύου Natura 2000",
       "url": "https://greenagenda.gr/papastavrou-to-kaimaktsalan-sta-apatita-vouna-ischyro-dichty-prostasias-gia-65-t-chlm-entos-tou-diktyou-natura-2000/",
       "date": "2026-12-11T15:41:06+00:00",
@@ -1011,7 +1011,7 @@
       "period": "semana"
     },
     {
-      "title": "Acceso al agua potable: La red Gourcy-Ouahigouya puesta en servicio",
+      "title": "Acceso al agua potable: Gourcy-Ouahigouya red puesta en servicio",
       "title_original": "‎Accès à l’eau potable : Le réseau Gourcy-Ouahigouya mis en service",
       "url": "https://burkina24.com/2026/12/08/acces-a-leau-potable-le-reseau-gourcy-ouahigouya-mis-en-service/",
       "date": "2026-12-08T17:33:42+00:00",
@@ -1037,6 +1037,22 @@
       "type": "nature",
       "color": "#4CAF50",
       "image": null,
+      "score": 3,
+      "title_language": "es",
+      "translation_status": "translated",
+      "period": "dia"
+    },
+    {
+      "title": "Conservación de la biodiversidad: La OIPR tiene un Consejo Científico",
+      "title_original": "Préservation de la biodiversité : L’OIPR se dote d’un Conseil scientifique",
+      "url": "https://www.fratmat.info/article/2647187/economie/preservation-de-la-biodiversite-loipr-se-dote-dun-conseil-scientifique",
+      "date": "2026-12-12T21:04:00+00:00",
+      "medium": "Fraternité Matin",
+      "country": "Costa de Marfil",
+      "code": "CI",
+      "type": "national",
+      "color": "#D5B990",
+      "image": "flags_news/CI.webp",
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
@@ -1443,10 +1459,10 @@
       "period": "semana"
     },
     {
-      "title": "La construcción de laboratorio de Kigoma alcanzó el 70 por ciento de terminación",
-      "title_original": "OUT Kigoma’s laboratory construction hits 70 percent completion",
-      "url": "https://dailynews.co.tz/out-kigomas-laboratory-construction-hits-70-percent-completion/",
-      "date": "2026-12-12T11:46:34+00:00",
+      "title": "Comentario sobre Tanzania aprecia el turismo por contribuir al 17 por ciento de su PIB, 25 por ciento de forex, 2.5m empleos por Henry Lebort",
+      "title_original": "Comment on Tanzania cherishes tourism for contributing 17 percent of its GDP, 25percent of forex, 2.5m jobs by Henry Lebort",
+      "url": "https://dailynews.co.tz/tanzania-cherishes-tourism-for-contributing-17-percent-of-its-gdp-25percent-of-forex-2-5m-jobs/",
+      "date": "2026-12-13T01:34:20+00:00",
       "medium": "Daily News",
       "country": "Tanzania",
       "code": "TZ",
@@ -1523,7 +1539,7 @@
       "period": "dia"
     },
     {
-      "title": "Eswatini busca asociación UAE en tecnología de agua y finanzas",
+      "title": "Eswatini busca asociación UAE en tecnología y finanzas del agua",
       "title_original": "Eswatini seeks UAE partnership on water technology and finance",
       "url": "https://times.co.sz/50370/news/eswatini-seeks-uae-partnership-on-water-technology-and-finance/",
       "date": "2026-12-11T14:41:00+00:00",
@@ -1747,20 +1763,20 @@
       "period": "semana"
     },
     {
-      "title": "El nombre del río Demon en Gorontalo, ¿son nuestros temores que protegen eficazmente la naturaleza?",
-      "title_original": "Ada Nama Sungai Iblis di Gorontalo, Apakah Rasa Takut Kita Efektif Melindungi Alam?",
-      "url": "https://mongabay.co.id/2026/12/12/ada-nama-sungai-iblis-di-gorontalo-apakah-rasa-takut-kita-efektif-melindungi-alam/",
-      "date": "2026-12-12T02:00:34+00:00",
+      "title": "De la RAPP a Dantara, ¿quién es el Bosque de Reparación de Jamin?",
+      "title_original": "Dari RAPP ke Danantara, Siapa Jamin Pemulihan Hutan?",
+      "url": "https://mongabay.co.id/2026/12/12/dari-rapp-ke-danantara-siapa-jamin-pemulihan-hutan/",
+      "date": "2026-12-12T23:34:36+00:00",
       "medium": "Mongabay Indonesia",
       "country": "Indonesia",
       "code": "ID",
       "type": "national",
       "color": "#754528",
       "image": "flags_news/ID.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Premios TVB ESG 2026 Ceremonia de presentación Celebra organizaciones HK y Macau para la excelencia en sostenibilidad",
@@ -2003,10 +2019,10 @@
       "period": "mes"
     },
     {
-      "title": "Comentario sobre NSW finalmente se pone en el centro de la etapa de las renovables, como Victoria y Queensland jugar juego de fantasía por Bobsiesays54",
-      "title_original": "Comment on NSW finally puts itself at centre stage of renewables, as Victoria and Queensland play fantasy game by Bobsiesays54",
+      "title": "Comentario sobre NSW finalmente se pone en el centro de la etapa de las renovables, como Victoria y Queensland jugar juego de fantasía de Stan Holmes",
+      "title_original": "Comment on NSW finally puts itself at centre stage of renewables, as Victoria and Queensland play fantasy game by Stan Holmes",
       "url": "https://reneweconomy.com.au/nsw-finally-puts-itself-at-centre-stage-of-renewables-as-victoria-and-queensland-play-fantasy-game/",
-      "date": "2026-12-12T19:46:38+00:00",
+      "date": "2026-12-13T00:15:44+00:00",
       "medium": "RenewEconomy",
       "country": "Australia",
       "code": "AU",
