@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:22:33.197594+00:00",
+  "updated_at": "2026-12-17T01:34:25.110859+00:00",
   "editorial_day": "2026-12-16",
   "items": [
     {
@@ -35,17 +35,17 @@
       "period": "dia"
     },
     {
-      "title": "Récords climáticos 2026: el año en que rebasamos la barrera de 2 °C",
-      "title_original": "Récords climáticos 2026: el año en que rebasamos la barrera de 2 °C",
-      "url": "https://ecoosfera.com/medio-ambiente/records-climaticos-2026-efectos-calentamiento-global/",
-      "date": "2026-12-16T18:46:30+00:00",
+      "title": "IA para limpiar el océano: la tecnología que ubica el plástico marino",
+      "title_original": "IA para limpiar el océano: la tecnología que ubica el plástico marino",
+      "url": "https://ecoosfera.com/sci-innovacion/inteligencia-artificial-limpiar-oceanos-plastico-ocean-cleanup/",
+      "date": "2026-12-17T00:06:09+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
-      "score": 2,
+      "type": "national",
+      "color": "#E4007C",
+      "image": "flags_news/MX.webp",
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "dia"
@@ -70,7 +70,7 @@
       "title": "Proyectan almacenar agua bajo la carretera para reducir inundaciones",
       "title_original": "Proyectan almacenar agua bajo la carretera para reducir inundaciones",
       "url": "https://www.elsalvador.com/noticias/nacional/almacenamiento-agua-carretera-inundaciones/1309040/2026/",
-      "date": "2026-12-16T17:14:29+00:00",
+      "date": "2026-12-16T21:26:18+00:00",
       "medium": "El Salvador",
       "country": "El Salvador",
       "code": "SV",
@@ -115,10 +115,10 @@
       "period": "semana"
     },
     {
-      "title": "Seis departamentos de Nicaragua registran reducción en muertes viales",
-      "title_original": "Seis departamentos de Nicaragua registran reducción en muertes viales",
-      "url": "https://www.canal4.com.ni/seis-departamentos-de-nicaragua-registran-reduccion-en-muertes-viales/",
-      "date": "2026-12-15T21:11:47+00:00",
+      "title": "ENACAL finaliza 60 proyectos de agua potable y 35 obras de saneamiento en 2026",
+      "title_original": "ENACAL finaliza 60 proyectos de agua potable y 35 obras de saneamiento en 2026",
+      "url": "https://www.canal4.com.ni/enacal-finaliza-60-proyectos-de-agua-potable-y-35-obras-de-saneamiento-en-2026/",
+      "date": "2026-12-16T23:08:12+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -163,10 +163,10 @@
       "period": "dia"
     },
     {
-      "title": "CAF respalda los esfuerzos de conservación del patrimonio de Barbados",
-      "title_original": "CAF backs Barbados’ heritage preservation efforts",
-      "url": "https://barbadostoday.bb/2026/12/12/caf-backs-barbados-heritage-preservation-efforts/",
-      "date": "2026-12-12T17:45:12+00:00",
+      "title": "Nueva iniciativa tiene por objeto salvar la brecha de desarrollo empresarial",
+      "title_original": "New initiative seeks to bridge business development gap",
+      "url": "https://barbadostoday.bb/2026/12/16/new-initiative-seeks-to-bridge-business-development-gap/",
+      "date": "2026-12-16T22:15:47+00:00",
       "medium": "Barbados Today",
       "country": "Barbados",
       "code": "BB",
@@ -176,23 +176,23 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
-      "title": "LIVE (a partir de las 5:00pm): Apertura oficial de Ti Kai Nou – espacio cultural recientemente restaurado en Roseau",
-      "title_original": "LIVE (from 5:00PM): Official opening of Ti Kai Nou – newly restored cultural space in Roseau",
-      "url": "https://dominicanewsonline.com/news/homepage/news/live-from-500pm-official-opening-of-ti-kai-nou-newly-restored-cultural-space-in-roseau/",
-      "date": "2026-12-10T21:04:17+00:00",
+      "title": "Comentario sobre las preguntas de Skerrit Los motivos de Nassief para oponerse a Mahaut, defiende el historial de desarrollo del gobierno por Readwell",
+      "title_original": "Comment on Skerrit questions Nassief’s motives for contesting Mahaut, defends government’s development record by Readwell",
+      "url": "https://dominicanewsonline.com/news/elections/skerrit-questions-nassiefs-motives-for-contesting-mahaut-defends-governments-development-record/",
+      "date": "2026-12-16T19:25:10+00:00",
       "medium": "Dominica News Online",
       "country": "Dominica",
       "code": "DM",
       "type": "national",
       "color": "#147D4C",
       "image": "flags_news/DM.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Un legado duradero para el sector del agua de Granada",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Piloto dominicano comanda vuelo inaugural de Air Canada al AILA",
-      "title_original": "Piloto dominicano comanda vuelo inaugural de Air Canada al AILA",
-      "url": "https://www.diariolibre.com/usa/actualidad/2026/12/16/piloto-dominicano-comanda-vuelo-inaugural-de-air-canada-al-aila/3751152",
-      "date": "2026-12-16T12:17:00+00:00",
+      "title": "Bonos de deuda pública aprobados por el senado por RD$464,126 millones",
+      "title_original": "Bonos de deuda pública aprobados por el senado por RD$464,126 millones",
+      "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/16/bonos-de-deuda-publica-aprobados-por-el-senado-por-rd464126-millones/3751656",
+      "date": "2026-12-16T18:28:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -307,10 +307,10 @@
       "period": "semana"
     },
     {
-      "title": "Abrojos: proteger el océano es proteger la vida",
-      "title_original": "Abrolhos: proteger o oceano é proteger a vida",
-      "url": "https://oeco.org.br/videos/abrolhos-proteger-o-oceano-e-proteger-a-vida/",
-      "date": "2026-12-15T21:18:00+00:00",
+      "title": "Mineradoras miram montes submarinos sin protección en la costa del Espíritu Santo",
+      "title_original": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
+      "url": "https://oeco.org.br/reportagens/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
+      "date": "2026-12-16T21:18:00+00:00",
       "medium": "((o))eco",
       "country": "Brasil",
       "code": "BR",
@@ -320,7 +320,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "«Megaminería y petróleo debilitan protección de la Amazonía»",
@@ -403,10 +403,10 @@
       "period": "dia"
     },
     {
-      "title": "El presidente de la ARU advirtió que “el proyecto de la represa de Casupá no es la solución”",
-      "title_original": "El presidente de la ARU advirtió que “el proyecto de la represa de Casupá no es la solución”",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/el-presidente-de-la-aru-advirtio-que-el-proyecto-de-la-represa-de-casupa-no-es-la-solucion/",
-      "date": "2026-12-15T19:08:15+00:00",
+      "title": "Acuerdo entre el gobierno y HIF Global generó visiones encontradas entre exjerarcas del gobierno de Lacalle Pou",
+      "title_original": "Acuerdo entre el gobierno y HIF Global generó visiones encontradas entre exjerarcas del gobierno de Lacalle Pou",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/acuerdo-entre-el-gobierno-y-hif-global-genero-visiones-encontradas-entre-exjerarcas-del-gobierno-de-lacalle-pou/",
+      "date": "2026-12-16T23:18:08+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -416,7 +416,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -579,10 +579,10 @@
       "period": "dia"
     },
     {
-      "title": "Transición de energía malentendida, largas olas para el ministro del medio ambiente y un llamamiento contra la militarización",
-      "title_original": "Unverstandene Energiewende, lange Wellen für den Umweltminister und ein Aufruf gegen Militarisierung",
-      "url": "https://klimareporter.de/deutschland/unverstandene-energiewende-lange-wellen-fuer-den-umweltminister-und-ein-aufruf-gegen-militarisierung",
-      "date": "2026-12-15T07:15:02+00:00",
+      "title": "El tráfico de energía se vuelve rojo",
+      "title_original": "Energiewende-Ampel färbt sich rot ein",
+      "url": "https://klimareporter.de/strom/energiewende-ampel-faerbt-sich-rot-ein",
+      "date": "2026-12-16T14:11:29+00:00",
       "medium": "Klimareporter",
       "country": "Alemania",
       "code": "DE",
@@ -592,7 +592,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Los refrigerantes naturales ahora tapan el menú",
@@ -707,10 +707,10 @@
       "period": "dia"
     },
     {
-      "title": "Los apicultores reducirán el drenaje de la presa Vranov más, quieren proteger el suministro de agua",
-      "title_original": "Vodohospodáři více omezí odtok z Vranovské přehrady, chtějí ochránit zásoby vody",
-      "url": "https://ekolist.cz/cz/zpravodajstvi/zpravy/vodohospodari-vice-omezi-odtok-z-vranovske-prehrady-chteji-ochranit-zasoby-vody",
-      "date": "2026-12-16T07:26:00+00:00",
+      "title": "¿Quieres ayudar a proteger el clima y la naturaleza? Re: generación abre academia para 80 estudiantes de secundaria",
+      "title_original": "Chceš pomoct chránit klima a přírodu? Re:generace otevírá akademii pro 80 středoškoláků",
+      "url": "https://ekolist.cz/cz/publicistika/civilizace/chces-pomoct-chranit-klima-a-prirodu-re-generace-otevira-akademii-pro-80-stredoskolaku",
+      "date": "2026-12-17T00:57:00+00:00",
       "medium": "Ekolist",
       "country": "Chequia",
       "code": "CZ",
@@ -1427,10 +1427,10 @@
       "period": "dia"
     },
     {
-      "title": "Sobre Rwf440bn necesitaba financiar la conservación, desarrollo en la región de los volcanes",
-      "title_original": "Over Rwf440bn needed to fund conservation, development in volcanoes region",
-      "url": "https://www.newtimes.co.rw/article/41258/news/environment/over-rwf440bn-needed-to-fund-conservation-development-in-volcanoes-region",
-      "date": "2026-12-16T10:14:02+00:00",
+      "title": "Reducción de la contaminación infantil, pero más niños afectados",
+      "title_original": "Child defilement declines, but more boys affected",
+      "url": "https://www.newtimes.co.rw/article/41274/news/crime/child-defilement-declines-but-more-boys-affected",
+      "date": "2026-12-16T21:06:19+00:00",
       "medium": "The New Times",
       "country": "Ruanda",
       "code": "RW",
@@ -1459,10 +1459,10 @@
       "period": "dia"
     },
     {
-      "title": "Tanzania busca tecnologías modernas para identificar y reducir las pérdidas de energía",
-      "title_original": "Tanzania seeks modern technologies to identify and reduce power losses",
-      "url": "https://dailynews.co.tz/tanzania-seeks-modern-technologies-to-identify-and-reduce-power-losses/",
-      "date": "2026-12-15T11:59:42+00:00",
+      "title": "Los jóvenes innovadores se convierten en retos ambientales para las soluciones",
+      "title_original": "Young innovators turn environmental challenges to solutions",
+      "url": "https://dailynews.co.tz/young-innovators-turn-environmental-challenges-to-solutions/",
+      "date": "2026-12-15T06:38:36+00:00",
       "medium": "Daily News",
       "country": "Tanzania",
       "code": "TZ",
@@ -1587,10 +1587,10 @@
       "period": "semana"
     },
     {
-      "title": "KDN-Hannan, Renewable Energy Co., Ltd.· Contacto digital con las instalaciones de desarrollo",
-      "title_original": "한전KDN-한난, 재생에너지 공동사업 추진··· 발전설비에 디지털 접목",
-      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308383",
-      "date": "2026-12-16T08:06:46+00:00",
+      "title": "La mayor compañía de energía renovable de Corea en Corea",
+      "title_original": "중부발전-롯데케미칼, 국내 최대 재생에너지 협력··· RE100 앞당긴다",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308390",
+      "date": "2026-12-17T00:27:39+00:00",
       "medium": "GreenPost Korea",
       "country": "Corea del Sur",
       "code": "KR",
@@ -1715,10 +1715,10 @@
       "period": "dia"
     },
     {
-      "title": "Cumbre Nacional de la Familia: avance de la continuidad intergeneracional para la prosperidad de Irán",
-      "title_original": "National family business summit: advancing intergenerational continuity for Iran’s prosperity",
-      "url": "https://www.tehrantimes.com/news/533180/National-family-business-summit-advancing-intergenerational",
-      "date": "2026-12-15T03:11:03+00:00",
+      "title": "Qalibaf: El éxito de las fuerzas armadas debe convertirse en modelo de gobernanza",
+      "title_original": "Qalibaf: Armed forces success must become governance model",
+      "url": "https://www.tehrantimes.com/news/533245/Qalibaf-Armed-forces-success-must-become-governance-model",
+      "date": "2026-12-16T19:52:51+00:00",
       "medium": "Tehran Times",
       "country": "Irán",
       "code": "IR",
@@ -1728,7 +1728,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Casos de aves migratorias que se mantienen en casas denunciadas",
@@ -1971,10 +1971,10 @@
       "period": "semana"
     },
     {
-      "title": "Un terraplén en el Líbano bloqueó Nahal Iyon; esto es lo que las FDI hicieron para restaurar el agua",
-      "title_original": "An embankment in Lebanon blocked Nahal Iyon; here is what the IDF did to restore the water",
-      "url": "https://www.jpost.com/travel/article-918401",
-      "date": "2026-12-16T12:27:46+00:00",
+      "title": "Bezeq, Telecom Italia Sparkle está de acuerdo en un nuevo cable submarino a Italia para NIS 240m.",
+      "title_original": "Bezeq, Telecom Italia Sparkle agree on new subsea cable to Italy for NIS 240m.",
+      "url": "https://www.jpost.com/business-and-innovation/article-918453",
+      "date": "2026-12-16T20:09:08+00:00",
       "medium": "The Jerusalem Post",
       "country": "Israel",
       "code": "IL",
@@ -2003,10 +2003,10 @@
       "period": "dia"
     },
     {
-      "title": "Sniper... Proyectos para mejorar la realidad del agua y promover la estabilidad del agua potable en el Golán",
-      "title_original": "القنيطرة.. مشاريع لتحسين الواقع المائي وتعزيز استقرار مياه الشرب في صيدا الجولان‎",
-      "url": "https://sana.sy/governorates/alqunaytrah/2666894/",
-      "date": "2026-12-16T18:00:45+00:00",
+      "title": "La administración local y el rescate de niños buscan aumentar la resiliencia de las comunidades afectadas por el clima.",
+      "title_original": "الإدارة المحلية و\"إنقاذ الطفل\" تبحثان تعزيز مرونة المجتمعات المتأثرة بتغير المناخ",
+      "url": "https://sana.sy/locals/2667262/",
+      "date": "2026-12-16T20:22:00+00:00",
       "medium": "SANA",
       "country": "Siria",
       "code": "SY",
@@ -2035,10 +2035,10 @@
       "period": "mes"
     },
     {
-      "title": "Expertos en energía desestiman las afirmaciones de que el despliegue de energía renovable es lento, sugieren que la CEFC puede ayudar",
-      "title_original": "Energy experts dismiss data centre claims that renewables rollout is to slow, suggest CEFC can help",
-      "url": "https://reneweconomy.com.au/energy-experts-dismiss-data-centre-claims-that-renewables-rollout-is-to-slow-suggest-cefc-can-help/?utm_source=rss&utm_medium=rss&utm_campaign=energy-experts-dismiss-data-centre-claims-that-renewables-rollout-is-to-slow-suggest-cefc-can-help",
-      "date": "2026-12-16T13:01:00+00:00",
+      "title": "El zar de energía de Trump mintió cuando contradijo a Albanese en renovables – y los medios australianos cayeron por ello",
+      "title_original": "Trump’s energy czar lied when he contradicted Albanese on renewables – and Australian media fell for it",
+      "url": "https://reneweconomy.com.au/trumps-energy-czar-lied-when-he-contradicted-albanese-on-renewables-and-australian-media-fell-for-it/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-energy-czar-lied-when-he-contradicted-albanese-on-renewables-and-australian-media-fell-for-it",
+      "date": "2026-12-16T22:03:47+00:00",
       "medium": "RenewEconomy",
       "country": "Australia",
       "code": "AU",
