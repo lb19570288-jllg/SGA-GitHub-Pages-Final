@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:27:10.812045+00:00",
+  "updated_at": "2026-12-18T13:14:23.916788+00:00",
   "editorial_day": "2026-12-18",
   "items": [
     {
@@ -67,20 +67,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Proyectan almacenar agua bajo la carretera para reducir inundaciones",
-      "title_original": "Proyectan almacenar agua bajo la carretera para reducir inundaciones",
-      "url": "https://www.elsalvador.com/noticias/nacional/almacenamiento-agua-carretera-inundaciones/1309040/2026/",
-      "date": "2026-12-16T21:26:18+00:00",
+      "title": "Sismo fue percibido en varios puntos de El Salvador este viernes",
+      "title_original": "Sismo fue percibido en varios puntos de El Salvador este viernes",
+      "url": "https://www.elsalvador.com/noticias/nacional/sismo-el-salvador-18-diciembre-2026/1309502/2026/",
+      "date": "2026-12-18T12:30:16+00:00",
       "medium": "El Salvador",
       "country": "El Salvador",
       "code": "SV",
       "type": "national",
       "color": "#304D86",
       "image": "flags_news/SV.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Autoridades Maya Ch’orti’ respaldan iniciativa que protege las semillas nativas",
