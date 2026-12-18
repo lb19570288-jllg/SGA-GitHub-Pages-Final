@@ -1,216 +1,125 @@
 {
-  "updated": "2026-12-03T02:39:02.289714+00:00",
+  "updated": "2026-12-18T01:10:07.636043+00:00",
   "refresh_days": 15,
-  "slot": 1386,
-  "next_refresh": "2026-12-18T00:00:00+00:00",
+  "slot": 1387,
+  "next_refresh": "2027-01-02T00:00:00+00:00",
   "books": [
     {
       "source": "openlibrary",
-      "title": "Thinking in systems",
-      "author": "Donella H. Meadows, Diana Wright",
-      "year": 2008,
+      "title": "Biodiversity",
+      "author": "Kevin J. Gaston",
+      "year": 1996,
       "topic": [
-        "sociedad"
+        "biodiversidad"
       ],
-      "desc": "Registro bibliográfico de Open Library · Educación ambiental.",
-      "url": "https://openlibrary.org/works/OL3737036W",
+      "desc": "Registro bibliográfico de Open Library · Biodiversidad.",
+      "url": "https://openlibrary.org/works/OL19001475W",
       "isbn": "",
-      "cover_id": 14420637
+      "cover_id": 1612112
     },
     {
-      "source": "anna",
-      "title": "Primavera silenciosa (Silent Spring)",
-      "author": "Rachel Carson",
-      "year": 1962,
+      "source": "openlibrary",
+      "title": "Renewable Energy",
+      "author": "Stephen Peake",
+      "year": 2018,
       "topic": [
-        "biodiversidad",
+        "energia"
+      ],
+      "desc": "Registro bibliográfico de Open Library · Energía renovable.",
+      "url": "https://openlibrary.org/works/OL20184172W",
+      "isbn": "",
+      "cover_id": 8832361
+    },
+    {
+      "source": "openlibrary",
+      "title": "The Clue in the Recycling Bin",
+      "author": "Gertrude Chandler Warner, Robert Papp",
+      "year": 2011,
+      "topic": [
         "residuos"
       ],
-      "desc": "Obra clásica sobre plaguicidas y consecuencias ecológicas.",
-      "url": "https://openlibrary.org/books/OL37176000M/Silent_Spring",
-      "isbn": "9781299897373"
-    },
-    {
-      "source": "openlibrary",
-      "title": "Urban Water Conflicts",
-      "author": "Bernard Barraque",
-      "year": 2009,
-      "topic": [
-        "agua"
-      ],
-      "desc": "Registro bibliográfico de Open Library · Agua.",
-      "url": "https://openlibrary.org/works/OL21011523W",
-      "isbn": ""
-    },
-    {
-      "source": "openlibrary",
-      "title": "Environmental law and policy in India",
-      "author": "Shyam Divan",
-      "year": 2001,
-      "topic": [
-        "politica"
-      ],
-      "desc": "Registro bibliográfico de Open Library · Política ambiental.",
-      "url": "https://openlibrary.org/works/OL5974721W",
+      "desc": "Registro bibliográfico de Open Library · Residuos y reciclaje.",
+      "url": "https://openlibrary.org/works/OL15897263W",
       "isbn": "",
-      "cover_id": 4543515
+      "cover_id": 10540494
     },
     {
       "source": "openlibrary",
-      "title": "Water wars",
-      "author": "Vandana Shiva",
-      "year": 2001,
+      "title": "Wendel's Workshop",
+      "author": "Chris Riddell",
+      "year": 2007,
       "topic": [
-        "agua"
+        "residuos"
       ],
-      "desc": "Registro bibliográfico de Open Library · Agua.",
-      "url": "https://openlibrary.org/works/OL1054925W",
+      "desc": "Registro bibliográfico de Open Library · Residuos y reciclaje.",
+      "url": "https://openlibrary.org/works/OL3279875W",
       "isbn": "",
-      "cover_id": 695393
+      "cover_id": 2336707
     },
     {
       "source": "openlibrary",
-      "title": "Environmental Systems and Societies",
-      "author": "Jill Rutherford",
-      "year": 2009,
+      "title": "Trash Origami",
+      "author": "Michael G. LaFosse, Richard L. Alexander",
+      "year": 2010,
       "topic": [
-        "sociedad"
+        "residuos"
       ],
-      "desc": "Registro bibliográfico de Open Library · Educación ambiental.",
-      "url": "https://openlibrary.org/works/OL20224580W",
+      "desc": "Registro bibliográfico de Open Library · Residuos y reciclaje.",
+      "url": "https://openlibrary.org/works/OL15908961W",
       "isbn": "",
-      "cover_id": 8877426
+      "cover_id": 12366117
     },
     {
       "source": "openlibrary",
-      "title": "Hukum lingkungan",
-      "author": "Danusaputro, St. Munadjat",
-      "year": 1981,
+      "title": "Marine conservation biology",
+      "author": "Elliott A. Norse",
+      "year": 2005,
       "topic": [
-        "politica"
+        "biodiversidad"
       ],
-      "desc": "Registro bibliográfico de Open Library · Política ambiental.",
-      "url": "https://openlibrary.org/works/OL5252242W",
-      "isbn": ""
-    },
-    {
-      "source": "openlibrary",
-      "title": "Pathways Through Science (Nuffield Modular Science)",
-      "author": "Nuffield-Chelsea Curriculum Trust",
-      "year": 1992,
-      "topic": [
-        "sociedad"
-      ],
-      "desc": "Registro bibliográfico de Open Library · Educación ambiental.",
-      "url": "https://openlibrary.org/works/OL9213099W",
+      "desc": "Registro bibliográfico de Open Library · Biodiversidad.",
+      "url": "https://openlibrary.org/works/OL18364924W",
       "isbn": "",
-      "cover_id": 14282319
-    },
-    {
-      "source": "anna",
-      "title": "The Sixth Extinction",
-      "author": "Elizabeth Kolbert",
-      "year": 2014,
-      "topic": [
-        "biodiversidad",
-        "clima"
-      ],
-      "desc": "Investigación y divulgación sobre la pérdida acelerada de especies.",
-      "url": "https://openlibrary.org/books/OL25447826M/The_Sixth_Extinction",
-      "isbn": "9781250062185"
+      "cover_id": 12180102
     },
     {
       "source": "openlibrary",
-      "title": "Place-based education",
-      "author": "David Sobel, Smith, Gregory A.",
-      "year": 2004,
+      "title": "Conservation and biodiversity",
+      "author": "Andrew P. Dobson",
+      "year": 1996,
       "topic": [
-        "sociedad"
+        "biodiversidad"
       ],
-      "desc": "Registro bibliográfico de Open Library · Educación ambiental.",
-      "url": "https://openlibrary.org/works/OL1860194W",
+      "desc": "Registro bibliográfico de Open Library · Biodiversidad.",
+      "url": "https://openlibrary.org/works/OL2937120W",
       "isbn": "",
-      "cover_id": 6614322
+      "cover_id": 455916
     },
     {
       "source": "openlibrary",
-      "title": "Environmental Science",
-      "author": "William P. Cunningham, Mary Ann Cunningham, Barbara Woodworth Saigo",
-      "year": 1990,
+      "title": "How to Help the Earth--by the Lorax",
+      "author": "Tish Rabe",
+      "year": 2012,
       "topic": [
-        "politica"
+        "residuos"
       ],
-      "desc": "Registro bibliográfico de Open Library · Política ambiental.",
-      "url": "https://openlibrary.org/works/OL2747493W",
+      "desc": "Registro bibliográfico de Open Library · Residuos y reciclaje.",
+      "url": "https://openlibrary.org/works/OL16492372W",
       "isbn": "",
-      "cover_id": 54238
-    },
-    {
-      "source": "anna",
-      "title": "Thinking in Systems",
-      "author": "Donella H. Meadows",
-      "year": 2008,
-      "topic": [
-        "clima",
-        "sociedad",
-        "politica"
-      ],
-      "desc": "Herramientas de pensamiento sistémico aplicables a la sostenibilidad.",
-      "url": "https://openlibrary.org/books/OL17052666M/Thinking_in_systems",
-      "isbn": "9781603580557"
+      "cover_id": 7025163
     },
     {
       "source": "openlibrary",
-      "title": "Watershed management",
-      "author": "J. V. S. Murty",
-      "year": 1998,
+      "title": "Biodiversity",
+      "author": "John Spicer",
+      "year": 2006,
       "topic": [
-        "agua"
+        "biodiversidad"
       ],
-      "desc": "Registro bibliográfico de Open Library · Agua.",
-      "url": "https://openlibrary.org/works/OL11522061W",
+      "desc": "Registro bibliográfico de Open Library · Biodiversidad.",
+      "url": "https://openlibrary.org/works/OL8224723W",
       "isbn": "",
-      "cover_id": 5402341
-    },
-    {
-      "source": "openlibrary",
-      "title": "Desalination engineering",
-      "author": "Nikolay Voutchkov",
-      "year": 2013,
-      "topic": [
-        "agua"
-      ],
-      "desc": "Registro bibliográfico de Open Library · Agua.",
-      "url": "https://openlibrary.org/works/OL19841281W",
-      "isbn": "",
-      "cover_id": 8637082
-    },
-    {
-      "source": "openlibrary",
-      "title": "Apocalypse Never",
-      "author": "Michael Shellenberger",
-      "year": 2020,
-      "topic": [
-        "politica"
-      ],
-      "desc": "Registro bibliográfico de Open Library · Política ambiental.",
-      "url": "https://openlibrary.org/works/OL20893703W",
-      "isbn": "",
-      "cover_id": 10226321
-    },
-    {
-      "source": "anna",
-      "title": "El gobierno de los bienes comunes",
-      "author": "Elinor Ostrom",
-      "year": 1990,
-      "topic": [
-        "agua",
-        "sociedad",
-        "politica"
-      ],
-      "desc": "Cómo las comunidades gestionan recursos compartidos a largo plazo.",
-      "url": "https://openlibrary.org/books/OL26316870M/El_gobierno_de_los_bienes_comunes",
-      "isbn": ""
+      "cover_id": 2043910
     },
     {
       "source": "openlibro",
@@ -228,32 +137,70 @@
       "cover_url": "https://openlibro.com/wp-content/uploads/2026/10/portada-2894-200x300.webp"
     },
     {
-      "source": "zlibrary",
-      "title": "Drawdown",
-      "author": "Paul Hawken (editor)",
-      "year": 2017,
+      "source": "openlibrary",
+      "title": "The renewable energy handbook",
+      "author": "William H. Kemp",
+      "year": 2005,
       "topic": [
-        "clima",
-        "energia",
-        "residuos"
+        "energia"
       ],
-      "desc": "Estrategias para reducir gases de efecto invernadero en distintos sectores.",
-      "url": "https://openlibrary.org/books/OL26497978M/Drawdown",
-      "isbn": "9780143130444"
+      "desc": "Registro bibliográfico de Open Library · Energía renovable.",
+      "url": "https://openlibrary.org/works/OL15798983W",
+      "isbn": "",
+      "cover_id": 6783039
+    },
+    {
+      "source": "openlibrary",
+      "title": "Energy for rural development",
+      "author": "National Research Council (U.S.). Advisory Committee on Technology Innovation.",
+      "year": 1976,
+      "topic": [
+        "energia"
+      ],
+      "desc": "Registro bibliográfico de Open Library · Energía renovable.",
+      "url": "https://openlibrary.org/works/OL15138771W",
+      "isbn": "",
+      "cover_id": 6494846
+    },
+    {
+      "source": "openlibrary",
+      "title": "Fundamentals and Applications of Renewable Energy",
+      "author": "John M. Cimbala, Mehmet Kanoglu",
+      "year": 2019,
+      "topic": [
+        "energia"
+      ],
+      "desc": "Registro bibliográfico de Open Library · Energía renovable.",
+      "url": "https://openlibrary.org/works/OL21204497W",
+      "isbn": "",
+      "cover_id": 13165063
+    },
+    {
+      "source": "anna",
+      "title": "El gobierno de los bienes comunes",
+      "author": "Elinor Ostrom",
+      "year": 1990,
+      "topic": [
+        "agua",
+        "sociedad",
+        "politica"
+      ],
+      "desc": "Cómo las comunidades gestionan recursos compartidos a largo plazo.",
+      "url": "https://openlibrary.org/books/OL26316870M/El_gobierno_de_los_bienes_comunes",
+      "isbn": ""
     },
     {
       "source": "zlibrary",
-      "title": "Cradle to Cradle",
-      "author": "William McDonough y Michael Braungart",
-      "year": 2002,
+      "title": "The Uninhabitable Earth",
+      "author": "David Wallace-Wells",
+      "year": 2019,
       "topic": [
-        "residuos",
-        "urbano",
+        "clima",
         "sociedad"
       ],
-      "desc": "Diseño circular de productos para evitar residuos desde su origen.",
-      "url": "https://openlibrary.org/books/OL9492053M/Cradle_to_Cradle",
-      "isbn": ""
+      "desc": "Análisis divulgativo de los riesgos del calentamiento global.",
+      "url": "https://openlibrary.org/books/OL30521250M/The_Uninhabitable_Earth",
+      "isbn": "9781984826589"
     },
     {
       "source": "zlibrary",
@@ -283,19 +230,31 @@
       "cover_url": "https://openlibro.com/wp-content/uploads/2026/08/portada-1578-200x300.webp"
     },
     {
-      "source": "openlibro",
-      "title": "Teledetección y sistemas de información geográfica: Fundamentos teóricos y ejemplos de aplicaciones para las ciencias naturales",
-      "author": "Consultar autoría en la ficha",
-      "year": null,
+      "source": "zlibrary",
+      "title": "Drawdown",
+      "author": "Paul Hawken (editor)",
+      "year": 2017,
+      "topic": [
+        "clima",
+        "energia",
+        "residuos"
+      ],
+      "desc": "Estrategias para reducir gases de efecto invernadero en distintos sectores.",
+      "url": "https://openlibrary.org/books/OL26497978M/Drawdown",
+      "isbn": "9780143130444"
+    },
+    {
+      "source": "anna",
+      "title": "Primavera silenciosa (Silent Spring)",
+      "author": "Rachel Carson",
+      "year": 1962,
       "topic": [
         "biodiversidad",
-        "clima",
-        "agua"
+        "residuos"
       ],
-      "desc": "Uso de imágenes satelitales y SIG en ciencias naturales y análisis territorial.",
-      "url": "https://openlibro.com/libro/teledeteccion-y-sistemas-de-informacion-geografica-fundamentos-teoricos-y-ejemplos-de-aplicaciones-para-las-ciencias-naturales/",
-      "isbn": "",
-      "cover_url": "https://openlibro.com/wp-content/uploads/2026/11/portada-4219-200x300.webp"
+      "desc": "Obra clásica sobre plaguicidas y consecuencias ecológicas.",
+      "url": "https://openlibrary.org/books/OL37176000M/Silent_Spring",
+      "isbn": "9781299897373"
     },
     {
       "source": "openlibro",
@@ -313,6 +272,20 @@
       "cover_url": "https://openlibro.com/wp-content/uploads/2026/10/portada-3306-200x300.webp"
     },
     {
+      "source": "zlibrary",
+      "title": "Cradle to Cradle",
+      "author": "William McDonough y Michael Braungart",
+      "year": 2002,
+      "topic": [
+        "residuos",
+        "urbano",
+        "sociedad"
+      ],
+      "desc": "Diseño circular de productos para evitar residuos desde su origen.",
+      "url": "https://openlibrary.org/books/OL9492053M/Cradle_to_Cradle",
+      "isbn": ""
+    },
+    {
       "source": "openlibro",
       "title": "Energía Solar Fotovoltaica",
       "author": "Consultar autoría en la ficha",
@@ -327,197 +300,226 @@
       "cover_url": "https://openlibro.com/wp-content/uploads/2026/08/portada-1314-200x300.webp"
     },
     {
-      "source": "zlibrary",
-      "title": "The Uninhabitable Earth",
-      "author": "David Wallace-Wells",
-      "year": 2019,
+      "source": "anna",
+      "title": "Thinking in Systems",
+      "author": "Donella H. Meadows",
+      "year": 2008,
       "topic": [
         "clima",
-        "sociedad"
+        "sociedad",
+        "politica"
       ],
-      "desc": "Análisis divulgativo de los riesgos del calentamiento global.",
-      "url": "https://openlibrary.org/books/OL30521250M/The_Uninhabitable_Earth",
-      "isbn": "9781984826589"
+      "desc": "Herramientas de pensamiento sistémico aplicables a la sostenibilidad.",
+      "url": "https://openlibrary.org/books/OL17052666M/Thinking_in_systems",
+      "isbn": "9781603580557"
+    },
+    {
+      "source": "anna",
+      "title": "The Sixth Extinction",
+      "author": "Elizabeth Kolbert",
+      "year": 2014,
+      "topic": [
+        "biodiversidad",
+        "clima"
+      ],
+      "desc": "Investigación y divulgación sobre la pérdida acelerada de especies.",
+      "url": "https://openlibrary.org/books/OL25447826M/The_Sixth_Extinction",
+      "isbn": "9781250062185"
+    },
+    {
+      "source": "openlibro",
+      "title": "Teledetección y sistemas de información geográfica: Fundamentos teóricos y ejemplos de aplicaciones para las ciencias naturales",
+      "author": "Consultar autoría en la ficha",
+      "year": null,
+      "topic": [
+        "biodiversidad",
+        "clima",
+        "agua"
+      ],
+      "desc": "Uso de imágenes satelitales y SIG en ciencias naturales y análisis territorial.",
+      "url": "https://openlibro.com/libro/teledeteccion-y-sistemas-de-informacion-geografica-fundamentos-teoricos-y-ejemplos-de-aplicaciones-para-las-ciencias-naturales/",
+      "isbn": "",
+      "cover_url": "https://openlibro.com/wp-content/uploads/2026/11/portada-4219-200x300.webp"
     }
   ],
   "essays": [
     {
-      "title": "Geospatial Techniques Contribution for Climate Change Adaptation: Review of Literatures on Ethiopia",
-      "authors": "Demissie Tsega Mallie, Solomon Tekalegn",
-      "institutions": "Jimma University, Haramaya University",
-      "source": "International Journal of Environmental Protection and Policy",
-      "year": 2021,
-      "language": "en",
-      "url": "https://doi.org/10.11648/j.ijepp.20210904.11",
-      "pdf": "https://article.sciencepublishinggroup.com/pdf/10.11648.j.ijepp.20210904.11.pdf",
-      "topic": "Cambio climático"
-    },
-    {
-      "title": "Mobile Phone Data for Urban Climate Change Adaptation: Reviewing Applications, Opportunities and Key Challenges",
-      "authors": "Sébastien Dujardin, Damien Jacques, Jessica E. Steele, Catherine Linard",
-      "institutions": "University of Namur, Flowminder Foundation, University of Southampton",
-      "source": "Sustainability",
-      "year": 2020,
-      "language": "en",
-      "url": "https://doi.org/10.3390/su12041501",
-      "pdf": "https://www.mdpi.com/2071-1050/12/4/1501/pdf?version=1582020535",
-      "topic": "Cambio climático"
-    },
-    {
-      "title": "Adaptation of Agriculture to Climate Change: A Scoping Review",
-      "authors": "Elena A. Grigorieva, Alexandra Livenets, Elena V. Stelmakh",
-      "institutions": "Humboldt-Universität zu Berlin, Russian Academy of Sciences, Institute for Complex Analysis of Regional Problems, Far Eastern Branch of the Russian Academy of Sciences",
-      "source": "Climate",
-      "year": 2023,
-      "language": "en",
-      "url": "https://doi.org/10.3390/cli11100202",
-      "pdf": "https://www.mdpi.com/2225-1154/11/10/202/pdf?version=1696644434",
-      "topic": "Cambio climático"
-    },
-    {
-      "title": "Climate change impacts and adaptation in forest management: a review",
-      "authors": "Rodney John Keenan",
-      "institutions": "The University of Melbourne",
-      "source": "Annals of Forest Science",
-      "year": 2015,
-      "language": "en",
-      "url": "https://doi.org/10.1007/s13595-014-0446-5",
-      "pdf": "https://link.springer.com/content/pdf/10.1007%2Fs13595-014-0446-5.pdf",
-      "topic": "Cambio climático"
-    },
-    {
-      "title": "Sensors for Sustainable Smart Cities: A Review",
-      "authors": "Mauricio Adolfo Ramírez-Moreno, Sajjad Keshtkar, Diego A. Padilla-Reyes, Edrick Ramos, Moisés García-Martínez",
-      "institutions": "Tecnológico de Monterrey, Instituto Politécnico Nacional",
-      "source": "Applied Sciences",
-      "year": 2021,
-      "language": "en",
-      "url": "https://doi.org/10.3390/app11178198",
-      "pdf": "https://www.mdpi.com/2076-3417/11/17/8198/pdf?version=1631151969",
-      "topic": "Entorno urbano"
-    },
-    {
-      "title": "Can cities become smart without being sustainable? A systematic review of the literature",
-      "authors": "Tan Yiğitcanlar, Md. Kamruzzaman, Marcus Foth, Jamile Sabatini‐Marques, Eduardo da Costa",
-      "institutions": "Queensland University of Technology, Monash University, Universidade Federal de Santa Catarina",
-      "source": "Sustainable Cities and Society",
-      "year": 2018,
-      "language": "en",
-      "url": "https://doi.org/10.1016/j.scs.2018.11.033",
-      "pdf": "https://eprints.qut.edu.au/123317/1/Accepted_version_online.pdf",
-      "topic": "Entorno urbano"
-    },
-    {
-      "title": "ECOLOGICAL APPROACHES IN PLANNING FOR SUSTAINABLE CITIES A REVIEW OF THE LITERATURE (REVIEW PAPER)",
-      "authors": "Tan Yiğitcanlar, Didem Dizdaroğlu",
-      "institutions": "Queensland University of Technology, Bilkent University",
-      "source": "Global journal of environmental science and management",
-      "year": 2014,
-      "language": "en",
-      "url": "https://eprints.qut.edu.au/79514/36/GJESM_Volume%2B1_Issue%2B2_Pages%2B159-188.pdf",
-      "pdf": "https://eprints.qut.edu.au/79514/36/GJESM_Volume%2B1_Issue%2B2_Pages%2B159-188.pdf",
-      "topic": "Entorno urbano"
-    },
-    {
-      "title": "Smart Governance For Sustainable Cities: Findings from a Systematic Literature Review",
-      "authors": "Zsuzsanna Tomor, Albert Jacob Meijer, Ank Michels, Stan C. M. Geertman",
-      "institutions": "Utrecht University",
-      "source": "Journal of Urban Technology",
+      "title": "Environmental education outcomes for conservation: A systematic review",
+      "authors": "Nicole M. Ardoin, Alison W. Bowers, Estelle Gaillard",
+      "institutions": "Stanford University, Virginia Tech",
+      "source": "Biological Conservation",
       "year": 2019,
       "language": "en",
-      "url": "https://doi.org/10.1080/10630732.2019.1651178",
-      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10630732.2019.1651178?needAccess=true",
-      "topic": "Entorno urbano"
+      "url": "https://doi.org/10.1016/j.biocon.2019.108224",
+      "pdf": "https://www.sciencedirect.com/science/article/pii/S0006320719307116/pdf",
+      "topic": "Educación ambiental"
+    },
+    {
+      "title": "Factors influencing teacher's biophilic orientation and his/her approach to (environmental) education - review of the issue",
+      "authors": "Jana Létalová",
+      "institutions": "University of Mumbai",
+      "source": "e-Pedagogium",
+      "year": 2019,
+      "language": "en",
+      "url": "https://doi.org/10.5507/epd.2019.003",
+      "pdf": "https://e-pedagogium.upol.cz/doi/10.5507/epd.2019.003.pdf",
+      "topic": "Educación ambiental"
+    },
+    {
+      "title": "Environmental education in transition: A critical review of recent research on climate change and energy education",
+      "authors": "Simon Jorgenson, Jennie C. Stephens, Beth White",
+      "institutions": "University of Vermont, Northeastern University, Big Picture Learning",
+      "source": "The Journal of Environmental Education",
+      "year": 2019,
+      "language": "en",
+      "url": "https://doi.org/10.1080/00958964.2019.1604478",
+      "pdf": "https://tandfonline.com/doi/pdf/10.1080/00958964.2019.1604478",
+      "topic": "Educación ambiental"
+    },
+    {
+      "title": "Environmental education and K-12 student outcomes: A review and analysis of research",
+      "authors": "Nicole M. Ardoin, Alison W. Bowers, Noelle Wyman Roth, Nicole I. Holthuis",
+      "institutions": "Stanford University, Virginia Tech, Duke University",
+      "source": "The Journal of Environmental Education",
+      "year": 2017,
+      "language": "en",
+      "url": "https://doi.org/10.1080/00958964.2017.1366155",
+      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/00958964.2017.1366155",
+      "topic": "Educación ambiental"
+    },
+    {
+      "title": "Successes and Failures of Federal Environmental Policy: Reviewing Federal Ecosystem Management and Federal Approaches to Environmental Justice",
+      "authors": "Brian W. Jewett, Heather E. Campbell",
+      "institutions": "",
+      "source": "Tulsa law journal",
+      "year": 2017,
+      "language": "en",
+      "url": "https://digitalcommons.law.utulsa.edu/tlr/vol52/iss3/9",
+      "pdf": "https://digitalcommons.law.utulsa.edu/cgi/viewcontent.cgi?article=3062&context=tlr",
+      "topic": "Política ambiental"
+    },
+    {
+      "title": "On the use of systematic reviews to inform environmental policies",
+      "authors": "Gary S. Bilotta, Alice M. Milner, Ian L. Boyd",
+      "institutions": "Department for Environment Food and Rural Affairs, University of Brighton, University College London, University of St Andrews",
+      "source": "Environmental Science & Policy",
+      "year": 2014,
+      "language": "en",
+      "url": "https://doi.org/10.1016/j.envsci.2014.05.010",
+      "pdf": "https://www.sciencedirect.com/science/article/pii/S1462901114001142/pdf",
+      "topic": "Política ambiental"
+    },
+    {
+      "title": "Understanding Environmental Policy Processes: A Review",
+      "authors": "James F. Keeley, Ian Scoones",
+      "institutions": "",
+      "source": "Figshare",
+      "year": 1999,
+      "language": "en",
+      "url": "https://figshare.com/articles/report/Understanding_Environmental_Policy_Processes_A_Review/26445271",
+      "pdf": "",
+      "topic": "Política ambiental"
+    },
+    {
+      "title": "Review Of Environmental, Economic And Policy Aspects Of Biofuels",
+      "authors": "Deepak Rajagopal, David Zilberman",
+      "institutions": "University of California, Berkeley",
+      "source": "World Bank, Washington, DC eBooks",
+      "year": 2007,
+      "language": "en",
+      "url": "https://hdl.handle.net/10986/7337",
+      "pdf": "",
+      "topic": "Política ambiental"
     }
   ],
   "research": [
     {
-      "title": "Catastrophic Healthcare Expenditure Among Households in Sunyani West District, Bono Region of Ghana",
-      "authors": "Stanley Selorm Doe",
-      "institutions": "",
-      "source": "OpenAlex",
+      "title": "Recent Developments in Green Chemistry for Drug Synthesis",
+      "authors": "Prodip Krishna Sadhukhan, ABM Anwarul Bashar, Shamima Ahsan, Mirza Nipa Monalisa, Mahbuba Haque",
+      "institutions": "University of Development Alternative",
+      "source": "International Journal of Research and Innovation in Social Science",
       "year": 2026,
       "language": "en",
-      "url": "https://doi.org/10.63620/mkjceph.2025.1046",
-      "pdf": "https://doi.org/10.63620/mkjceph.2025.1046",
-      "topic": "Política ambiental"
+      "url": "https://doi.org/10.47772/ijriss.2026.101100527",
+      "pdf": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss11-pg7424-7440-202612_pdf.pdf",
+      "topic": "Energía renovable"
     },
     {
-      "title": "Comparative Framework of Vulnerability in Coastal Communities of the Ecuadorian Tropics",
-      "authors": "Kranthi Kumar Guduru",
-      "institutions": "",
-      "source": "Applied Planetary Health",
-      "year": 2026,
-      "language": "en",
-      "url": "https://doi.org/10.65835/aph.2026.2.11",
-      "pdf": "https://aph.luminiseditorial.com/index.php/aph/article/download/11/47",
-      "topic": "Política ambiental"
-    },
-    {
-      "title": "DE LA DEFENSA DEL RÍO LEMPA A LA LUCHA CONTRA LA PRIVATIZACIÓN DEL RECURSO HIDRICO EN EL SALVADOR: INTERPRETACIONES DE INSTITUCIONES PARTICULARES, GUBERNAMENTALES Y SU INFLUENCIA EN LA LEGISLACIÓN DE POLÍTICAS PÚBLICAS 2009-2019",
-      "authors": "Dennis Francisco Sevillano Payes",
-      "institutions": "University of El Salvador",
-      "source": "Diálogos Revista Electrónica",
-      "year": 2026,
-      "language": "en",
-      "url": "https://doi.org/10.15517/dre.v26i2.65361",
-      "pdf": "https://revistas.ucr.ac.cr/index.php/rdialogos/article/download/6051/7814",
-      "topic": "Política ambiental"
-    },
-    {
-      "title": "Managerial Innovation as a Lever for Digital Transformation Success: Toward an Integrated Organizational Value Creation Framework",
-      "authors": "Mohamed Amine LOUKILI, Abbas MOKHTARI",
-      "institutions": "Mohamed I University",
-      "source": "International Journal of Automation and Digital Transformation",
-      "year": 2026,
-      "language": "en",
-      "url": "https://doi.org/10.54878/8a0npa48",
-      "pdf": "https://emiratesscholar.com/directory/index.php/ijadt/article/view/1361/844",
-      "topic": "Política ambiental"
-    },
-    {
-      "title": "Use of Ozone Therapy in Veterinary Medicine: Evidence, Applications and Translational Perspectives for Tissue Repair and Inflammatory Modulation",
-      "authors": "Rafaela Gomes, Aguiar dos Santos Domethila Mariano de Souza, Marques Suelen Adriani",
-      "institutions": "University of Vassouras, Universidade Federal Fluminense",
-      "source": "Scientific Journal of Research & Reviews",
-      "year": 2026,
-      "language": "en",
-      "url": "https://doi.org/10.33552/sjrr.2025.04.000597",
-      "pdf": "https://irispublishers.com/sjrr/pdf/SJRR.MS.ID.000597.pdf",
-      "topic": "Agua"
-    },
-    {
-      "title": "The Decoupling Dilemma: Analyzing the CO₂ Delta with India’s Growth and National Action Plan on Climate Change",
-      "authors": "Manish Patel",
-      "institutions": "Veer Narmad South Gujarat University",
-      "source": "TMP Universal Journal of Research and Review Archives.",
-      "year": 2026,
-      "language": "en",
-      "url": "https://doi.org/10.69557/ujrra.v5i1.258",
-      "pdf": "https://tmp.twistingmemoirs.com/index.php/ujrra/article/download/258/496",
-      "topic": "Agua"
-    },
-    {
-      "title": "Market validation and conceptual design of a proposed conceptual framework for aquaculture disease management in Delta State, Nigeria",
-      "authors": "Desmond Oghanihun Ugegeh, E. Ogidìaka-Obende, Mughele Sophia Ese, Anayeokwu Samuel Ndidi, Jimah Ehizoje Omoarebun",
-      "institutions": "",
-      "source": "BMC Agriculture",
-      "year": 2026,
-      "language": "en",
-      "url": "https://doi.org/10.1186/s44399-026-00060-y",
-      "pdf": "",
-      "topic": "Agua"
-    },
-    {
-      "title": "HLORISANJE TERMALNO-MINERALNIH VODA: POTROŠNJA HLORA I FORMIRANJE TRIHALOMETANA",
-      "authors": "UDRUZENJE ZA TEHNOLOGIJU VODE I SANITARNO INZENJERSTVO",
-      "institutions": "",
+      "title": "Green Banking Awareness and Its Influence on Industrial Investment Decisions: A Pilot Study of Selected Banks and Industrial Units in Satara City",
+      "authors": "Priyanka Chandrashekhar Chavan, Sarang Shankar Bhola",
+      "institutions": "Shivaji University, Karmaveer Bhaurao Patil University, Satara",
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
       "year": 2026,
-      "language": "sr",
-      "url": "https://doi.org/10.5281/zenodo.24394055",
-      "pdf": "https://zenodo.org/records/24394056/files/2.%20Maletin.pdf",
-      "topic": "Agua"
+      "language": "en",
+      "url": "https://doi.org/10.5281/zenodo.25301982",
+      "pdf": "",
+      "topic": "Energía renovable"
+    },
+    {
+      "title": "Optimal planning of off-grid renewable electric vehicle charging stations based on demand side management and smart charging",
+      "authors": "Amirhossein Khazali, Yazan Al-Wreikat, Ewan J. Fraser, Suleiman M. Sharkh, Richard G. A. Wills",
+      "institutions": "",
+      "source": "Journal of Energy Storage",
+      "year": 2026,
+      "language": "en",
+      "url": "https://doi.org/10.1016/j.est.2026.125753",
+      "pdf": "",
+      "topic": "Energía renovable"
+    },
+    {
+      "title": "SCAPS-1D optimization of carbon-contacted CsFAMAPbIBr perovskite solar cells using BaSnO3 and Cu2O transport layers",
+      "authors": "Peverga Rex Jubu, Iorhom A. Tyom, Chijioke M. Amakom, Kufre Imoh Udofia, Izuchukwu Kenneth Nwokolo",
+      "institutions": "Joseph Sarwuan Tarka University Makurdi, Federal University of Technology Owerri",
+      "source": "Discover Electronics",
+      "year": 2026,
+      "language": "en",
+      "url": "https://doi.org/10.1007/s44291-026-00331-7",
+      "pdf": "",
+      "topic": "Energía renovable"
+    },
+    {
+      "title": "Disentangling the Effects of Data Augmentation and Fine-Tuning in Herbal Plant Image Classification",
+      "authors": "Titik Misriati, Riska Aryanti, Siti Marlina, Sarifah Agustiani, Henny Leidiyana",
+      "institutions": "Universitas Bina Sarana Informatika",
+      "source": "Journal of Artificial Intelligence and Technology Information (JAITI)",
+      "year": 2026,
+      "language": "en",
+      "url": "https://doi.org/10.58602/jaiti.v4i4.454",
+      "pdf": "https://ejournal.techcart-press.com/index.php/jaiti/article/download/454/360",
+      "topic": "Biodiversidad"
+    },
+    {
+      "title": "Earth Observation for Urban Resilience: Nature-Based Solutions Under Infrastructure and Climate Pressure",
+      "authors": "Suman Kumari",
+      "institutions": "",
+      "source": "New Vistas",
+      "year": 2026,
+      "language": "en",
+      "url": "https://doi.org/10.36828/newvistas.483",
+      "pdf": "",
+      "topic": "Biodiversidad"
+    },
+    {
+      "title": "Vegetation responses to managed river flow events and regimes",
+      "authors": "Christopher S. Jones, Lyndsey M. Vivian, Henry F. Wootton, Elliot Gould, Jian D. L. Yen",
+      "institutions": "Arthur Rylah Institute for Environmental Research, The University of Melbourne, Department of Energy, Environment and Climate Action",
+      "source": "Ecological Indicators",
+      "year": 2026,
+      "language": "en",
+      "url": "https://doi.org/10.1016/j.ecolind.2026.116006",
+      "pdf": "",
+      "topic": "Biodiversidad"
+    },
+    {
+      "title": "Evaluating evidence sources in light of perceived decision certainty in managerial decision-making: the role of cognitive choice mechanisms",
+      "authors": "Vincent Cassar, Katarzyna Tracz‐Krupa, Frank H. Bezzina",
+      "institutions": "University of Malta, Wroclaw University of Economics and Business",
+      "source": "International journal of organizational analysis",
+      "year": 2026,
+      "language": "en",
+      "url": "https://doi.org/10.1108/ijoa-05-2026-7140",
+      "pdf": "https://www.emerald.com/ijoa/article-pdf/doi/10.1108/IJOA-05-2026-7140/12042585/ijoa-05-2026-7140en.pdf",
+      "topic": "Biodiversidad"
     }
   ],
   "essays_from_previous_cycle": false,
@@ -526,9 +528,9 @@
   "source_note": "OpenLibro: fichas individuales verificadas. Anna’s Archive y Z-Library: selección temática bibliográfica verificada en Open Library; no está comprobada su presencia ni disponibilidad en esos servicios.",
   "static_snapshot": true,
   "collection_slots": {
-    "books": 1386,
-    "essays": 1386,
-    "research": 1386
+    "books": 1387,
+    "essays": 1387,
+    "research": 1387
   },
   "scheduled_library": true
 }
