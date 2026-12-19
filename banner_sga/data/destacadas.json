@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:10:06.213709+00:00",
+  "updated_at": "2026-12-19T19:04:00.779621+00:00",
   "editorial_day": "2026-12-19",
   "items": [
     {
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "EE. UU. dona clínica modular de US$1.4 millones a Barahona",
-      "title_original": "EE. UU. dona clínica modular de US$1.4 millones a Barahona",
-      "url": "https://www.diariolibre.com/actualidad/salud/2026/12/18/ee-uu-dona-clinica-modular-de-us14-millones-a-barahona/3753257",
-      "date": "2026-12-18T09:10:00+00:00",
+      "title": "Ruta azul inicia en santiago con 63 agentes de la policía nacional",
+      "title_original": "Ruta azul inicia en santiago con 63 agentes de la policía nacional",
+      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/19/ruta-azul-inicia-en-santiago-con-63-agentes-de-la-policia-nacional/3754195",
+      "date": "2026-12-19T12:25:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
