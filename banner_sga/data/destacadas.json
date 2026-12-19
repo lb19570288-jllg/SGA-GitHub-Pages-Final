@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:09:58.259310+00:00",
+  "updated_at": "2026-12-19T01:23:47.717871+00:00",
   "editorial_day": "2026-12-18",
   "items": [
     {
@@ -35,20 +35,20 @@
       "period": "semana"
     },
     {
-      "title": "Xomita en Burrolandia México: la burrita que impulsa la conservación",
-      "title_original": "Xomita en Burrolandia México: la burrita que impulsa la conservación",
-      "url": "https://ecoosfera.com/medio-ambiente/burrolandia-mexico-xomita-burrita-otumba-conservacion/",
-      "date": "2026-12-18T00:50:39+00:00",
+      "title": "Parque del Jaguar en Tulum: avalan talar selva para estacionamiento",
+      "title_original": "Parque del Jaguar en Tulum: avalan talar selva para estacionamiento",
+      "url": "https://ecoosfera.com/medio-ambiente/parque-del-jaguar-tulum-estacionamiento-selva-protegida/",
+      "date": "2026-12-18T22:06:02+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
       "type": "national",
       "color": "#E4007C",
       "image": "flags_news/MX.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -115,10 +115,10 @@
       "period": "semana"
     },
     {
-      "title": "Nicaragua lista para las vacaciones: sin IVA en hospedaje y comida, más vuelos y miles de actividades",
-      "title_original": "Nicaragua lista para las vacaciones: sin IVA en hospedaje y comida, más vuelos y miles de actividades",
-      "url": "https://www.canal4.com.ni/nicaragua-lista-para-las-vacaciones-sin-iva-en-hospedaje-y-comida-mas-vuelos-y-miles-de-actividades/",
-      "date": "2026-12-18T17:37:50+00:00",
+      "title": "Estelí, Carazo y Managua ganan el Concurso Nacional «Nicaragua es Café»",
+      "title_original": "Estelí, Carazo y Managua ganan el Concurso Nacional «Nicaragua es Café»",
+      "url": "https://www.canal4.com.ni/esteli-carazo-managua-ganan-concurso-nacional-nicaragua-cafe/",
+      "date": "2026-12-18T23:29:12+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
