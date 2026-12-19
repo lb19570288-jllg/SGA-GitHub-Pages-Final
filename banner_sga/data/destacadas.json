@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T01:23:47.717871+00:00",
-  "editorial_day": "2026-12-18",
+  "updated_at": "2026-12-19T07:12:38.504217+00:00",
+  "editorial_day": "2026-12-19",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -35,20 +35,20 @@
       "period": "semana"
     },
     {
-      "title": "Parque del Jaguar en Tulum: avalan talar selva para estacionamiento",
-      "title_original": "Parque del Jaguar en Tulum: avalan talar selva para estacionamiento",
-      "url": "https://ecoosfera.com/medio-ambiente/parque-del-jaguar-tulum-estacionamiento-selva-protegida/",
-      "date": "2026-12-18T22:06:02+00:00",
+      "title": "Xomita en Burrolandia México: la burrita que impulsa la conservación",
+      "title_original": "Xomita en Burrolandia México: la burrita que impulsa la conservación",
+      "url": "https://ecoosfera.com/medio-ambiente/burrolandia-mexico-xomita-burrita-otumba-conservacion/",
+      "date": "2026-12-18T00:50:39+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
       "type": "national",
       "color": "#E4007C",
       "image": "flags_news/MX.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -80,7 +80,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Autoridades Maya Ch’orti’ respaldan iniciativa que protege las semillas nativas",
@@ -112,23 +112,23 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "quincena"
     },
     {
-      "title": "Estelí, Carazo y Managua ganan el Concurso Nacional «Nicaragua es Café»",
-      "title_original": "Estelí, Carazo y Managua ganan el Concurso Nacional «Nicaragua es Café»",
-      "url": "https://www.canal4.com.ni/esteli-carazo-managua-ganan-concurso-nacional-nicaragua-cafe/",
-      "date": "2026-12-18T23:29:12+00:00",
+      "title": "Alcaldía de Managua premia a familias ganadoras del Concurso de Altares a la Purísima 2026",
+      "title_original": "Alcaldía de Managua premia a familias ganadoras del Concurso de Altares a la Purísima 2026",
+      "url": "https://www.canal4.com.ni/alcaldia-de-managua-premia-a-familias-ganadoras-del-concurso-de-altares-a-la-purisima-2026/",
+      "date": "2026-12-19T05:12:32+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
       "type": "national",
       "color": "#292725",
       "image": "flags_news/NI.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -256,7 +256,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -371,10 +371,10 @@
       "period": "anio"
     },
     {
-      "title": "Cámaras trampa muestran presencia de fauna silvestre en cuatro concesiones de conservación de San Martín",
-      "title_original": "Cámaras trampa muestran presencia de fauna silvestre en cuatro concesiones de conservación de San Martín",
-      "url": "https://www.actualidadambiental.pe/camaras-trampa-muestran-presencia-de-fauna-silvestre-en-cuatro-concesiones-de-conservacion-de-san-martin/",
-      "date": "2026-12-17T22:47:40+00:00",
+      "title": "Buscan promover la industria minera reduciendo los estándares ambientales",
+      "title_original": "Buscan promover la industria minera reduciendo los estándares ambientales",
+      "url": "https://www.actualidadambiental.pe/buscan-promover-la-industria-minera-reduciendo-los-estandares-ambientales/",
+      "date": "2026-12-19T03:22:03+00:00",
       "medium": "Actualidad Ambiental",
       "country": "Perú",
       "code": "PE",
@@ -403,10 +403,10 @@
       "period": "semana"
     },
     {
-      "title": "Los reflejos del deseo: novela autobiográfica y antología poética de Cristina Peri Rossi",
-      "title_original": "Los reflejos del deseo: novela autobiográfica y antología poética de Cristina Peri Rossi",
-      "url": "https://ladiaria.com.uy/libros/articulo/2026/12/los-reflejos-del-deseo-novela-autobiografica-y-antologia-poetica-de-cristina-peri-rossi/",
-      "date": "2026-12-18T03:06:58+00:00",
+      "title": "¿Sabías que...",
+      "title_original": "¿Sabías que...",
+      "url": "https://ladiaria.com.uy/humor/articulo/2026/12/sabias-que/",
+      "date": "2026-12-19T03:11:26+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -864,7 +864,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
@@ -1056,7 +1056,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Gibba insta al IEC a revisar los nombres desaparecidos en las listas de votantes",
@@ -1872,7 +1872,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Nakhchivan completa el concepto para establecer zona de energía verde",
