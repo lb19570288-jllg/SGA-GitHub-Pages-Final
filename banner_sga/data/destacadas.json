@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:11:06.642708+00:00",
+  "updated_at": "2026-12-20T19:09:49.003457+00:00",
   "editorial_day": "2026-12-20",
   "items": [
     {
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Muerte de Raymond Peguero en San José de Ocoa",
-      "title_original": "Muerte de Raymond Peguero en San José de Ocoa",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/19/muerte-de-raymond-peguero-en-san-jose-de-ocoa/3754317",
-      "date": "2026-12-19T21:36:00+00:00",
+      "title": "Carolina Mejía: gestión y recuperación de espacios públicos",
+      "title_original": "Carolina Mejía: gestión y recuperación de espacios públicos",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/20/carolina-mejia-gestion-y-recuperacion-de-espacios-publicos/3754663",
+      "date": "2026-12-20T11:53:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
