@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T01:53:04.170732+00:00",
-  "editorial_day": "2026-12-20",
+  "updated_at": "2026-12-21T07:47:31.241180+00:00",
+  "editorial_day": "2026-12-21",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -256,7 +256,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -339,10 +339,10 @@
       "period": "mes"
     },
     {
-      "title": "'El pulso del Amazonas', un alegato para conservar el agua",
-      "title_original": "'El pulso del Amazonas', un alegato para conservar el agua",
-      "url": "https://youtopiaecuador.com/documental-pulso-amazonas-alegato-conservar-agua-amazonia/",
-      "date": "2026-12-20T05:02:18+00:00",
+      "title": "‘Proteger a la vizcacha en Loja impulsará la economía local’",
+      "title_original": "‘Proteger a la vizcacha en Loja impulsará la economía local’",
+      "url": "https://youtopiaecuador.com/proteger-vizcacha-ecuador-impulsara-economia-local-loja/",
+      "date": "2026-12-21T05:45:30+00:00",
       "medium": "Youtopía",
       "country": "Ecuador",
       "code": "EC",
@@ -416,23 +416,23 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
-      "title": "“Aunque la lluvia y el sol dañen los cultivos, seguimos sembrando”: la resiliencia climática de los pueblos indígenas en Amazonas",
-      "title_original": "“Aunque la lluvia y el sol dañen los cultivos, seguimos sembrando”: la resiliencia climática de los pueblos indígenas en Amazonas",
-      "url": "https://clima21.net/sin-categoria/aunque-la-lluvia-y-el-sol-danen-los-cultivos-seguimos-sembrando-la-resiliencia-climatica-de-los-pueblos-indigenas-en-amazonas/",
-      "date": "2026-12-14T21:24:57+00:00",
+      "title": "El cambio climático reduce el hogar del caimán del Orinoco",
+      "title_original": "El cambio climático reduce el hogar del caimán del Orinoco",
+      "url": "https://clima21.net/noticias/el-cambio-climatico-reduce-el-hogar-del-caiman-del-orinoco/",
+      "date": "2026-12-11T13:49:48+00:00",
       "medium": "Clima21",
       "country": "Venezuela",
       "code": "VE",
       "type": "national",
       "color": "#F5C928",
       "image": "flags_news/VE.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Frederikshavn Municipality adopta un nuevo plan climático centrado en las reducciones y la adaptación al clima",
@@ -736,7 +736,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Agrotek Park ha sido lanzado: un ecosistema para tecnologías agrícolas, investigación y emprendimiento",
@@ -768,7 +768,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "SGR a 3 años: 86.4% retorno y la estaca se mueve en los 6 millones de toneladas restantes de residuos",
@@ -816,7 +816,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Grandvalira programa cinco días de alta cocina entre diciembre y marzo",
@@ -864,7 +864,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
@@ -944,7 +944,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "El Jefe del FMI felicita a Egipto por el progreso económico, pide nuevas reformas",
@@ -1136,7 +1136,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "AEDD: 95% de la ejecución presupuestaria de 2026, aumento del presupuesto de 2027",
@@ -1296,7 +1296,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Kandjá Cultural: la iniciativa de la UNEAS unió jóvenes y grupos culturales en la promoción de la identidad cultural sontomense",
@@ -1632,7 +1632,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "El estreno de la obra sinfónica «Kushtdepdi» y el aniversario del maestro: Rovshen Nepesov dio un concierto en Ashgabat",
@@ -1824,7 +1824,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "La deforestación de enlaces de investigación en Borneo indonesio a la industria estadounidense de la RV",
