@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:27:21.200303+00:00",
+  "updated_at": "2026-12-21T19:11:33.368589+00:00",
   "editorial_day": "2026-12-21",
   "items": [
     {
@@ -115,10 +115,10 @@
       "period": "quincena"
     },
     {
-      "title": "Gala artística reconoce la trayectoria de generaciones formadas en la danza nicaragüense",
-      "title_original": "Gala artística reconoce la trayectoria de generaciones formadas en la danza nicaragüense",
-      "url": "https://www.canal4.com.ni/gala-artistica-reconoce-la-trayectoria-de-generaciones-formadas-en-la-danza-nicaraguense/",
-      "date": "2026-12-20T04:10:17+00:00",
+      "title": "Sale a fotografiar el paisaje, escucha gritos bajo sus pies y descubre algo que no esperaba",
+      "title_original": "Sale a fotografiar el paisaje, escucha gritos bajo sus pies y descubre algo que no esperaba",
+      "url": "https://www.canal4.com.ni/sale-a-fotografiar-el-paisaje-escucha-gritos-bajo-sus-pies-y-descubre-algo-que-no-esperaba/",
+      "date": "2026-12-21T15:48:39+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Carolina Mejía: gestión y recuperación de espacios públicos",
-      "title_original": "Carolina Mejía: gestión y recuperación de espacios públicos",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/20/carolina-mejia-gestion-y-recuperacion-de-espacios-publicos/3754663",
-      "date": "2026-12-20T11:53:00+00:00",
+      "title": "Lerén navidad dominicana y su importancia en la gastronomía",
+      "title_original": "Lerén navidad dominicana y su importancia en la gastronomía",
+      "url": "https://www.diariolibre.com/revista/cultura/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia/3755410",
+      "date": "2026-12-21T11:49:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
