@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T01:25:11.881519+00:00",
-  "editorial_day": "2026-12-21",
+  "updated_at": "2026-12-22T07:33:51.903062+00:00",
+  "editorial_day": "2026-12-22",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -48,7 +48,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -112,7 +112,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Restaurante Mi Choza invita a celebrar Navidad y Año Nuevo en Juigalpa",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Llegó el invierno: los días serán más cortos y las noches más largas",
-      "title_original": "Llegó el invierno: los días serán más cortos y las noches más largas",
-      "url": "https://www.diariolibre.com/planeta/clima/2026/12/21/llego-el-invierno-los-dias-seran-mas-cortos-y-las-noches-mas-largas/3755494",
-      "date": "2026-12-21T14:16:00+00:00",
+      "title": "Escenas del crimen tendrán nuevos protocolos policiales desde enero",
+      "title_original": "Escenas del crimen tendrán nuevos protocolos policiales desde enero",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/22/escenas-del-crimen-tendran-nuevos-protocolos-policiales-desde-enero/3755846",
+      "date": "2026-12-22T00:07:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -272,7 +272,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Comentario sobre los trabajadores de WASCO para obtener mejores beneficios bajo nuevo acuerdo de James",
@@ -403,20 +403,20 @@
       "period": "semana"
     },
     {
-      "title": "Gobierno nacional aportará 63 de los 74 millones de pesos que cuesta la obra de infraestructura en zona industrial",
-      "title_original": "Gobierno nacional aportará 63 de los 74 millones de pesos que cuesta la obra de infraestructura en zona industrial",
-      "url": "https://ladiaria.com.uy/paysandu/articulo/2026/12/gobierno-nacional-aportara-63-de-los-74-millones-de-pesos-que-cuesta-la-obra-de-infraestructura-en-zona-industrial/",
-      "date": "2026-12-22T00:08:03+00:00",
+      "title": "Una iniciativa internacional busca democratizar el acceso a información espacial y construirá su primer satélite en Uruguay",
+      "title_original": "Una iniciativa internacional busca democratizar el acceso a información espacial y construirá su primer satélite en Uruguay",
+      "url": "https://ladiaria.com.uy/futuro/articulo/2026/12/una-iniciativa-internacional-busca-democratizar-el-acceso-a-informacion-espacial-y-construira-su-primer-satelite-en-uruguay/",
+      "date": "2026-12-22T01:22:12+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -480,7 +480,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "ISK 230 millones asignados a la Guardia Costera para reparaciones y conservación",
@@ -496,7 +496,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "El CEO de FAI admite que los fallos de salvaguardia a Oireachtas: 'Estamos aquí para reconocer la supervisión'",
@@ -656,7 +656,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "EU Circular Economy Act: More recycling is fine, but circularity starts with the design",
@@ -800,7 +800,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Del mapeo a la restauración: Tres posibles barreras a la eliminación en la cuenca Vjosa",
@@ -864,7 +864,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
@@ -928,7 +928,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Acuerdo de Concesión firmado para la finca de viento Tolanovo en BiH",
@@ -960,7 +960,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Inmuebles: Punto de referencia de precios nacionales previsto para finales de 2027",
@@ -976,7 +976,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Por el mar: ¿cómo pesa la contaminación y el cambio climático en la costa tunecina?",
@@ -1120,7 +1120,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Liberia: SCNL lanza un proyecto de resiliencia costera de 1,5 millones de euros en los condados de Sinoe y Maryland",
@@ -1152,7 +1152,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "El Ministro de Urbanismo y Hábitat celebra los logros del PIDUREM en la ciudad de Tahoua",
@@ -1232,7 +1232,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Gabón azul espera a sus embajadores",
@@ -1328,7 +1328,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "“Ciento setenta y cinco países más tarde, Eritrea: Hegemonías derrotadas, Resiliencia silenciosa y Resolve Verde” Prof. Saleem H. Ali",
@@ -1376,7 +1376,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Malawi apuesta por la energía limpia para cumplir 2030 objetivos",
@@ -1472,7 +1472,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Una comunidad en Burundi Restores Farmland Abandonado por mineros de oro usando eco-engineering",
@@ -1504,7 +1504,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Mzwinila exige sonda en ‘perder’ P207,220",
@@ -1520,7 +1520,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "La amistad transfronteriza crece en los bosques, responde a la iniciativa del G20 para reducir la degradación de las tierras",
@@ -1536,7 +1536,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "DFI dependiente de los rescates gubernamentales ha fracasado – Ministro Neal",
@@ -1584,7 +1584,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "La mayor compañía de energía renovable de Corea en Corea",
@@ -1616,7 +1616,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Ombudsman, diputados, ambientalistas discutieron el derecho de los ciudadanos a limpiar el aire",
@@ -1648,7 +1648,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Trabajos de fontanería de agua de frontera – todos los proyectos principales se completan",
@@ -1776,7 +1776,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Java Rhino Move Promotion, Conservación",
@@ -1792,7 +1792,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Laos verifica el proyecto de energía eólica de 450 MW en Khammouane",
@@ -1888,7 +1888,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Qatar Airways primera aerolínea para recibir la certificación IATA Integrated Sustainability Program",
@@ -1904,7 +1904,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Chipre corre el riesgo de perderse como financiación de la innovación de la UE favoritos mayores finanzas",
@@ -1936,7 +1936,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Ruben OSIPYAN: \"Traemos tres tipos de capital: financiero, experto y capital de red a través de la diáspora\"",
@@ -1968,7 +1968,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Bezeq, Telecom Italia Sparkle está de acuerdo en un nuevo cable submarino a Italia para NIS 240m.",
@@ -2096,7 +2096,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Nueva Zelandia añade VT600M al proyecto de energía renovable de Vanuatu",
@@ -2112,7 +2112,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Nueva Zelanda apoya los esfuerzos de reciclaje de residuos de Kiribati",
@@ -2160,7 +2160,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Tonga Climate Forum advierte a las comunidades: “¡cualquier agua que hayas dejado, sálvala!”",
