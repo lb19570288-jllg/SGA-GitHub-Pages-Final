@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:11:33.368589+00:00",
+  "updated_at": "2026-12-22T01:25:11.881519+00:00",
   "editorial_day": "2026-12-21",
   "items": [
     {
@@ -35,10 +35,10 @@
       "period": "semana"
     },
     {
-      "title": "Xomita en Burrolandia México: la burrita que impulsa la conservación",
-      "title_original": "Xomita en Burrolandia México: la burrita que impulsa la conservación",
-      "url": "https://ecoosfera.com/medio-ambiente/burrolandia-mexico-xomita-burrita-otumba-conservacion/",
-      "date": "2026-12-18T00:50:39+00:00",
+      "title": "Por qué usar hongos en las raíces es el truco definitivo para lograr árboles de Navidad más sanos",
+      "title_original": "Por qué usar hongos en las raíces es el truco definitivo para lograr árboles de Navidad más sanos",
+      "url": "https://ecoosfera.com/medio-ambiente/hongos-ectomicorrizas-arboles-navidad-saludables/",
+      "date": "2026-12-22T00:17:22+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
@@ -48,7 +48,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -99,10 +99,10 @@
       "period": "quincena"
     },
     {
-      "title": "Eco-Bahía suma 28 alianzas en 2026 para proteger la Riviera Maya",
-      "title_original": "Eco-Bahía suma 28 alianzas en 2026 para proteger la Riviera Maya",
-      "url": "https://criterio.hn/eco-bahia-suma-28-alianzas-en-2026-para-proteger-la-riviera-maya/",
-      "date": "2026-12-12T14:00:00+00:00",
+      "title": "Cuando falla el portal, la solicitud debe conservar su fecha",
+      "title_original": "Cuando falla el portal, la solicitud debe conservar su fecha",
+      "url": "https://criterio.hn/cuando-falla-el-portal-la-solicitud-debe-conservar-su-fecha/",
+      "date": "2026-12-21T20:00:00+00:00",
       "medium": "Criterio",
       "country": "Honduras",
       "code": "HN",
@@ -112,13 +112,13 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "quincena"
+      "period": "dia"
     },
     {
-      "title": "Sale a fotografiar el paisaje, escucha gritos bajo sus pies y descubre algo que no esperaba",
-      "title_original": "Sale a fotografiar el paisaje, escucha gritos bajo sus pies y descubre algo que no esperaba",
-      "url": "https://www.canal4.com.ni/sale-a-fotografiar-el-paisaje-escucha-gritos-bajo-sus-pies-y-descubre-algo-que-no-esperaba/",
-      "date": "2026-12-21T15:48:39+00:00",
+      "title": "Restaurante Mi Choza invita a celebrar Navidad y Año Nuevo en Juigalpa",
+      "title_original": "Restaurante Mi Choza invita a celebrar Navidad y Año Nuevo en Juigalpa",
+      "url": "https://www.canal4.com.ni/restaurante-mi-choza-invita-a-celebrar-navidad-y-ano-nuevo-en-juigalpa/",
+      "date": "2026-12-21T22:10:19+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Lerén navidad dominicana y su importancia en la gastronomía",
-      "title_original": "Lerén navidad dominicana y su importancia en la gastronomía",
-      "url": "https://www.diariolibre.com/revista/cultura/2026/12/21/leren-navidad-dominicana-y-su-importancia-en-la-gastronomia/3755410",
-      "date": "2026-12-21T11:49:00+00:00",
+      "title": "Llegó el invierno: los días serán más cortos y las noches más largas",
+      "title_original": "Llegó el invierno: los días serán más cortos y las noches más largas",
+      "url": "https://www.diariolibre.com/planeta/clima/2026/12/21/llego-el-invierno-los-dias-seran-mas-cortos-y-las-noches-mas-largas/3755494",
+      "date": "2026-12-21T14:16:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -403,20 +403,20 @@
       "period": "semana"
     },
     {
-      "title": "Para Casa Grande, cualquier proyecto “que siga excediendo” los límites del uso del suelo no está “dentro de lo sustentable”",
-      "title_original": "Para Casa Grande, cualquier proyecto “que siga excediendo” los límites del uso del suelo no está “dentro de lo sustentable”",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/para-casa-grande-cualquier-proyecto-que-siga-excediendo-los-limites-del-uso-del-suelo-no-esta-dentro-de-lo-sustentable/",
-      "date": "2026-12-21T00:31:22+00:00",
+      "title": "Gobierno nacional aportará 63 de los 74 millones de pesos que cuesta la obra de infraestructura en zona industrial",
+      "title_original": "Gobierno nacional aportará 63 de los 74 millones de pesos que cuesta la obra de infraestructura en zona industrial",
+      "url": "https://ladiaria.com.uy/paysandu/articulo/2026/12/gobierno-nacional-aportara-63-de-los-74-millones-de-pesos-que-cuesta-la-obra-de-infraestructura-en-zona-industrial/",
+      "date": "2026-12-22T00:08:03+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
