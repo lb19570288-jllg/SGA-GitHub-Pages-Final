@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:15:08.494141+00:00",
+  "updated_at": "2026-12-24T01:26:29.294242+00:00",
   "editorial_day": "2026-12-23",
   "items": [
     {
@@ -35,10 +35,10 @@
       "period": "quincena"
     },
     {
-      "title": "Conservación del bontebok: de 17 ejemplares a 11 mil en Sudáfrica",
-      "title_original": "Conservación del bontebok: de 17 ejemplares a 11 mil en Sudáfrica",
-      "url": "https://ecoosfera.com/medio-ambiente/antilope-bontebok-conservacion-sudafrica-rescate-extincion/",
-      "date": "2026-12-23T16:52:11+00:00",
+      "title": "El legado oculto de Clint Eastwood en la conservación de California",
+      "title_original": "El legado oculto de Clint Eastwood en la conservación de California",
+      "url": "https://ecoosfera.com/medio-ambiente/clint-eastwood-conservacion-california-legado-ecologico/",
+      "date": "2026-12-23T23:23:15+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "EE. UU. incauta carne silvestre en aeropuertos",
-      "title_original": "EE. UU. incauta carne silvestre en aeropuertos",
-      "url": "https://www.diariolibre.com/usa/actualidad/2026/12/23/ee-uu-incauta-carne-silvestre-en-aeropuertos/3757191",
-      "date": "2026-12-23T11:50:00+00:00",
+      "title": "Dos dominicanos mueren tras viajar a Rusia por ofertas laborales",
+      "title_original": "Dos dominicanos mueren tras viajar a Rusia por ofertas laborales",
+      "url": "https://www.diariolibre.com/politica/gobierno/2026/12/23/dos-dominicanos-mueren-tras-viajar-a-rusia-por-ofertas-laborales/3757339",
+      "date": "2026-12-23T14:37:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -371,10 +371,10 @@
       "period": "anio"
     },
     {
-      "title": "Buscan promover la industria minera reduciendo los estándares ambientales",
-      "title_original": "Buscan promover la industria minera reduciendo los estándares ambientales",
-      "url": "https://www.actualidadambiental.pe/buscan-promover-la-industria-minera-reduciendo-los-estandares-ambientales/",
-      "date": "2026-12-19T03:22:03+00:00",
+      "title": "Tras su recuperación: liberan seis aves marinas que fueron afectadas por el fenómeno El Niño",
+      "title_original": "Tras su recuperación: liberan seis aves marinas que fueron afectadas por el fenómeno El Niño",
+      "url": "https://www.actualidadambiental.pe/tras-su-recuperacion-liberan-seis-aves-marinas-que-fueron-afectadas-por-el-fenomeno-el-nino/",
+      "date": "2026-12-24T00:01:44+00:00",
       "medium": "Actualidad Ambiental",
       "country": "Perú",
       "code": "PE",
@@ -384,7 +384,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Reconocimiento de los derechos fundamentales",
@@ -403,17 +403,17 @@
       "period": "quincena"
     },
     {
-      "title": "Nuevo hallazgo confirmó la orientación solar de la capilla jesuítica de Calera de las Huérfanas",
-      "title_original": "Nuevo hallazgo confirmó la orientación solar de la capilla jesuítica de Calera de las Huérfanas",
-      "url": "https://ladiaria.com.uy/colonia/articulo/2026/12/nuevo-hallazgo-confirmo-la-orientacion-solar-de-la-capilla-jesuitica-de-calera-de-las-huerfanas/",
-      "date": "2026-12-23T14:50:30+00:00",
+      "title": "El Programa de Pequeñas Donaciones financiará proyectos ambientales de hasta 25.000 dólares en Salto y otros departamentos",
+      "title_original": "El Programa de Pequeñas Donaciones financiará proyectos ambientales de hasta 25.000 dólares en Salto y otros departamentos",
+      "url": "https://ladiaria.com.uy/salto/articulo/2026/12/el-programa-de-pequenas-donaciones-financiara-proyectos-ambientales-de-hasta-25000-dolares-en-salto-y-otros-departamentos/",
+      "date": "2026-12-23T19:38:00+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "dia"
