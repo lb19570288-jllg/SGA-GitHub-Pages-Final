@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:20:38.477440+00:00",
+  "updated_at": "2026-12-24T19:09:21.831468+00:00",
   "editorial_day": "2026-12-24",
   "items": [
     {
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Conoce al dominicano que pule pista patinaje Rockefeller Center",
-      "title_original": "Conoce al dominicano que pule pista patinaje Rockefeller Center",
-      "url": "https://www.diariolibre.com/usa/actualidad/2026/12/24/conoce-al-dominicano-que-pule-pista-patinaje-rockefeller-center/3757302",
-      "date": "2026-12-24T00:02:00+00:00",
+      "title": "Pro Consumidor supervisa 41 lechoneras previo a Nochebuena",
+      "title_original": "Pro Consumidor supervisa 41 lechoneras previo a Nochebuena",
+      "url": "https://www.diariolibre.com/economia/consumo/2026/12/24/pro-consumidor-supervisa-41-lechoneras-previo-a-nochebuena/3758079",
+      "date": "2026-12-24T13:11:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -403,20 +403,20 @@
       "period": "quincena"
     },
     {
-      "title": "El Programa de Pequeñas Donaciones financiará proyectos ambientales de hasta 25.000 dólares en Salto y otros departamentos",
-      "title_original": "El Programa de Pequeñas Donaciones financiará proyectos ambientales de hasta 25.000 dólares en Salto y otros departamentos",
-      "url": "https://ladiaria.com.uy/salto/articulo/2026/12/el-programa-de-pequenas-donaciones-financiara-proyectos-ambientales-de-hasta-25000-dolares-en-salto-y-otros-departamentos/",
-      "date": "2026-12-23T19:38:00+00:00",
+      "title": "Ancap apeló el fallo judicial que dispone la suspensión cautelar de las prospecciones sísmicas",
+      "title_original": "Ancap apeló el fallo judicial que dispone la suspensión cautelar de las prospecciones sísmicas",
+      "url": "https://ladiaria.com.uy/articulo/2026/12/ancap-apelo-el-fallo-judicial-que-dispone-la-suspension-cautelar-de-las-prospecciones-sismicas/",
+      "date": "2026-12-24T18:07:25+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
