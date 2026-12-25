@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T01:28:28.047295+00:00",
-  "editorial_day": "2026-12-24",
+  "updated_at": "2026-12-25T07:30:14.752815+00:00",
+  "editorial_day": "2026-12-25",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -35,20 +35,20 @@
       "period": "quincena"
     },
     {
-      "title": "Cómo la higuera Mutuba y Arnold Schwarzenegger están salvando el corredor de chimpancés en Uganda",
-      "title_original": "Cómo la higuera Mutuba y Arnold Schwarzenegger están salvando el corredor de chimpancés en Uganda",
-      "url": "https://ecoosfera.com/medio-ambiente/reforestacion-arnold-schwarzenegger-uganda-chimpances/",
-      "date": "2026-12-24T22:29:50+00:00",
+      "title": "El legado oculto de Clint Eastwood en la conservación de California",
+      "title_original": "El legado oculto de Clint Eastwood en la conservación de California",
+      "url": "https://ecoosfera.com/medio-ambiente/clint-eastwood-conservacion-california-legado-ecologico/",
+      "date": "2026-12-23T23:23:15+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
       "type": "national",
       "color": "#E4007C",
       "image": "flags_news/MX.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -416,7 +416,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -464,7 +464,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "La reducción de la ayuda estatal amenaza el trabajo voluntario aunque la asociación tenga un millón de activos",
@@ -608,7 +608,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Planken celebra su nuevo restaurante Saroja",
@@ -784,7 +784,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "ETS, waste and escándaloous hunting project: plans of the Ecocommittee for 2027",
@@ -1072,7 +1072,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Las Naciones del África Occidental impulsan a formalizar la conservación de las semillas comunitarias como 2030 límites.",
@@ -1264,7 +1264,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Bushfire: ¿Qué impacto en el medio ambiente y la biodiversidad?",
@@ -1856,7 +1856,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Corte Suprema suspende temporalmente la orden que podría reincorporar las protecciones de deportación para los venezolanos",
@@ -2032,7 +2032,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "Comment on “Demand is clear:” Data centres “anchor” major new solar, wind and Battery projects across two states by GlennM",
