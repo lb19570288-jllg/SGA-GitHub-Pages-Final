@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:09:21.831468+00:00",
+  "updated_at": "2026-12-25T01:28:28.047295+00:00",
   "editorial_day": "2026-12-24",
   "items": [
     {
@@ -35,20 +35,20 @@
       "period": "quincena"
     },
     {
-      "title": "El legado oculto de Clint Eastwood en la conservación de California",
-      "title_original": "El legado oculto de Clint Eastwood en la conservación de California",
-      "url": "https://ecoosfera.com/medio-ambiente/clint-eastwood-conservacion-california-legado-ecologico/",
-      "date": "2026-12-23T23:23:15+00:00",
+      "title": "Cómo la higuera Mutuba y Arnold Schwarzenegger están salvando el corredor de chimpancés en Uganda",
+      "title_original": "Cómo la higuera Mutuba y Arnold Schwarzenegger están salvando el corredor de chimpancés en Uganda",
+      "url": "https://ecoosfera.com/medio-ambiente/reforestacion-arnold-schwarzenegger-uganda-chimpances/",
+      "date": "2026-12-24T22:29:50+00:00",
       "medium": "Ecoosfera",
       "country": "México",
       "code": "MX",
       "type": "national",
       "color": "#E4007C",
       "image": "flags_news/MX.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -67,10 +67,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Cinco destinos de montaña para disfrutar del clima fresco",
-      "title_original": "Cinco destinos de montaña para disfrutar del clima fresco",
-      "url": "https://www.elsalvador.com/turismo/rutas-y-aventuras/cinco-destinos-montana-clima-fresco/1309672/2026/",
-      "date": "2026-12-22T10:42:00+00:00",
+      "title": "¿Querés ver ballenas? Esto debés saber antes de contratar un tour",
+      "title_original": "¿Querés ver ballenas? Esto debés saber antes de contratar un tour",
+      "url": "https://www.elsalvador.com/turismo/playas-y-sol/tour-ballenas-reservas-hoteleras-marinas/1309998/2026/",
+      "date": "2026-12-23T10:30:00+00:00",
       "medium": "El Salvador",
       "country": "El Salvador",
       "code": "SV",
