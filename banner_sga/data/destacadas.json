@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T01:25:53.644435+00:00",
-  "editorial_day": "2026-12-25",
+  "updated_at": "2026-12-26T13:17:17.354076+00:00",
+  "editorial_day": "2026-12-26",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -67,20 +67,20 @@
       "period": "bimestre"
     },
     {
-      "title": "¿Querés ver ballenas? Esto debés saber antes de contratar un tour",
-      "title_original": "¿Querés ver ballenas? Esto debés saber antes de contratar un tour",
-      "url": "https://www.elsalvador.com/turismo/playas-y-sol/tour-ballenas-reservas-hoteleras-marinas/1309998/2026/",
-      "date": "2026-12-23T10:30:00+00:00",
+      "title": "Los proyectos para mejorar el suministro de agua en El Salvador",
+      "title_original": "Los proyectos para mejorar el suministro de agua en El Salvador",
+      "url": "https://www.elsalvador.com/noticias/nacional/proyectos-suministro-agua-potable/1310153/2026/",
+      "date": "2026-12-26T11:30:00+00:00",
       "medium": "El Salvador",
       "country": "El Salvador",
       "code": "SV",
       "type": "national",
       "color": "#304D86",
       "image": "flags_news/SV.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Autoridades y comunidades llaman al Estado a suspender proyectos extractivos en sus territorios",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -288,7 +288,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Policía investiga bala encontrada en el yate de visita en Chateaubelair",
@@ -339,10 +339,10 @@
       "period": "bimestre"
     },
     {
-      "title": "‘Proteger a la vizcacha en Loja impulsará la economía local’",
-      "title_original": "‘Proteger a la vizcacha en Loja impulsará la economía local’",
-      "url": "https://youtopiaecuador.com/proteger-vizcacha-ecuador-impulsara-economia-local-loja/",
-      "date": "2026-12-21T05:45:30+00:00",
+      "title": "Acuerdo mejora el acceso al agua en comunidades de Machachi",
+      "title_original": "Acuerdo mejora el acceso al agua en comunidades de Machachi",
+      "url": "https://youtopiaecuador.com/acuerdo-mejoras-agua-comunidades-machachi/",
+      "date": "2026-12-26T05:01:00+00:00",
       "medium": "Youtopía",
       "country": "Ecuador",
       "code": "EC",
@@ -403,10 +403,10 @@
       "period": "quincena"
     },
     {
-      "title": "Ancap apeló el fallo judicial que dispone la suspensión cautelar de las prospecciones sísmicas",
-      "title_original": "Ancap apeló el fallo judicial que dispone la suspensión cautelar de las prospecciones sísmicas",
-      "url": "https://ladiaria.com.uy/articulo/2026/12/ancap-apelo-el-fallo-judicial-que-dispone-la-suspension-cautelar-de-las-prospecciones-sismicas/",
-      "date": "2026-12-24T18:07:25+00:00",
+      "title": "Puerto de aguas profundas: Genta se da “entre seis y ocho meses” para definir viabilidad y ve posible iniciarlo en este período",
+      "title_original": "Puerto de aguas profundas: Genta se da “entre seis y ocho meses” para definir viabilidad y ve posible iniciarlo en este período",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/puerto-de-aguas-profundas-genta-se-da-entre-seis-y-ocho-meses-para-definir-viabilidad-y-ve-posible-iniciarlo-en-este-periodo/",
+      "date": "2026-12-26T04:15:00+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -419,17 +419,17 @@
       "period": "semana"
     },
     {
-      "title": "El cambio climático reduce el hogar del caimán del Orinoco",
-      "title_original": "El cambio climático reduce el hogar del caimán del Orinoco",
-      "url": "https://clima21.net/noticias/el-cambio-climatico-reduce-el-hogar-del-caiman-del-orinoco/",
-      "date": "2026-12-11T13:49:48+00:00",
+      "title": "“Aunque la lluvia y el sol dañen los cultivos, seguimos sembrando”: la resiliencia climática de los pueblos indígenas en Amazonas",
+      "title_original": "“Aunque la lluvia y el sol dañen los cultivos, seguimos sembrando”: la resiliencia climática de los pueblos indígenas en Amazonas",
+      "url": "https://clima21.net/sin-categoria/aunque-la-lluvia-y-el-sol-danen-los-cultivos-seguimos-sembrando-la-resiliencia-climatica-de-los-pueblos-indigenas-en-amazonas/",
+      "date": "2026-12-14T21:24:57+00:00",
       "medium": "Clima21",
       "country": "Venezuela",
       "code": "VE",
       "type": "national",
       "color": "#F5C928",
       "image": "flags_news/VE.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "quincena"
@@ -528,7 +528,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "La UE está comprometida con la recuperación: Europa no ganó la lotería geológica",
@@ -880,7 +880,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "G20 en Miami, apremiando líderes mundiales sobre Trump para renovables",
@@ -1008,7 +1008,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "G20 en Miami: Declaración final sin referencia explícita al cambio climático",
@@ -1104,7 +1104,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Cacheu acoge formación de periodistas sobre conservación de la biodiversidad y zonas húmedas",
