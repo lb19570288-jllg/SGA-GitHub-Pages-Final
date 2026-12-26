@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:17:17.354076+00:00",
+  "updated_at": "2026-12-26T22:01:40.308478+00:00",
   "editorial_day": "2026-12-26",
   "items": [
     {
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba",
-      "title_original": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/25/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba/3758539",
-      "date": "2026-12-25T11:44:00+00:00",
+      "title": "Leonel Fernández celebra cumpleaños y critica al Gobierno",
+      "title_original": "Leonel Fernández celebra cumpleaños y critica al Gobierno",
+      "url": "https://www.diariolibre.com/actualidad/politica/2026/12/26/leonel-fernandez-celebra-cumpleanos-y-critica-al-gobierno/3759001",
+      "date": "2026-12-26T13:50:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
-      "type": "national",
-      "color": "#71CDDA",
-      "image": "flags_news/DO.webp",
+      "type": "nature",
+      "color": "#4CAF50",
+      "image": null,
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
