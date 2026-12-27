@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T05:59:23.684271+00:00",
-  "editorial_day": "2026-12-26",
+  "updated_at": "2026-12-27T13:29:46.717244+00:00",
+  "editorial_day": "2026-12-27",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -80,7 +80,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Autoridades y comunidades llaman al Estado a suspender proyectos extractivos en sus territorios",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Tensiones Cuba y Estados Unidos en medio de maniobras militares",
-      "title_original": "Tensiones Cuba y Estados Unidos en medio de maniobras militares",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/26/tensiones-cuba-y-estados-unidos-en-medio-de-maniobras-militares/3759128",
-      "date": "2026-12-26T18:32:00+00:00",
+      "title": "Pronostican condiciones mayormente soleadas en el clima en RD",
+      "title_original": "Pronostican condiciones mayormente soleadas en el clima en RD",
+      "url": "https://www.diariolibre.com/planeta/clima/2026/12/27/pronostican-condiciones-mayormente-soleadas-en-el-clima-en-rd/3759289",
+      "date": "2026-12-27T08:10:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -448,7 +448,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "El volumen de proyectos de desarrollo financiados por la Asociación de Desarrollo del Condado de Tartu asciende a 15,2 millones de euros",
@@ -1056,7 +1056,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Gibba insta al IEC a revisar los nombres desaparecidos en las listas de votantes",
@@ -1872,7 +1872,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Nakhchivan completa el concepto para establecer zona de energía verde",
