@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:29:46.717244+00:00",
+  "updated_at": "2026-12-27T22:29:28.080330+00:00",
   "editorial_day": "2026-12-27",
   "items": [
     {
@@ -115,10 +115,10 @@
       "period": "semana"
     },
     {
-      "title": "Juegos Juveniles Managua 2026 culminan con la V Gala de Premiación a atletas destacados",
-      "title_original": "Juegos Juveniles Managua 2026 culminan con la V Gala de Premiación a atletas destacados",
-      "url": "https://www.canal4.com.ni/juegos-juveniles-managua-2026-culminan-con-la-v-gala-de-premiacion-a-atletas-destacados/",
-      "date": "2026-12-23T04:15:49+00:00",
+      "title": "Nicaragua, conservación y equilibrio ambiental",
+      "title_original": "Nicaragua, conservación y equilibrio ambiental",
+      "url": "https://www.canal4.com.ni/nicaragua-conservacion-y-equilibrio-ambiental/",
+      "date": "2026-12-27T18:28:48+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -243,17 +243,17 @@
       "period": "bimestre"
     },
     {
-      "title": "Pronostican condiciones mayormente soleadas en el clima en RD",
-      "title_original": "Pronostican condiciones mayormente soleadas en el clima en RD",
-      "url": "https://www.diariolibre.com/planeta/clima/2026/12/27/pronostican-condiciones-mayormente-soleadas-en-el-clima-en-rd/3759289",
-      "date": "2026-12-27T08:10:00+00:00",
+      "title": "Rescate de mujer en peligro de ahogamiento en malecón",
+      "title_original": "Rescate de mujer en peligro de ahogamiento en malecón",
+      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/27/rescate-de-mujer-en-peligro-de-ahogamiento-en-malecon/3759404",
+      "date": "2026-12-27T11:54:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "dia"
