@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:01:40.308478+00:00",
+  "updated_at": "2026-12-27T05:59:23.684271+00:00",
   "editorial_day": "2026-12-26",
   "items": [
     {
@@ -243,16 +243,16 @@
       "period": "bimestre"
     },
     {
-      "title": "Leonel Fernández celebra cumpleaños y critica al Gobierno",
-      "title_original": "Leonel Fernández celebra cumpleaños y critica al Gobierno",
-      "url": "https://www.diariolibre.com/actualidad/politica/2026/12/26/leonel-fernandez-celebra-cumpleanos-y-critica-al-gobierno/3759001",
-      "date": "2026-12-26T13:50:00+00:00",
+      "title": "Tensiones Cuba y Estados Unidos en medio de maniobras militares",
+      "title_original": "Tensiones Cuba y Estados Unidos en medio de maniobras militares",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/26/tensiones-cuba-y-estados-unidos-en-medio-de-maniobras-militares/3759128",
+      "date": "2026-12-26T18:32:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
-      "type": "nature",
-      "color": "#4CAF50",
-      "image": null,
+      "type": "national",
+      "color": "#71CDDA",
+      "image": "flags_news/DO.webp",
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
