@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T22:29:28.080330+00:00",
-  "editorial_day": "2026-12-27",
+  "updated_at": "2026-12-28T06:47:16.580195+00:00",
+  "editorial_day": "2026-12-28",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -112,7 +112,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "quincena"
     },
     {
       "title": "Nicaragua, conservación y equilibrio ambiental",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -144,7 +144,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Se derivan preocupaciones sobre el proyecto Cay Cave Cay $1bn",
@@ -256,7 +256,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -403,17 +403,17 @@
       "period": "quincena"
     },
     {
-      "title": "Puerto de aguas profundas: Genta se da “entre seis y ocho meses” para definir viabilidad y ve posible iniciarlo en este período",
-      "title_original": "Puerto de aguas profundas: Genta se da “entre seis y ocho meses” para definir viabilidad y ve posible iniciarlo en este período",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/puerto-de-aguas-profundas-genta-se-da-entre-seis-y-ocho-meses-para-definir-viabilidad-y-ve-posible-iniciarlo-en-este-periodo/",
-      "date": "2026-12-26T04:15:00+00:00",
+      "title": "Marindia: Intendencia de Canelones otorgó parte de la información de proyecto inmobiliario, pero vecinos alertan sobre ausencias",
+      "title_original": "Marindia: Intendencia de Canelones otorgó parte de la información de proyecto inmobiliario, pero vecinos alertan sobre ausencias",
+      "url": "https://ladiaria.com.uy/articulo/2026/12/marindia-intendencia-de-canelones-otorgo-parte-de-la-informacion-de-proyecto-inmobiliario-pero-vecinos-alertan-sobre-ausencias/",
+      "date": "2026-12-28T03:07:23+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "semana"
@@ -624,7 +624,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "Proyectos sostenibles, cuatro expertos para informar la carretera – Infogreen",
@@ -992,7 +992,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "En Calavi, el diagnóstico de úlcera Buruli en el corazón de una conferencia",
