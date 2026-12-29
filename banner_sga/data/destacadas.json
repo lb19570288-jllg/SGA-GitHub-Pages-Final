@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:19:33.585577+00:00",
+  "updated_at": "2026-12-29T20:08:31.237210+00:00",
   "editorial_day": "2026-12-29",
   "items": [
     {
@@ -67,10 +67,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Los proyectos para mejorar el suministro de agua en El Salvador",
-      "title_original": "Los proyectos para mejorar el suministro de agua en El Salvador",
-      "url": "https://www.elsalvador.com/noticias/nacional/proyectos-suministro-agua-potable/1310153/2026/",
-      "date": "2026-12-26T11:30:00+00:00",
+      "title": "Clínica veterinaria de Medio Ambiente recupera animales silvestres",
+      "title_original": "Clínica veterinaria de Medio Ambiente recupera animales silvestres",
+      "url": "https://www.elsalvador.com/noticias/nacional/veterinaria-fauna-especies-animales-silvestres-ministerio-de-medio-ambiente-el-salvador/1310907/2026/",
+      "date": "2026-12-29T18:21:08+00:00",
       "medium": "El Salvador",
       "country": "El Salvador",
       "code": "SV",
@@ -80,7 +80,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Autoridades y comunidades llaman al Estado a suspender proyectos extractivos en sus territorios",
@@ -115,20 +115,20 @@
       "period": "quincena"
     },
     {
-      "title": "Nicaragua proyecta nuevos hospitales y centros de atención especializada",
-      "title_original": "Nicaragua proyecta nuevos hospitales y centros de atención especializada",
-      "url": "https://www.canal4.com.ni/nicaragua-proyecta-nuevos-hospitales-y-centros-de-atencion-especializada/",
-      "date": "2026-12-29T03:10:22+00:00",
+      "title": "Nicaragua ampliará servicios de agua potable y saneamiento para 2027",
+      "title_original": "Nicaragua ampliará servicios de agua potable y saneamiento para 2027",
+      "url": "https://www.canal4.com.ni/nicaragua-ampliara-servicios-de-agua-potable-y-saneamiento-para-2027/",
+      "date": "2026-12-29T19:56:11+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
       "type": "national",
       "color": "#292725",
       "image": "flags_news/NI.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Lago, botes y áreas recreativas: prioridades del Mirador Norte",
-      "title_original": "Lago, botes y áreas recreativas: prioridades del Mirador Norte",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/29/lago-botes-y-areas-recreativas-prioridades-del-mirador-norte/3760455",
-      "date": "2026-12-29T00:01:00+00:00",
+      "title": "¿Qué es ser un zaga en dominó?",
+      "title_original": "¿Qué es ser un zaga en dominó?",
+      "url": "https://www.diariolibre.com/revista/cultura/2026/12/29/que-es-ser-un-zaga-en-domino/3761357",
+      "date": "2026-12-29T13:58:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -339,10 +339,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Acuerdo mejora el acceso al agua en comunidades de Machachi",
-      "title_original": "Acuerdo mejora el acceso al agua en comunidades de Machachi",
-      "url": "https://youtopiaecuador.com/acuerdo-mejoras-agua-comunidades-machachi/",
-      "date": "2026-12-26T05:01:00+00:00",
+      "title": "Acuerdo con Corea del Sur incluye compromisos ambientales",
+      "title_original": "Acuerdo con Corea del Sur incluye compromisos ambientales",
+      "url": "https://youtopiaecuador.com/acuerdo-comercial-corea-sur-reglas-ambientales/",
+      "date": "2026-12-29T19:00:00+00:00",
       "medium": "Youtopía",
       "country": "Ecuador",
       "code": "EC",
@@ -352,7 +352,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Plan de estudios medioambientales lanzados para enseñar Región Uno de los niños sobre la fauna local, la cultura",
@@ -403,10 +403,10 @@
       "period": "quincena"
     },
     {
-      "title": "Bomberos investigan un posible origen eléctrico tras el incendio de un depósito de free shop en Rivera",
-      "title_original": "Bomberos investigan un posible origen eléctrico tras el incendio de un depósito de free shop en Rivera",
-      "url": "https://ladiaria.com.uy/rivera/articulo/2026/12/bomberos-investigan-un-posible-origen-electrico-tras-el-incendio-de-un-deposito-de-free-shop-en-rivera/",
-      "date": "2026-12-29T04:14:02+00:00",
+      "title": "Se incendió un yate en el puerto de Punta del Este tras explosión; Prefectura inició investigación sumaria para determinar causas",
+      "title_original": "Se incendió un yate en el puerto de Punta del Este tras explosión; Prefectura inició investigación sumaria para determinar causas",
+      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/se-incendio-un-yate-en-el-puerto-de-punta-del-este-tras-explosion-prefectura-inicio-investigacion-sumaria-para-determinar-causas/",
+      "date": "2026-12-29T19:22:21+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -416,7 +416,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -851,10 +851,10 @@
       "period": "quincena"
     },
     {
-      "title": "Campinas (Brasil) pone tope a los centros de datos y prohíbe los proyectos que consuman mucha agua para refrigeración",
-      "title_original": "Campinas (Brasil) pone tope a los centros de datos y prohíbe los proyectos que consuman mucha agua para refrigeración",
-      "url": "https://efeverde.com/campinas-brasil-pone-tope-a-los-centros-de-datos-y-prohibe-los-proyectos-que-consuman-mucha-agua-para-refrigeracion/",
-      "date": "2026-12-23T07:39:39+00:00",
+      "title": "¿Qué cambia exactamente la reforma de la Ley de Protección del Mar Menor?",
+      "title_original": "¿Qué cambia exactamente la reforma de la Ley de Protección del Mar Menor?",
+      "url": "https://efeverde.com/que-cambia-exactamente-reforma-ley-proteccion-mar-menor/",
+      "date": "2026-12-29T15:44:43+00:00",
       "medium": "EFEverde",
       "country": "España",
       "code": "ES",
@@ -864,7 +864,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
