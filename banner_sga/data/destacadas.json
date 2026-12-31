@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T19:41:58.806096+00:00",
-  "editorial_day": "2026-12-30",
+  "updated_at": "2026-12-31T06:38:31.094731+00:00",
+  "editorial_day": "2026-12-31",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -16,7 +16,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Nueva York finalmente está tratando de arreglar ‘El Agujero’",
@@ -32,7 +32,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Punta Venado en Quintana Roo: el proyecto que amenaza manglares y selva",
@@ -48,7 +48,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "3,500 acres añadidos al Corredor Forestal Maya",
@@ -128,7 +128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -160,7 +160,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Nueva iniciativa tiene por objeto salvar la brecha de desarrollo empresarial",
@@ -176,7 +176,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Comentario sobre las preguntas de Skerrit Los motivos de Nassief para oponerse a Mahaut, defiende el historial de desarrollo del gobierno por Readwell",
@@ -192,7 +192,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Un legado duradero para el sector del agua de Granada",
@@ -208,7 +208,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Desastres naturales: Las pérdidas económicas mundiales caen más allá en 2026, según Swiss Re",
@@ -224,7 +224,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Carrera por la esperanza procede a apoyar la restauración de Hope Gardens – Jamaica Gleaner",
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Detienen a hombre por presunto robo de RD$49,200 de un camión",
-      "title_original": "Detienen a hombre por presunto robo de RD$49,200 de un camión",
-      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/30/detienen-a-hombre-por-presunto-robo-de-rd49200-de-un-camion/3762099",
-      "date": "2026-12-30T10:17:00+00:00",
+      "title": "Regidores reconocen transformación de parques en la ciudad",
+      "title_original": "Regidores reconocen transformación de parques en la ciudad",
+      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/regidores-reconocen-transformacion-de-parques-en-la-ciudad/3762505",
+      "date": "2026-12-31T00:02:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -320,7 +320,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "«Megaminería y petróleo debilitan protección de la Amazonía»",
@@ -400,13 +400,13 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
-      "title": "Ministerio de Ambiente prevé aplicar multa de 550 UR a concesionaria del parador Montoya por daño ambiental y exige restauración",
-      "title_original": "Ministerio de Ambiente prevé aplicar multa de 550 UR a concesionaria del parador Montoya por daño ambiental y exige restauración",
-      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/ministerio-de-ambiente-preve-aplicar-multa-de-550-ur-a-concesionaria-del-parador-montoya-por-dano-ambiental-y-exige-restauracion/",
-      "date": "2026-12-30T13:42:45+00:00",
+      "title": "Lula, el 2026 y lo que viene: entre la hazaña electoral y el cerco conservador",
+      "title_original": "Lula, el 2026 y lo que viene: entre la hazaña electoral y el cerco conservador",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/lula-el-2026-y-lo-que-viene-entre-la-hazana-electoral-y-el-cerco-conservador/",
+      "date": "2026-12-31T03:52:02+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -416,7 +416,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -512,7 +512,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "gato gordo sobre el restaurante: pobre cocina y servicio",
@@ -544,7 +544,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "COP31: Principales resultados para la alimentación, los bosques, los océanos y la naturaleza en las conversaciones climáticas de las Naciones Unidas en Antalya",
@@ -592,7 +592,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Los refrigerantes naturales ahora tapan el menú",
@@ -640,7 +640,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Ante las inundaciones y las sequías, es urgente restablecer los humedales",
@@ -672,7 +672,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Calor y sequía pusieron a prueba la energía renovable de Suiza",
@@ -720,7 +720,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Cerrarán las calderas e interconectarán el cableado. En Bratislava, un proyecto de millón de dólares fue asumido por un nuevo propietario",
@@ -832,7 +832,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "La UE sólo tiene 4 años: la mayoría de los objetivos ambientales para 2030 siguen siendo inalcanzables",
@@ -848,7 +848,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Smithsonian elige entre sus noticias científicas de 2026 una investigación sobre linces",
@@ -864,7 +864,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
@@ -896,7 +896,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Recife artificial hecho de restos de mejillón está recuperando biodiversidad marina en Peniche",
@@ -912,7 +912,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "La restauración de la iglesia histórica de Villa Manzoni concluyó",
@@ -1024,7 +1024,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "ONU advierte que 900 000 personas enfrentan emergencia alimentaria en Cuba",
@@ -1040,7 +1040,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Conservación de la biodiversidad: La OIPR tiene un Consejo Científico",
@@ -1168,7 +1168,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "El futuro climático de Nigeria no puede esperar a proyectos perfectos",
@@ -1184,7 +1184,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "[Vídeo] 34o IFADK: Madagascar presenta sus tesoros artesanales a través del tejido de sisal",
@@ -1200,7 +1200,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Turismo santuario de chimp: los números detrás de la conservación",
@@ -1248,20 +1248,20 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
-      "title": "Malabo comienza a recuperar la normalidad en el abastecimiento de agua potable",
-      "title_original": "Malabo comienza a recuperar la normalidad en el abastecimiento de agua potable",
-      "url": "https://ahoraeg.com/sociedad/2026/12/24/malabo-comienza-a-recuperar-la-normalidad-en-el-abastecimiento-de-agua-potable/",
-      "date": "2026-12-24T12:10:38+00:00",
+      "title": "Del Carnaval de Rio de Janeiro al Bonkó: Una oportunidad para mantener el patrimonio vivo de Guinea Ecuatorial",
+      "title_original": "Del Carnaval de Rio de Janeiro al Bonkó: Una oportunidad para mantener el patrimonio vivo de Guinea Ecuatorial",
+      "url": "https://ahoraeg.com/sociedad/opinion/2026/12/28/del-carnaval-de-rio-de-janeiro-al-bonko-una-oportunidad-para-mantener-el-patrimonio-vivo-de-guinea-ecuatorial/",
+      "date": "2026-12-28T06:45:00+00:00",
       "medium": "Ahora EG",
       "country": "Guinea Ecuatorial",
       "code": "GQ",
       "type": "national",
       "color": "#E2DBCC",
       "image": "flags_news/GQ.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
       "period": "semana"
@@ -1280,7 +1280,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Medio ambiente: Jean-Louis Koyagialo presenta JLK Connect, una herramienta inteligente para modernizar la gobernanza ambiental",
@@ -1360,7 +1360,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "MAHAJANGA - Los hogares pequeños reducen su gasto",
@@ -1392,7 +1392,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Ataque de Cheetah: Permisos y medidas de seguridad en el corazón de las investigaciones de Casela",
@@ -1408,7 +1408,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Razaque Manhique acusa a promotores de eventos de fin de año de poluir a la ciudad",
@@ -1424,7 +1424,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Reducción de la contaminación infantil, pero más niños afectados",
@@ -1440,7 +1440,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Los alumnos de la escuela Juba se benefician del nuevo proyecto de agua potable y del programa de aprendizaje digital",
@@ -1456,7 +1456,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Los jóvenes innovadores se convierten en retos ambientales para las soluciones",
@@ -1552,7 +1552,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "El costo verde de la energía verde",
@@ -1600,7 +1600,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Kazajstán y Reino Unido Exploran una nueva cooperación en materia de acción climática y protección de la biodiversidad",
@@ -1664,7 +1664,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "La importancia de la curiosidad en la conservación",
@@ -1696,7 +1696,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Hueso seco: India debe actuar sobre las previsiones de sequía para proteger a los agricultores",
@@ -1712,7 +1712,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Qalibaf: El éxito de las fuerzas armadas debe convertirse en modelo de gobernanza",
@@ -1728,7 +1728,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Casos de aves migratorias que se mantienen en casas denunciadas",
@@ -1744,7 +1744,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "US House rechaza la ley de política de defensa, suscitando preocupación que puede fracasar por primera vez",
@@ -1840,7 +1840,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Inur-hitu Atabae sale área protejida mariña hodi hametin Ekonomia Azúl",
@@ -1984,7 +1984,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Omán convierte el metano del vertedero en electricidad renovable",
@@ -2000,7 +2000,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "La administración local y el rescate de niños buscan aumentar la resiliencia de las comunidades afectadas por el clima.",
@@ -2016,7 +2016,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Palestina: Israel destruyó por completo nuestra capacidad de energía renovable",
