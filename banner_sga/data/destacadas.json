@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:38:31.094731+00:00",
+  "updated_at": "2026-12-31T20:00:43.921705+00:00",
   "editorial_day": "2026-12-31",
   "items": [
     {
@@ -115,20 +115,20 @@
       "period": "quincena"
     },
     {
-      "title": "Nicaragua ampliará infraestructura eléctrica con nuevos proyectos 2027",
-      "title_original": "Nicaragua ampliará infraestructura eléctrica con nuevos proyectos 2027",
-      "url": "https://www.canal4.com.ni/nicaragua-ampliara-infraestructura-electrica-con-nuevos-proyectos-2027/",
-      "date": "2026-12-30T18:43:32+00:00",
+      "title": "Nicaragua ampliará oportunidades de educación universitaria en 2027",
+      "title_original": "Nicaragua ampliará oportunidades de educación universitaria en 2027",
+      "url": "https://www.canal4.com.ni/nicaragua-ampliara-oportunidades-de-educacion-universitaria-en-2027/",
+      "date": "2026-12-31T19:22:05+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
       "type": "national",
       "color": "#292725",
       "image": "flags_news/NI.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Regidores reconocen transformación de parques en la ciudad",
-      "title_original": "Regidores reconocen transformación de parques en la ciudad",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/regidores-reconocen-transformacion-de-parques-en-la-ciudad/3762505",
-      "date": "2026-12-31T00:02:00+00:00",
+      "title": "Las principales obras de la gestión de Carolina Mejía este 2026",
+      "title_original": "Las principales obras de la gestión de Carolina Mejía este 2026",
+      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/las-principales-obras-de-la-gestion-de-carolina-mejia-este-2026/3763132",
+      "date": "2026-12-31T12:08:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -403,10 +403,10 @@
       "period": "mes"
     },
     {
-      "title": "Lula, el 2026 y lo que viene: entre la hazaña electoral y el cerco conservador",
-      "title_original": "Lula, el 2026 y lo que viene: entre la hazaña electoral y el cerco conservador",
-      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/lula-el-2026-y-lo-que-viene-entre-la-hazana-electoral-y-el-cerco-conservador/",
-      "date": "2026-12-31T03:52:02+00:00",
+      "title": "Drones sobrevolarán playa La Olla de Punta del Este en enero como parte de un plan piloto para reforzar rescates en el agua",
+      "title_original": "Drones sobrevolarán playa La Olla de Punta del Este en enero como parte de un plan piloto para reforzar rescates en el agua",
+      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/drones-sobrevolaran-playa-la-olla-de-punta-del-este-en-enero-como-parte-de-un-plan-piloto-para-reforzar-rescates-en-el-agua/",
+      "date": "2026-12-31T19:40:39+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
@@ -416,7 +416,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
