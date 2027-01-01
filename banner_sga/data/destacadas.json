@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T20:00:43.921705+00:00",
-  "editorial_day": "2026-12-31",
+  "updated_at": "2027-01-01T07:06:48.745713+00:00",
+  "editorial_day": "2027-01-01",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -115,10 +115,10 @@
       "period": "quincena"
     },
     {
-      "title": "Nicaragua ampliará oportunidades de educación universitaria en 2027",
-      "title_original": "Nicaragua ampliará oportunidades de educación universitaria en 2027",
-      "url": "https://www.canal4.com.ni/nicaragua-ampliara-oportunidades-de-educacion-universitaria-en-2027/",
-      "date": "2026-12-31T19:22:05+00:00",
+      "title": "Nicaragua fortalecerá comercio exterior y apoyo a las MIPYMES en 2027",
+      "title_original": "Nicaragua fortalecerá comercio exterior y apoyo a las MIPYMES en 2027",
+      "url": "https://www.canal4.com.ni/nicaragua-fortalecera-comercio-exterior-y-apoyo-a-las-mipymes-en-2027/",
+      "date": "2026-12-31T22:48:30+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -128,7 +128,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -256,7 +256,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -416,7 +416,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -576,7 +576,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "El tráfico de energía se vuelve rojo",
@@ -704,7 +704,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "¿Quieres ayudar a proteger el clima y la naturaleza? Re: generación abre academia para 80 estudiantes de secundaria",
@@ -1760,7 +1760,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Construir un centro financiero y comercial, no sólo un destino residencial - Aplicar la visión financiera de Alexander Hamilton - Noticias Características",
@@ -1808,7 +1808,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Myanmar Gems Museum (Nay Pyi Taw) está llevando a cabo importantes reformas",
@@ -1920,7 +1920,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Sheikh Mansour anuncia proyecto de conservación de la pesca para aumentar la seguridad alimentaria UAE",
@@ -2048,7 +2048,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Nepal pide una alianza de montaña y el Pacífico sobre la acción climática",
@@ -2080,7 +2080,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "quincena"
+      "period": "mes"
     },
     {
       "title": "Australia anuncia cuatro nuevos proyectos de energía renovable para las Islas Salomón",
