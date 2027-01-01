@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:06:48.745713+00:00",
+  "updated_at": "2027-01-01T20:04:39.921233+00:00",
   "editorial_day": "2027-01-01",
   "items": [
     {
@@ -67,10 +67,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Clínica veterinaria de Medio Ambiente recupera animales silvestres",
-      "title_original": "Clínica veterinaria de Medio Ambiente recupera animales silvestres",
-      "url": "https://www.elsalvador.com/noticias/nacional/veterinaria-fauna-especies-animales-silvestres-ministerio-de-medio-ambiente-el-salvador/1310907/2026/",
-      "date": "2026-12-29T18:21:08+00:00",
+      "title": "¿Viajarás a El Salvador? Así puedes conseguir descuentos en hoteles y restaurantes",
+      "title_original": "¿Viajarás a El Salvador? Así puedes conseguir descuentos en hoteles y restaurantes",
+      "url": "https://www.elsalvador.com/turismo/rutas-y-aventuras/viajero-sv-descuentos-turisticos/1311078/2027/",
+      "date": "2027-01-01T14:00:00+00:00",
       "medium": "El Salvador",
       "country": "El Salvador",
       "code": "SV",
@@ -80,7 +80,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Autoridades y comunidades llaman al Estado a suspender proyectos extractivos en sus territorios",
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Las principales obras de la gestión de Carolina Mejía este 2026",
-      "title_original": "Las principales obras de la gestión de Carolina Mejía este 2026",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/las-principales-obras-de-la-gestion-de-carolina-mejia-este-2026/3763132",
-      "date": "2026-12-31T12:08:00+00:00",
+      "title": "Rescate de velero en República Dominicana con mascotas a bordo",
+      "title_original": "Rescate de velero en República Dominicana con mascotas a bordo",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2027/01/01/rescate-de-velero-en-republica-dominicana-con-mascotas-a-bordo/3763620",
+      "date": "2027-01-01T10:19:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -403,20 +403,20 @@
       "period": "mes"
     },
     {
-      "title": "Drones sobrevolarán playa La Olla de Punta del Este en enero como parte de un plan piloto para reforzar rescates en el agua",
-      "title_original": "Drones sobrevolarán playa La Olla de Punta del Este en enero como parte de un plan piloto para reforzar rescates en el agua",
-      "url": "https://ladiaria.com.uy/maldonado/articulo/2026/12/drones-sobrevolaran-playa-la-olla-de-punta-del-este-en-enero-como-parte-de-un-plan-piloto-para-reforzar-rescates-en-el-agua/",
-      "date": "2026-12-31T19:40:39+00:00",
+      "title": "Pese a advertencia del MA, concesionaria del parador Montoya continuó armado sobre dunas y corre riesgo permiso para otra fiesta",
+      "title_original": "Pese a advertencia del MA, concesionaria del parador Montoya continuó armado sobre dunas y corre riesgo permiso para otra fiesta",
+      "url": "https://ladiaria.com.uy/maldonado/articulo/2027/1/pese-a-advertencia-del-ma-concesionaria-del-parador-montoya-continuo-armado-sobre-dunas-y-corre-riesgo-permiso-para-otra-fiesta/",
+      "date": "2027-01-01T19:16:43+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
