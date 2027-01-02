@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:29:09.297857+00:00",
+  "updated_at": "2027-01-02T18:36:15.804612+00:00",
   "editorial_day": "2027-01-02",
   "items": [
     {
@@ -115,10 +115,10 @@
       "period": "quincena"
     },
     {
-      "title": "Nicaragua impulsará 13 ejes para fortalecer la educación para 2027",
-      "title_original": "Nicaragua impulsará 13 ejes para fortalecer la educación para 2027",
-      "url": "https://www.canal4.com.ni/nicaragua-impulsara-13-ejes-para-fortalecer-la-educacion-para-2027/",
-      "date": "2027-01-01T21:03:46+00:00",
+      "title": "Nicaragua avanzará en modernización de servicios de atención laboral durante 2027",
+      "title_original": "Nicaragua avanzará en modernización de servicios de atención laboral durante 2027",
+      "url": "https://www.canal4.com.ni/nicaragua-avanzara-en-modernizacion-de-servicios-de-atencion-laboral-durante-2027/",
+      "date": "2027-01-02T18:10:34+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -128,7 +128,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Inversión de 2.000 dólares para recién nacidos elegibles, preguntas planteadas sobre las salvaguardias",
@@ -243,20 +243,20 @@
       "period": "bimestre"
     },
     {
-      "title": "Cuba reconoce que fabricaba drones \"defensivos\"",
-      "title_original": "Cuba reconoce que fabricaba drones \"defensivos\"",
-      "url": "https://www.diariolibre.com/mundo/caribe/2027/01/01/cuba-reconoce-que-fabricaba-drones-defensivos/3763744",
-      "date": "2027-01-01T13:50:00+00:00",
+      "title": "El frío comienza a sentirse; Santo Domingo con mínimas de 18 grados",
+      "title_original": "El frío comienza a sentirse; Santo Domingo con mínimas de 18 grados",
+      "url": "https://www.diariolibre.com/planeta/clima/2027/01/02/el-frio-comienza-a-sentirse-santo-domingo-con-minimas-de-18-grados/3764390",
+      "date": "2027-01-02T10:50:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
       "type": "national",
       "color": "#71CDDA",
       "image": "flags_news/DO.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -851,20 +851,20 @@
       "period": "mes"
     },
     {
-      "title": "Smithsonian elige entre sus noticias científicas de 2026 una investigación sobre linces",
-      "title_original": "Smithsonian elige entre sus noticias científicas de 2026 una investigación sobre linces",
-      "url": "https://efeverde.com/smithsonian-noticias-cientificas-2026-investigacion-linces/",
-      "date": "2026-12-30T13:42:44+00:00",
+      "title": "La deforestación, el factor que agrava las inundaciones que deja el fenómeno de El Niño",
+      "title_original": "La deforestación, el factor que agrava las inundaciones que deja el fenómeno de El Niño",
+      "url": "https://efeverde.com/deforestacion-factor-que-agrava-inundaciones-que-deja-el-nino/",
+      "date": "2027-01-02T16:58:01+00:00",
       "medium": "EFEverde",
       "country": "España",
       "code": "ES",
       "type": "national",
       "color": "#D9A441",
       "image": "flags_news/ES.webp",
-      "score": 3,
+      "score": 2,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "semana"
+      "period": "dia"
     },
     {
       "title": "ενισταιαροyou: TELÉFONO Канннайканнкаячσλν στα «Aπѕτα ъον rincon» – ъσχνρό δίρίν προσταισιας για 65 τοντος δικνι",
