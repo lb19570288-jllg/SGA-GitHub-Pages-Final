@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T20:04:39.921233+00:00",
-  "editorial_day": "2027-01-01",
+  "updated_at": "2027-01-02T06:29:09.297857+00:00",
+  "editorial_day": "2027-01-02",
   "items": [
     {
       "title": "¿Está gastando $400 millones en aviones la solución para las temporadas de incendios forestales de B.C.?",
@@ -80,7 +80,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Autoridades y comunidades llaman al Estado a suspender proyectos extractivos en sus territorios",
@@ -115,10 +115,10 @@
       "period": "quincena"
     },
     {
-      "title": "Nicaragua fortalecerá comercio exterior y apoyo a las MIPYMES en 2027",
-      "title_original": "Nicaragua fortalecerá comercio exterior y apoyo a las MIPYMES en 2027",
-      "url": "https://www.canal4.com.ni/nicaragua-fortalecera-comercio-exterior-y-apoyo-a-las-mipymes-en-2027/",
-      "date": "2026-12-31T22:48:30+00:00",
+      "title": "Nicaragua impulsará 13 ejes para fortalecer la educación para 2027",
+      "title_original": "Nicaragua impulsará 13 ejes para fortalecer la educación para 2027",
+      "url": "https://www.canal4.com.ni/nicaragua-impulsara-13-ejes-para-fortalecer-la-educacion-para-2027/",
+      "date": "2027-01-01T21:03:46+00:00",
       "medium": "Canal 4",
       "country": "Nicaragua",
       "code": "NI",
@@ -243,10 +243,10 @@
       "period": "bimestre"
     },
     {
-      "title": "Rescate de velero en República Dominicana con mascotas a bordo",
-      "title_original": "Rescate de velero en República Dominicana con mascotas a bordo",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2027/01/01/rescate-de-velero-en-republica-dominicana-con-mascotas-a-bordo/3763620",
-      "date": "2027-01-01T10:19:00+00:00",
+      "title": "Cuba reconoce que fabricaba drones \"defensivos\"",
+      "title_original": "Cuba reconoce que fabricaba drones \"defensivos\"",
+      "url": "https://www.diariolibre.com/mundo/caribe/2027/01/01/cuba-reconoce-que-fabricaba-drones-defensivos/3763744",
+      "date": "2027-01-01T13:50:00+00:00",
       "medium": "Diario Libre",
       "country": "República Dominicana",
       "code": "DO",
@@ -256,7 +256,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "Presupuesto 2027: Dr. Drew describe los principales avances en el turismo, la agricultura, la salud y la energía renovable",
@@ -403,20 +403,20 @@
       "period": "mes"
     },
     {
-      "title": "Pese a advertencia del MA, concesionaria del parador Montoya continuó armado sobre dunas y corre riesgo permiso para otra fiesta",
-      "title_original": "Pese a advertencia del MA, concesionaria del parador Montoya continuó armado sobre dunas y corre riesgo permiso para otra fiesta",
-      "url": "https://ladiaria.com.uy/maldonado/articulo/2027/1/pese-a-advertencia-del-ma-concesionaria-del-parador-montoya-continuo-armado-sobre-dunas-y-corre-riesgo-permiso-para-otra-fiesta/",
-      "date": "2027-01-01T19:16:43+00:00",
+      "title": "Otro año sin un debate, que es más profundo que un proyecto de ley, sobre los delitos contra el ambiente en el Código Penal",
+      "title_original": "Otro año sin un debate, que es más profundo que un proyecto de ley, sobre los delitos contra el ambiente en el Código Penal",
+      "url": "https://ladiaria.com.uy/ambiente/articulo/2027/1/otro-ano-sin-un-debate-que-es-mas-profundo-que-un-proyecto-de-ley-sobre-los-delitos-contra-el-ambiente-en-el-codigo-penal/",
+      "date": "2027-01-02T03:49:11+00:00",
       "medium": "La Diaria",
       "country": "Uruguay",
       "code": "UY",
       "type": "national",
       "color": "#55B7DE",
       "image": "flags_news/UY.webp",
-      "score": 2,
+      "score": 3,
       "title_language": "es",
       "translation_status": "spanish",
-      "period": "dia"
+      "period": "semana"
     },
     {
       "title": "El cambio climático reduce el hogar del caimán del Orinoco",
@@ -2128,7 +2128,7 @@
       "score": 3,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "Equipo solar envuelve el entrenamiento",
@@ -2144,7 +2144,7 @@
       "score": 2,
       "title_language": "es",
       "translation_status": "translated",
-      "period": "mes"
+      "period": "bimestre"
     },
     {
       "title": "Acuerdo de ‘Landmark’ sobre la gestión del atún de aleta azul adoptado en la Cumbre de Pesca del Pacífico",
